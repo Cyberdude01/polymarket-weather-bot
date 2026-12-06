@@ -19,6 +19,9 @@ MIN_LIQUIDITY = 200    # USD of liquidity on the bracket
 RELIABLE_30D = 40      # walk-forward 30-day hit rate (%) for a city to get YES signals
 MAX_SPREAD_BRACKETS = 3  # skip when models disagree by more than this many bracket widths
 SIGMA_FLOOR = {"F": 1.2, "C": 0.6}
+TODAY_CUTOFF_HOUR = 12  # after local noon the market sees the day's readings: no same-day signals
+DECIDED_PRICE = 0.90    # a bracket priced this high means the market is all but settled
+MIN_PRICE = 0.03        # ignore brackets priced near zero or near one (no real order book)
 
 def ncdf(x, mu, s): return 0.5 * (1 + math.erf((x - mu) / (s * math.sqrt(2))))
 
@@ -91,7 +94,10 @@ def main(scores="data/scores.json", out="data/signals"):
             fav = max(brackets, key=lambda b: b["last"] or 0)
             top = brackets[max(range(len(probs)), key=probs.__getitem__)]
             skip = None
+            local_hour = now.astimezone(ZoneInfo(tz)).hour
             if spread > MAX_SPREAD_BRACKETS * width: skip = f"models disagree by {spread:.1f}°{unit}"
+            elif k == 0 and local_hour >= TODAY_CUTOFF_HOUR: skip = "past local noon: market already sees today's readings"
+            elif (fav["last"] or 0) >= DECIDED_PRICE: skip = "market all but settled"
             n_sig = 0
             for b, p in zip(brackets, probs):
                 b["model_prob"] = round(p, 3)
@@ -99,11 +105,11 @@ def main(scores="data/scores.json", out="data/signals"):
                 centre = mu if floor is None else max(mu, floor)
                 gap = min(abs(centre - x) for x in (b["lo"], b["hi"]) if x is not None)
                 # NO: far from the forecast, model says unlikely, market still pays for it
-                if b["bid"] is not None and p <= NO_MAX_PROB and b["bid"] - p >= MIN_EDGE and gap >= width:
+                if b["bid"] is not None and MIN_PRICE <= b["bid"] <= 1 - MIN_PRICE and p <= NO_MAX_PROB and b["bid"] - p >= MIN_EDGE and gap >= width:
                     edge, cost = b["bid"] - p, 1 - b["bid"]
                     signals.append(sig(city, day, b, "NO", 1 - p, cost, edge, mu, s_eff, reliable, gap)); n_sig += 1
                 # YES: only in cities whose forecasts have held up over 30 days
-                if reliable and b["ask"] is not None and p >= YES_MIN_PROB and p - b["ask"] >= MIN_EDGE:
+                if reliable and b["ask"] is not None and MIN_PRICE <= b["ask"] <= 1 - MIN_PRICE and p >= YES_MIN_PROB and p - b["ask"] >= MIN_EDGE:
                     signals.append(sig(city, day, b, "YES", p, b["ask"], p - b["ask"], mu, s_eff, reliable, gap)); n_sig += 1
             cities_out.append({"city": city, "date": day.isoformat(), "unit": unit, "ensemble": round(ens, 1),
                                "forecast": round(mu, 1), "sigma": round(s_eff, 2), "model_spread": round(spread, 1),
