@@ -1,5 +1,12 @@
-"""Score how well day-ahead forecasts predicted each city's Polymarket winning bracket."""
+"""Score how well day-ahead forecasts predicted each city's Polymarket winning bracket.
+
+The newest TEST_DAYS resolved days per city are the scored test window. Earlier days are the
+training window: they set each city's bias correction and its best model, so the test score is
+out-of-sample (the video only hand-tuned a bias for NYC).
+"""
 import csv, json, statistics as st, sys
+
+TEST_DAYS = 7
 
 def in_bracket(v, lo, hi):
     r = round(v)
@@ -10,80 +17,87 @@ def bracket_mid(lo, hi, width):
     if hi is None: return lo + width / 2
     return (lo + hi) / 2
 
-def bracket_dist(v, lo, hi):
-    """Degrees outside the winning bracket (0 if inside)."""
+def miss(v, lo, hi):
     r = round(v)
     if lo is not None and r < lo: return lo - r
     if hi is not None and r > hi: return r - hi
     return 0
+
+def pct(xs): return round(100 * sum(xs) / len(xs)) if xs else None
 
 def main(pm="data/polymarket_resolved.json", wx="data/weather.json", out="data/scores"):
     rows = json.load(open(pm))["rows"]; W = json.load(open(wx))
     by = {}
     for r in rows: by.setdefault(r["city"], []).append(r)
     cities, detail = [], []
-    for city, rs in by.items():
+    for city, rs in sorted(by.items()):
         w = W.get(city)
         if not w: continue
-        fc = w["forecast_daily_max"]
-        day1 = {k.replace("temperature_2m_previous_day1_", ""): v for k, v in fc.items()
+        width = 2 if w["unit"] == "F" else 1
+        day1 = {k.replace("temperature_2m_previous_day1_", ""): v for k, v in w["forecast_daily_max"].items()
                 if k.startswith("temperature_2m_previous_day1")}
         recs = []
-        for r in rs:
+        for r in sorted(rs, key=lambda r: r["date"]):
             d, win = r["date"], r["winner"]
-            vals = [v[d] for v in day1.values() if d in v]
-            if not vals: continue
-            ens = st.mean(vals)
+            models = {m: v[d] for m, v in day1.items() if d in v}
+            if not models: continue
             obs = w["observed_high"].get(d)
-            per_model = {m: v[d] for m, v in day1.items() if d in v}
+            truth = obs if obs is not None and in_bracket(obs, win["lo"], win["hi"]) else bracket_mid(win["lo"], win["hi"], width)
+            ens = st.mean(models.values())
             recs.append({"city": city, "date": d, "winner": win["label"], "lo": win["lo"], "hi": win["hi"],
-                         "ensemble": round(ens, 2), "spread": round(max(vals) - min(vals), 2),
-                         "models": per_model, "observed": None if obs is None else round(obs, 1)})
-        if not recs: continue
-        width = 2 if w["unit"] == "F" else 1
-        # bias against bracket midpoint (or observed when present)
-        def truth(x): return x["observed"] if x["observed"] is not None else bracket_mid(x["lo"], x["hi"], width)
-        errs = [x["ensemble"] - truth(x) for x in recs]
-        hits = [in_bracket(x["ensemble"], x["lo"], x["hi"]) for x in recs]
-        # leave-one-out bias correction: the per-city correction the video only did for NYC
-        corr_hits = []
-        for i, x in enumerate(recs):
-            others = [e for j, e in enumerate(errs) if j != i]
-            b = st.mean(others) if others else 0
-            corr_hits.append(in_bracket(x["ensemble"] - b, x["lo"], x["hi"]))
-            x["hit"] = hits[i]; x["hit_bias_corrected"] = corr_hits[-1]
-            x["miss_deg"] = bracket_dist(x["ensemble"], x["lo"], x["hi"])
-        near = [x["miss_deg"] <= width for x in recs]
+                         "observed": None if obs is None else round(obs, 1), "truth": truth,
+                         "ensemble": round(ens, 2), "spread": round(max(models.values()) - min(models.values()), 2),
+                         "models": {m: round(v, 2) for m, v in models.items()}})
+        if len(recs) < 3: continue
+        test, train = recs[-TEST_DAYS:], recs[:-TEST_DAYS]
+        # training: per-city bias of the ensemble and of each model
+        if train:
+            bias = st.mean(x["ensemble"] - x["truth"] for x in train)
+            mb = {}
+            for x in train:
+                for m, v in x["models"].items(): mb.setdefault(m, []).append(v - x["truth"])
+            # best model = lowest bias-corrected MAE in training
+            mstats = {m: (st.mean(e), st.mean(abs(v - st.mean(e)) for v in e)) for m, e in mb.items() if len(e) >= max(3, len(train) // 2)}
+            best = min(mstats, key=lambda m: mstats[m][1]) if mstats else None
+        else:
+            bias, best, mstats = None, None, {}
+        for i, x in enumerate(test):
+            b = bias if bias is not None else st.mean(y["ensemble"] - y["truth"] for j, y in enumerate(test) if j != i)
+            x["corrected"] = round(x["ensemble"] - b, 2)
+            x["hit_raw"] = in_bracket(x["ensemble"], x["lo"], x["hi"])
+            x["hit_corrected"] = in_bracket(x["corrected"], x["lo"], x["hi"])
+            x["miss_corrected"] = miss(x["corrected"], x["lo"], x["hi"])
+            if best and best in x["models"]:
+                x["best_model_corrected"] = round(x["models"][best] - mstats[best][0], 2)
+                x["hit_best_model"] = in_bracket(x["best_model_corrected"], x["lo"], x["hi"])
+            x["window"] = "test"
+        for x in train: x["window"] = "train"; x["hit_raw"] = in_bracket(x["ensemble"], x["lo"], x["hi"])
         obs_ok = [in_bracket(x["observed"], x["lo"], x["hi"]) for x in recs if x["observed"] is not None]
-        # best single model
-        models = {}
-        for x in recs:
-            for m, v in x["models"].items():
-                models.setdefault(m, []).append(in_bracket(v, x["lo"], x["hi"]))
-        best_m = max(models.items(), key=lambda kv: (sum(kv[1]) / len(kv[1]), len(kv[1])))
+        hb = [x["hit_best_model"] for x in test if "hit_best_model" in x]
         cities.append({
             "city": city, "station": w["station"], "station_name": w["station_name"], "unit": w["unit"],
-            "days": len(recs),
-            "accuracy_pct": round(100 * sum(hits) / len(recs)),
-            "bias_corrected_pct": round(100 * sum(corr_hits) / len(recs)),
-            "within_one_bracket_pct": round(100 * sum(near) / len(recs)),
-            "mae_deg": round(st.mean(abs(e) for e in errs), 2),
-            "bias_deg": round(st.mean(errs), 2),
-            "avg_model_spread": round(st.mean(x["spread"] for x in recs), 2),
-            "best_model": best_m[0], "best_model_pct": round(100 * sum(best_m[1]) / len(best_m[1])),
-            "obs_matches_polymarket_pct": round(100 * sum(obs_ok) / len(obs_ok)) if obs_ok else None})
+            "test_days": len(test), "train_days": len(train),
+            "accuracy_pct": pct([x["hit_corrected"] for x in test]),
+            "raw_accuracy_pct": pct([x["hit_raw"] for x in test]),
+            "best_model": best, "best_model_accuracy_pct": pct(hb),
+            "within_one_bracket_pct": pct([x["miss_corrected"] <= width for x in test]),
+            "mae_deg": round(st.mean(abs(x["corrected"] - x["truth"]) for x in test), 2),
+            "bias_deg": None if bias is None else round(bias, 2),
+            "avg_model_spread": round(st.mean(x["spread"] for x in test), 2),
+            "train_raw_accuracy_pct": pct([x["hit_raw"] for x in train]),
+            "obs_matches_polymarket_pct": pct(obs_ok)})
         detail += recs
     if not cities:
         sys.exit("no city could be scored: check data/polymarket_resolved.json and data/weather.json")
-    cities.sort(key=lambda c: (-c["accuracy_pct"], -c["bias_corrected_pct"], c["mae_deg"]))
+    cities.sort(key=lambda c: (-c["accuracy_pct"], -(c["best_model_accuracy_pct"] or 0), c["mae_deg"]))
     for i, c in enumerate(cities, 1): c["rank"] = i
-    json.dump({"cities": cities, "detail": detail}, open(out + ".json", "w"), indent=1)
+    json.dump({"test_days": TEST_DAYS, "cities": cities, "detail": detail}, open(out + ".json", "w"), indent=1)
     with open(out + ".csv", "w", newline="") as f:
         wr = csv.DictWriter(f, fieldnames=["rank"] + [k for k in cities[0] if k != "rank"])
         wr.writeheader(); wr.writerows(cities)
     for c in cities:
-        print(f'{c["rank"]:>2}. {c["city"]:<16} {c["accuracy_pct"]:>3}%  corr {c["bias_corrected_pct"]:>3}%  '
-              f'MAE {c["mae_deg"]}°{c["unit"]} bias {c["bias_deg"]:+}  best {c["best_model"]}')
+        print(f'{c["rank"]:>2}. {c["city"]:<14} {c["accuracy_pct"]:>3}% (raw {c["raw_accuracy_pct"]}%, '
+              f'{c["best_model"]} {c["best_model_accuracy_pct"]}%) MAE {c["mae_deg"]}°{c["unit"]} bias {c["bias_deg"]}')
 
 if __name__ == "__main__":
     main()

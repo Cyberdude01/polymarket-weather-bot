@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       days:
-        description: "Resolved days to pull per city"
-        default: "7"
+        description: "Resolved days per city (newest 7 scored, older ones train the bias correction)"
+        default: "37"
   schedule:
     - cron: "30 6 * * *"   # daily, 08:30 Johannesburg
 permissions:
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - run: python -m weatherbot.polymarket "${{ github.event.inputs.days || '7' }}"
+      - run: python -m weatherbot.polymarket "${{ github.event.inputs.days || '37' }}"
       - run: python -m weatherbot.weather
       - run: python -m weatherbot.score
       - name: Commit results
