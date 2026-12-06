@@ -20,18 +20,29 @@ def slugify(city):
     c = re.sub(r"\(.*?\)", "", c).strip()
     return re.sub(r"[^a-z0-9]+", "-", c).strip("-")
 
+KNOWN_CITIES = ["Paris", "Lucknow", "Wellington", "Munich", "Seoul", "Busan", "Moscow", "Buenos Aires",
+    "Warsaw", "Madrid", "Milan", "Tokyo", "NYC", "Los Angeles", "Amsterdam", "Qingdao", "London", "Helsinki",
+    "Hong Kong", "Tel Aviv", "Beijing", "Atlanta", "Chicago", "Austin", "Taipei", "Dallas", "Shenzhen",
+    "Chengdu", "Miami", "Houston", "Ankara", "Mexico City", "Shanghai", "Singapore", "Istanbul",
+    "San Francisco", "Wuhan", "Manila", "Guangzhou", "Sao Paulo", "Toronto", "Chongqing", "Kuala Lumpur",
+    "Karachi", "Jeddah", "Cape Town", "Seattle", "Denver", "Panama City"]
+
 def discover_cities():
-    """Find every city with a daily highest-temperature market (open ones list the current set)."""
-    cities, offset = set(), 0
-    while True:
-        evs = get(f"{GAMMA}/events", closed="false", active="true", limit=500, offset=offset)
+    """Cities with a daily highest-temperature market: open events scan plus the known list (Dec 2026)."""
+    found = {}
+    for c in KNOWN_CITIES: found[slugify(c)] = c
+    offset = 0
+    for _ in range(60):
+        try:
+            evs = get(f"{GAMMA}/events", closed="false", limit=100, offset=offset)
+        except Exception as e:
+            print(f"discovery stopped: {e}", file=sys.stderr); break
         if not evs: break
         for e in evs:
             m = re.match(r"Highest temperature in (.+?) on ", e.get("title", ""))
-            if m: cities.add(m.group(1))
-        if len(evs) < 500: break
-        offset += 500
-    return sorted(cities)
+            if m: found.setdefault(slugify(m.group(1)), m.group(1))
+        offset += len(evs)
+    return sorted(found.values())
 
 BRACKET = re.compile(r"(-?\d+(?:\.\d+)?)\s*(?:-|to)\s*(-?\d+(?:\.\d+)?)\s*°?\s*([FC])|(-?\d+(?:\.\d+)?)\s*°?\s*([FC])(?:\s*or\s*(below|higher|lower|above))?", re.I)
 

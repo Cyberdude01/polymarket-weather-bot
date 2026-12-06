@@ -73,6 +73,8 @@ def main(pm="data/polymarket_resolved.json", wx="data/weather.json", out="data/s
             "best_model": best_m[0], "best_model_pct": round(100 * sum(best_m[1]) / len(best_m[1])),
             "obs_matches_polymarket_pct": round(100 * sum(obs_ok) / len(obs_ok)) if obs_ok else None})
         detail += recs
+    if not cities:
+        sys.exit("no city could be scored: check data/polymarket_resolved.json and data/weather.json")
     cities.sort(key=lambda c: (-c["accuracy_pct"], -c["bias_corrected_pct"], c["mae_deg"]))
     for i, c in enumerate(cities, 1): c["rank"] = i
     json.dump({"cities": cities, "detail": detail}, open(out + ".json", "w"), indent=1)
