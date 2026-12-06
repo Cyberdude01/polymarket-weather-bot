@@ -7,6 +7,7 @@ out-of-sample (the video only hand-tuned a bias for NYC).
 import csv, json, statistics as st, sys
 
 TEST_DAYS = 7
+WF_WINDOW, WF_MIN = 30, 5
 
 def in_bracket(v, lo, hi):
     r = round(v)
@@ -72,6 +73,17 @@ def main(pm="data/polymarket_resolved.json", wx="data/weather.json", out="data/s
                 x["hit_best_model"] = in_bracket(x["best_model_corrected"], x["lo"], x["hi"])
             x["window"] = "test"
         for x in train: x["window"] = "train"; x["hit_raw"] = in_bracket(x["ensemble"], x["lo"], x["hi"])
+        # walk-forward: each day corrected with the mean error of up to 30 days before it
+        wf, resid = [], []
+        for i, x in enumerate(recs):
+            prior = recs[max(0, i - WF_WINDOW):i]
+            if len(prior) < WF_MIN: continue
+            b = st.mean(y["ensemble"] - y["truth"] for y in prior)
+            c = x["ensemble"] - b
+            x["wf_corrected"] = round(c, 2)
+            x["wf_hit"] = in_bracket(c, x["lo"], x["hi"])
+            wf.append(x["wf_hit"]); resid.append(c - x["truth"])
+        wf, resid = wf[-WF_WINDOW:], resid[-WF_WINDOW:]
         obs_ok = [in_bracket(x["observed"], x["lo"], x["hi"]) for x in recs if x["observed"] is not None]
         hb = [x["hit_best_model"] for x in test if "hit_best_model" in x]
         cities.append({
@@ -84,12 +96,15 @@ def main(pm="data/polymarket_resolved.json", wx="data/weather.json", out="data/s
             "mae_deg": round(st.mean(abs(x["corrected"] - x["truth"]) for x in test), 2),
             "bias_deg": None if bias is None else round(bias, 2),
             "avg_model_spread": round(st.mean(x["spread"] for x in test), 2),
+            "accuracy_30d_pct": pct(wf), "days_30d": len(wf),
+            "sigma_deg": round(st.pstdev(resid), 2) if len(resid) > 2 else None,
+            "bias_30d_deg": round(st.mean(x["ensemble"] - x["truth"] for x in recs[-WF_WINDOW:]), 2),
             "train_raw_accuracy_pct": pct([x["hit_raw"] for x in train]),
             "obs_matches_polymarket_pct": pct(obs_ok)})
         detail += recs
     if not cities:
         sys.exit("no city could be scored: check data/polymarket_resolved.json and data/weather.json")
-    cities.sort(key=lambda c: (-c["accuracy_pct"], -(c["best_model_accuracy_pct"] or 0), c["mae_deg"]))
+    cities.sort(key=lambda c: (-c["accuracy_pct"], -(c["accuracy_30d_pct"] or 0), c["mae_deg"]))
     for i, c in enumerate(cities, 1): c["rank"] = i
     json.dump({"test_days": TEST_DAYS, "cities": cities, "detail": detail}, open(out + ".json", "w"), indent=1)
     with open(out + ".csv", "w", newline="") as f:
@@ -97,7 +112,7 @@ def main(pm="data/polymarket_resolved.json", wx="data/weather.json", out="data/s
         wr.writeheader(); wr.writerows(cities)
     for c in cities:
         print(f'{c["rank"]:>2}. {c["city"]:<14} {c["accuracy_pct"]:>3}% (raw {c["raw_accuracy_pct"]}%, '
-              f'{c["best_model"]} {c["best_model_accuracy_pct"]}%) MAE {c["mae_deg"]}°{c["unit"]} bias {c["bias_deg"]}')
+              f'{c["best_model"]} {c["best_model_accuracy_pct"]}%) 30d {c["accuracy_30d_pct"]}% sigma {c["sigma_deg"]} MAE {c["mae_deg"]}°{c["unit"]}')
 
 if __name__ == "__main__":
     main()
