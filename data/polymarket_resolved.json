@@ -1,88 +1,6 @@
 {
- "generated": "2026-12-10T23:31:22.970095+00:00",
+ "generated": "2026-12-11T09:29:45.633056+00:00",
  "rows": [
-  {
-   "city": "Amsterdam",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-amsterdam-on-october-11-2026",
-   "station": null,
-   "unit": "C",
-   "closed": true,
-   "winner": {
-    "label": "14\u00b0C",
-    "lo": 14.0,
-    "hi": 14.0
-   },
-   "brackets": [
-    {
-     "label": "9\u00b0C or below",
-     "lo": null,
-     "hi": 9.0,
-     "yes": 0.0
-    },
-    {
-     "label": "10\u00b0C",
-     "lo": 10.0,
-     "hi": 10.0,
-     "yes": 0.0
-    },
-    {
-     "label": "11\u00b0C",
-     "lo": 11.0,
-     "hi": 11.0,
-     "yes": 0.0
-    },
-    {
-     "label": "12\u00b0C",
-     "lo": 12.0,
-     "hi": 12.0,
-     "yes": 0.0
-    },
-    {
-     "label": "13\u00b0C",
-     "lo": 13.0,
-     "hi": 13.0,
-     "yes": 0.0
-    },
-    {
-     "label": "14\u00b0C",
-     "lo": 14.0,
-     "hi": 14.0,
-     "yes": 1.0
-    },
-    {
-     "label": "15\u00b0C",
-     "lo": 15.0,
-     "hi": 15.0,
-     "yes": 0.0
-    },
-    {
-     "label": "16\u00b0C",
-     "lo": 16.0,
-     "hi": 16.0,
-     "yes": 0.0
-    },
-    {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
-     "yes": 0.0
-    },
-    {
-     "label": "18\u00b0C",
-     "lo": 18.0,
-     "hi": 18.0,
-     "yes": 0.0
-    },
-    {
-     "label": "19\u00b0C or higher",
-     "lo": 19.0,
-     "hi": null,
-     "yes": 0.0
-    }
-   ],
-   "volume": 51421.208489
-  },
   {
    "city": "Amsterdam",
    "date": "2026-10-12",
@@ -4922,86 +4840,86 @@
    "volume": 18831.967671000002
   },
   {
-   "city": "Ankara",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-ankara-on-october-11-2026",
-   "station": null,
+   "city": "Amsterdam",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-amsterdam-on-december-10-2026",
+   "station": "EHAM",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "25\u00b0C",
-    "lo": 25.0,
-    "hi": 25.0
+    "label": "11\u00b0C",
+    "lo": 11.0,
+    "hi": 11.0
    },
    "brackets": [
     {
-     "label": "20\u00b0C or below",
+     "label": "5\u00b0C or below",
      "lo": null,
-     "hi": 20.0,
+     "hi": 5.0,
      "yes": 0.0
     },
     {
-     "label": "21\u00b0C",
-     "lo": 21.0,
-     "hi": 21.0,
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
      "yes": 0.0
     },
     {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
      "yes": 0.0
     },
     {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
      "yes": 0.0
     },
     {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
      "yes": 0.0
     },
     {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
+     "yes": 0.0
+    },
+    {
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
      "yes": 1.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "12\u00b0C",
+     "lo": 12.0,
+     "hi": 12.0,
      "yes": 0.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "13\u00b0C",
+     "lo": 13.0,
+     "hi": 13.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "14\u00b0C",
+     "lo": 14.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
-     "yes": 0.0
-    },
-    {
-     "label": "30\u00b0C or higher",
-     "lo": 30.0,
+     "label": "15\u00b0C or higher",
+     "lo": 15.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 26738.908312
+   "volume": 32683.070211000002
   },
   {
    "city": "Ankara",
@@ -9842,86 +9760,86 @@
    "volume": 12478.668655000001
   },
   {
-   "city": "Atlanta",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-atlanta-on-october-11-2026",
-   "station": null,
-   "unit": "F",
+   "city": "Ankara",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-ankara-on-december-10-2026",
+   "station": "LTAC",
+   "unit": "C",
    "closed": true,
    "winner": {
-    "label": "68-69\u00b0F",
-    "lo": 68.0,
-    "hi": 69.0
+    "label": "3\u00b0C",
+    "lo": 3.0,
+    "hi": 3.0
    },
    "brackets": [
     {
-     "label": "63\u00b0F or below",
+     "label": "-3\u00b0C or below",
      "lo": null,
-     "hi": 63.0,
+     "hi": -3.0,
      "yes": 0.0
     },
     {
-     "label": "64-65\u00b0F",
-     "lo": 64.0,
-     "hi": 65.0,
+     "label": "-2\u00b0C",
+     "lo": -2.0,
+     "hi": -2.0,
      "yes": 0.0
     },
     {
-     "label": "66-67\u00b0F",
-     "lo": 66.0,
-     "hi": 67.0,
+     "label": "-1\u00b0C",
+     "lo": -1.0,
+     "hi": -1.0,
      "yes": 0.0
     },
     {
-     "label": "68-69\u00b0F",
-     "lo": 68.0,
-     "hi": 69.0,
+     "label": "0\u00b0C",
+     "lo": 0.0,
+     "hi": 0.0,
+     "yes": 0.0
+    },
+    {
+     "label": "1\u00b0C",
+     "lo": 1.0,
+     "hi": 1.0,
+     "yes": 0.0
+    },
+    {
+     "label": "2\u00b0C",
+     "lo": 2.0,
+     "hi": 2.0,
+     "yes": 0.0
+    },
+    {
+     "label": "3\u00b0C",
+     "lo": 3.0,
+     "hi": 3.0,
      "yes": 1.0
     },
     {
-     "label": "70-71\u00b0F",
-     "lo": 70.0,
-     "hi": 71.0,
+     "label": "4\u00b0C",
+     "lo": 4.0,
+     "hi": 4.0,
      "yes": 0.0
     },
     {
-     "label": "72-73\u00b0F",
-     "lo": 72.0,
-     "hi": 73.0,
+     "label": "5\u00b0C",
+     "lo": 5.0,
+     "hi": 5.0,
      "yes": 0.0
     },
     {
-     "label": "74-75\u00b0F",
-     "lo": 74.0,
-     "hi": 75.0,
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
      "yes": 0.0
     },
     {
-     "label": "76-77\u00b0F",
-     "lo": 76.0,
-     "hi": 77.0,
-     "yes": 0.0
-    },
-    {
-     "label": "78-79\u00b0F",
-     "lo": 78.0,
-     "hi": 79.0,
-     "yes": 0.0
-    },
-    {
-     "label": "80-81\u00b0F",
-     "lo": 80.0,
-     "hi": 81.0,
-     "yes": 0.0
-    },
-    {
-     "label": "82\u00b0F or higher",
-     "lo": 82.0,
+     "label": "7\u00b0C or higher",
+     "lo": 7.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 35050.632893999995
+   "volume": 22220.165275000003
   },
   {
    "city": "Atlanta",
@@ -14762,86 +14680,86 @@
    "volume": 23953.486111000002
   },
   {
-   "city": "Austin",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-austin-on-october-11-2026",
-   "station": null,
+   "city": "Atlanta",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-atlanta-on-december-10-2026",
+   "station": "KATL",
    "unit": "F",
    "closed": true,
    "winner": {
-    "label": "92-93\u00b0F",
-    "lo": 92.0,
-    "hi": 93.0
+    "label": "58-59\u00b0F",
+    "lo": 58.0,
+    "hi": 59.0
    },
    "brackets": [
     {
-     "label": "81\u00b0F or below",
+     "label": "45\u00b0F or below",
      "lo": null,
-     "hi": 81.0,
+     "hi": 45.0,
      "yes": 0.0
     },
     {
-     "label": "82-83\u00b0F",
-     "lo": 82.0,
-     "hi": 83.0,
+     "label": "46-47\u00b0F",
+     "lo": 46.0,
+     "hi": 47.0,
      "yes": 0.0
     },
     {
-     "label": "84-85\u00b0F",
-     "lo": 84.0,
-     "hi": 85.0,
+     "label": "48-49\u00b0F",
+     "lo": 48.0,
+     "hi": 49.0,
      "yes": 0.0
     },
     {
-     "label": "86-87\u00b0F",
-     "lo": 86.0,
-     "hi": 87.0,
+     "label": "50-51\u00b0F",
+     "lo": 50.0,
+     "hi": 51.0,
      "yes": 0.0
     },
     {
-     "label": "88-89\u00b0F",
-     "lo": 88.0,
-     "hi": 89.0,
+     "label": "52-53\u00b0F",
+     "lo": 52.0,
+     "hi": 53.0,
      "yes": 0.0
     },
     {
-     "label": "90-91\u00b0F",
-     "lo": 90.0,
-     "hi": 91.0,
+     "label": "54-55\u00b0F",
+     "lo": 54.0,
+     "hi": 55.0,
      "yes": 0.0
     },
     {
-     "label": "92-93\u00b0F",
-     "lo": 92.0,
-     "hi": 93.0,
+     "label": "56-57\u00b0F",
+     "lo": 56.0,
+     "hi": 57.0,
+     "yes": 0.0
+    },
+    {
+     "label": "58-59\u00b0F",
+     "lo": 58.0,
+     "hi": 59.0,
      "yes": 1.0
     },
     {
-     "label": "94-95\u00b0F",
-     "lo": 94.0,
-     "hi": 95.0,
+     "label": "60-61\u00b0F",
+     "lo": 60.0,
+     "hi": 61.0,
      "yes": 0.0
     },
     {
-     "label": "96-97\u00b0F",
-     "lo": 96.0,
-     "hi": 97.0,
+     "label": "62-63\u00b0F",
+     "lo": 62.0,
+     "hi": 63.0,
      "yes": 0.0
     },
     {
-     "label": "98-99\u00b0F",
-     "lo": 98.0,
-     "hi": 99.0,
-     "yes": 0.0
-    },
-    {
-     "label": "100\u00b0F or higher",
-     "lo": 100.0,
+     "label": "64\u00b0F or higher",
+     "lo": 64.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 41722.797812
+   "volume": 30157.218292
   },
   {
    "city": "Austin",
@@ -19682,86 +19600,86 @@
    "volume": 25449.189474
   },
   {
-   "city": "Beijing",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-beijing-on-october-11-2026",
-   "station": null,
-   "unit": "C",
+   "city": "Austin",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-austin-on-december-10-2026",
+   "station": "KAUS",
+   "unit": "F",
    "closed": true,
    "winner": {
-    "label": "26\u00b0C",
-    "lo": 26.0,
-    "hi": 26.0
+    "label": "68-69\u00b0F",
+    "lo": 68.0,
+    "hi": 69.0
    },
    "brackets": [
     {
-     "label": "21\u00b0C or below",
+     "label": "57\u00b0F or below",
      "lo": null,
-     "hi": 21.0,
+     "hi": 57.0,
      "yes": 0.0
     },
     {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
+     "label": "58-59\u00b0F",
+     "lo": 58.0,
+     "hi": 59.0,
      "yes": 0.0
     },
     {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
+     "label": "60-61\u00b0F",
+     "lo": 60.0,
+     "hi": 61.0,
      "yes": 0.0
     },
     {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
+     "label": "62-63\u00b0F",
+     "lo": 62.0,
+     "hi": 63.0,
      "yes": 0.0
     },
     {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
+     "label": "64-65\u00b0F",
+     "lo": 64.0,
+     "hi": 65.0,
      "yes": 0.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "66-67\u00b0F",
+     "lo": 66.0,
+     "hi": 67.0,
+     "yes": 0.0
+    },
+    {
+     "label": "68-69\u00b0F",
+     "lo": 68.0,
+     "hi": 69.0,
      "yes": 1.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "70-71\u00b0F",
+     "lo": 70.0,
+     "hi": 71.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "72-73\u00b0F",
+     "lo": 72.0,
+     "hi": 73.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
+     "label": "74-75\u00b0F",
+     "lo": 74.0,
+     "hi": 75.0,
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
-     "yes": 0.0
-    },
-    {
-     "label": "31\u00b0C or higher",
-     "lo": 31.0,
+     "label": "76\u00b0F or higher",
+     "lo": 76.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 41863.466203
+   "volume": 15845.683815
   },
   {
    "city": "Beijing",
@@ -24602,86 +24520,86 @@
    "volume": 28575.410089
   },
   {
-   "city": "Buenos Aires",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-buenos-aires-on-october-11-2026",
-   "station": null,
+   "city": "Beijing",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-beijing-on-december-10-2026",
+   "station": "ZBAA",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "15\u00b0C",
-    "lo": 15.0,
-    "hi": 15.0
+    "label": "0\u00b0C",
+    "lo": 0.0,
+    "hi": 0.0
    },
    "brackets": [
     {
-     "label": "12\u00b0C or below",
+     "label": "-6\u00b0C or below",
      "lo": null,
-     "hi": 12.0,
+     "hi": -6.0,
      "yes": 0.0
     },
     {
-     "label": "13\u00b0C",
-     "lo": 13.0,
-     "hi": 13.0,
+     "label": "-5\u00b0C",
+     "lo": -5.0,
+     "hi": -5.0,
      "yes": 0.0
     },
     {
-     "label": "14\u00b0C",
-     "lo": 14.0,
-     "hi": 14.0,
+     "label": "-4\u00b0C",
+     "lo": -4.0,
+     "hi": -4.0,
      "yes": 0.0
     },
     {
-     "label": "15\u00b0C",
-     "lo": 15.0,
-     "hi": 15.0,
+     "label": "-3\u00b0C",
+     "lo": -3.0,
+     "hi": -3.0,
+     "yes": 0.0
+    },
+    {
+     "label": "-2\u00b0C",
+     "lo": -2.0,
+     "hi": -2.0,
+     "yes": 0.0
+    },
+    {
+     "label": "-1\u00b0C",
+     "lo": -1.0,
+     "hi": -1.0,
+     "yes": 0.0
+    },
+    {
+     "label": "0\u00b0C",
+     "lo": 0.0,
+     "hi": 0.0,
      "yes": 1.0
     },
     {
-     "label": "16\u00b0C",
-     "lo": 16.0,
-     "hi": 16.0,
+     "label": "1\u00b0C",
+     "lo": 1.0,
+     "hi": 1.0,
      "yes": 0.0
     },
     {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
+     "label": "2\u00b0C",
+     "lo": 2.0,
+     "hi": 2.0,
      "yes": 0.0
     },
     {
-     "label": "18\u00b0C",
-     "lo": 18.0,
-     "hi": 18.0,
+     "label": "3\u00b0C",
+     "lo": 3.0,
+     "hi": 3.0,
      "yes": 0.0
     },
     {
-     "label": "19\u00b0C",
-     "lo": 19.0,
-     "hi": 19.0,
-     "yes": 0.0
-    },
-    {
-     "label": "20\u00b0C",
-     "lo": 20.0,
-     "hi": 20.0,
-     "yes": 0.0
-    },
-    {
-     "label": "21\u00b0C",
-     "lo": 21.0,
-     "hi": 21.0,
-     "yes": 0.0
-    },
-    {
-     "label": "22\u00b0C or higher",
-     "lo": 22.0,
+     "label": "4\u00b0C or higher",
+     "lo": 4.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 26911.545838000002
+   "volume": 46236.190892000006
   },
   {
    "city": "Buenos Aires",
@@ -29522,33 +29440,21 @@
    "volume": 15603.868221
   },
   {
-   "city": "Busan",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-busan-on-october-11-2026",
-   "station": null,
+   "city": "Buenos Aires",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-buenos-aires-on-december-10-2026",
+   "station": "SAEZ",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "28\u00b0C",
-    "lo": 28.0,
-    "hi": 28.0
+    "label": "29\u00b0C",
+    "lo": 29.0,
+    "hi": 29.0
    },
    "brackets": [
     {
-     "label": "22\u00b0C or below",
+     "label": "24\u00b0C or below",
      "lo": null,
-     "hi": 22.0,
-     "yes": 0.0
-    },
-    {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
-     "yes": 0.0
-    },
-    {
-     "label": "24\u00b0C",
-     "lo": 24.0,
      "hi": 24.0,
      "yes": 0.0
     },
@@ -29574,13 +29480,13 @@
      "label": "28\u00b0C",
      "lo": 28.0,
      "hi": 28.0,
-     "yes": 1.0
+     "yes": 0.0
     },
     {
      "label": "29\u00b0C",
      "lo": 29.0,
      "hi": 29.0,
-     "yes": 0.0
+     "yes": 1.0
     },
     {
      "label": "30\u00b0C",
@@ -29595,13 +29501,25 @@
      "yes": 0.0
     },
     {
-     "label": "32\u00b0C or higher",
+     "label": "32\u00b0C",
      "lo": 32.0,
+     "hi": 32.0,
+     "yes": 0.0
+    },
+    {
+     "label": "33\u00b0C",
+     "lo": 33.0,
+     "hi": 33.0,
+     "yes": 0.0
+    },
+    {
+     "label": "34\u00b0C or higher",
+     "lo": 34.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 25775.839891
+   "volume": 11154.788803000001
   },
   {
    "city": "Busan",
@@ -34442,86 +34360,86 @@
    "volume": 32897.825891
   },
   {
-   "city": "Cape Town",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-cape-town-on-october-11-2026",
-   "station": null,
+   "city": "Busan",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-busan-on-december-10-2026",
+   "station": "RKPK",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "25\u00b0C",
-    "lo": 25.0,
-    "hi": 25.0
+    "label": "11\u00b0C",
+    "lo": 11.0,
+    "hi": 11.0
    },
    "brackets": [
     {
-     "label": "19\u00b0C or below",
+     "label": "7\u00b0C or below",
      "lo": null,
-     "hi": 19.0,
+     "hi": 7.0,
      "yes": 0.0
     },
     {
-     "label": "20\u00b0C",
-     "lo": 20.0,
-     "hi": 20.0,
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
      "yes": 0.0
     },
     {
-     "label": "21\u00b0C",
-     "lo": 21.0,
-     "hi": 21.0,
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
      "yes": 0.0
     },
     {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
      "yes": 0.0
     },
     {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
-     "yes": 0.0
-    },
-    {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
-     "yes": 0.0
-    },
-    {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
      "yes": 1.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "12\u00b0C",
+     "lo": 12.0,
+     "hi": 12.0,
      "yes": 0.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "13\u00b0C",
+     "lo": 13.0,
+     "hi": 13.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "14\u00b0C",
+     "lo": 14.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C or higher",
-     "lo": 29.0,
+     "label": "15\u00b0C",
+     "lo": 15.0,
+     "hi": 15.0,
+     "yes": 0.0
+    },
+    {
+     "label": "16\u00b0C",
+     "lo": 16.0,
+     "hi": 16.0,
+     "yes": 0.0
+    },
+    {
+     "label": "17\u00b0C or higher",
+     "lo": 17.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 45287.657576
+   "volume": 29904.903773
   },
   {
    "city": "Cape Town",
@@ -39362,57 +39280,21 @@
    "volume": 13339.410021000002
   },
   {
-   "city": "Chengdu",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-chengdu-on-october-11-2026",
-   "station": null,
+   "city": "Cape Town",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-cape-town-on-december-10-2026",
+   "station": "FACT",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "23\u00b0C",
-    "lo": 23.0,
-    "hi": 23.0
+    "label": "36\u00b0C or higher",
+    "lo": 36.0,
+    "hi": null
    },
    "brackets": [
     {
-     "label": "20\u00b0C or below",
+     "label": "26\u00b0C or below",
      "lo": null,
-     "hi": 20.0,
-     "yes": 0.0
-    },
-    {
-     "label": "21\u00b0C",
-     "lo": 21.0,
-     "hi": 21.0,
-     "yes": 0.0
-    },
-    {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
-     "yes": 0.0
-    },
-    {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
-     "yes": 1.0
-    },
-    {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
-     "yes": 0.0
-    },
-    {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
-     "yes": 0.0
-    },
-    {
-     "label": "26\u00b0C",
-     "lo": 26.0,
      "hi": 26.0,
      "yes": 0.0
     },
@@ -39435,13 +39317,49 @@
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C or higher",
+     "label": "30\u00b0C",
      "lo": 30.0,
-     "hi": null,
+     "hi": 30.0,
      "yes": 0.0
+    },
+    {
+     "label": "31\u00b0C",
+     "lo": 31.0,
+     "hi": 31.0,
+     "yes": 0.0
+    },
+    {
+     "label": "32\u00b0C",
+     "lo": 32.0,
+     "hi": 32.0,
+     "yes": 0.0
+    },
+    {
+     "label": "33\u00b0C",
+     "lo": 33.0,
+     "hi": 33.0,
+     "yes": 0.0
+    },
+    {
+     "label": "34\u00b0C",
+     "lo": 34.0,
+     "hi": 34.0,
+     "yes": 0.0
+    },
+    {
+     "label": "35\u00b0C",
+     "lo": 35.0,
+     "hi": 35.0,
+     "yes": 0.0
+    },
+    {
+     "label": "36\u00b0C or higher",
+     "lo": 36.0,
+     "hi": null,
+     "yes": 1.0
     }
    ],
-   "volume": 33615.30349
+   "volume": 18034.535711000004
   },
   {
    "city": "Chengdu",
@@ -44282,86 +44200,86 @@
    "volume": 35336.339513000006
   },
   {
-   "city": "Chicago",
-   "date": "2026-10-10",
-   "slug": "highest-temperature-in-chicago-on-october-10-2026",
-   "station": null,
-   "unit": "F",
+   "city": "Chengdu",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-chengdu-on-december-10-2026",
+   "station": "ZUUU",
+   "unit": "C",
    "closed": true,
    "winner": {
-    "label": "80-81\u00b0F",
-    "lo": 80.0,
-    "hi": 81.0
+    "label": "12\u00b0C",
+    "lo": 12.0,
+    "hi": 12.0
    },
    "brackets": [
     {
-     "label": "71\u00b0F or below",
+     "label": "7\u00b0C or below",
      "lo": null,
-     "hi": 71.0,
+     "hi": 7.0,
      "yes": 0.0
     },
     {
-     "label": "72-73\u00b0F",
-     "lo": 72.0,
-     "hi": 73.0,
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
      "yes": 0.0
     },
     {
-     "label": "74-75\u00b0F",
-     "lo": 74.0,
-     "hi": 75.0,
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
      "yes": 0.0
     },
     {
-     "label": "76-77\u00b0F",
-     "lo": 76.0,
-     "hi": 77.0,
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
      "yes": 0.0
     },
     {
-     "label": "78-79\u00b0F",
-     "lo": 78.0,
-     "hi": 79.0,
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
      "yes": 0.0
     },
     {
-     "label": "80-81\u00b0F",
-     "lo": 80.0,
-     "hi": 81.0,
+     "label": "12\u00b0C",
+     "lo": 12.0,
+     "hi": 12.0,
      "yes": 1.0
     },
     {
-     "label": "82-83\u00b0F",
-     "lo": 82.0,
-     "hi": 83.0,
+     "label": "13\u00b0C",
+     "lo": 13.0,
+     "hi": 13.0,
      "yes": 0.0
     },
     {
-     "label": "84-85\u00b0F",
-     "lo": 84.0,
-     "hi": 85.0,
+     "label": "14\u00b0C",
+     "lo": 14.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "86-87\u00b0F",
-     "lo": 86.0,
-     "hi": 87.0,
+     "label": "15\u00b0C",
+     "lo": 15.0,
+     "hi": 15.0,
      "yes": 0.0
     },
     {
-     "label": "88-89\u00b0F",
-     "lo": 88.0,
-     "hi": 89.0,
+     "label": "16\u00b0C",
+     "lo": 16.0,
+     "hi": 16.0,
      "yes": 0.0
     },
     {
-     "label": "90\u00b0F or higher",
-     "lo": 90.0,
+     "label": "17\u00b0C or higher",
+     "lo": 17.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 24904.618214000002
+   "volume": 16724.423434
   },
   {
    "city": "Chicago",
@@ -49202,86 +49120,86 @@
    "volume": 26706.756253
   },
   {
-   "city": "Chongqing",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-chongqing-on-october-11-2026",
-   "station": null,
-   "unit": "C",
+   "city": "Chicago",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-chicago-on-december-10-2026",
+   "station": "KORD",
+   "unit": "F",
    "closed": true,
    "winner": {
-    "label": "25\u00b0C",
-    "lo": 25.0,
-    "hi": 25.0
+    "label": "44-45\u00b0F",
+    "lo": 44.0,
+    "hi": 45.0
    },
    "brackets": [
     {
-     "label": "21\u00b0C or below",
+     "label": "33\u00b0F or below",
      "lo": null,
-     "hi": 21.0,
+     "hi": 33.0,
      "yes": 0.0
     },
     {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
+     "label": "34-35\u00b0F",
+     "lo": 34.0,
+     "hi": 35.0,
      "yes": 0.0
     },
     {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
+     "label": "36-37\u00b0F",
+     "lo": 36.0,
+     "hi": 37.0,
      "yes": 0.0
     },
     {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
+     "label": "38-39\u00b0F",
+     "lo": 38.0,
+     "hi": 39.0,
      "yes": 0.0
     },
     {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
+     "label": "40-41\u00b0F",
+     "lo": 40.0,
+     "hi": 41.0,
+     "yes": 0.0
+    },
+    {
+     "label": "42-43\u00b0F",
+     "lo": 42.0,
+     "hi": 43.0,
+     "yes": 0.0
+    },
+    {
+     "label": "44-45\u00b0F",
+     "lo": 44.0,
+     "hi": 45.0,
      "yes": 1.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "46-47\u00b0F",
+     "lo": 46.0,
+     "hi": 47.0,
      "yes": 0.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "48-49\u00b0F",
+     "lo": 48.0,
+     "hi": 49.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "50-51\u00b0F",
+     "lo": 50.0,
+     "hi": 51.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
-     "yes": 0.0
-    },
-    {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
-     "yes": 0.0
-    },
-    {
-     "label": "31\u00b0C or higher",
-     "lo": 31.0,
+     "label": "52\u00b0F or higher",
+     "lo": 52.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 60691.909940000005
+   "volume": 24669.06392
   },
   {
    "city": "Chongqing",
@@ -54122,86 +54040,86 @@
    "volume": 18632.171534
   },
   {
-   "city": "Dallas",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-dallas-on-october-11-2026",
-   "station": null,
-   "unit": "F",
+   "city": "Chongqing",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-chongqing-on-december-10-2026",
+   "station": "ZUCK",
+   "unit": "C",
    "closed": true,
    "winner": {
-    "label": "90-91\u00b0F",
-    "lo": 90.0,
-    "hi": 91.0
+    "label": "12\u00b0C",
+    "lo": 12.0,
+    "hi": 12.0
    },
    "brackets": [
     {
-     "label": "79\u00b0F or below",
+     "label": "7\u00b0C or below",
      "lo": null,
-     "hi": 79.0,
+     "hi": 7.0,
      "yes": 0.0
     },
     {
-     "label": "80-81\u00b0F",
-     "lo": 80.0,
-     "hi": 81.0,
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
      "yes": 0.0
     },
     {
-     "label": "82-83\u00b0F",
-     "lo": 82.0,
-     "hi": 83.0,
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
      "yes": 0.0
     },
     {
-     "label": "84-85\u00b0F",
-     "lo": 84.0,
-     "hi": 85.0,
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
      "yes": 0.0
     },
     {
-     "label": "86-87\u00b0F",
-     "lo": 86.0,
-     "hi": 87.0,
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
      "yes": 0.0
     },
     {
-     "label": "88-89\u00b0F",
-     "lo": 88.0,
-     "hi": 89.0,
-     "yes": 0.0
-    },
-    {
-     "label": "90-91\u00b0F",
-     "lo": 90.0,
-     "hi": 91.0,
+     "label": "12\u00b0C",
+     "lo": 12.0,
+     "hi": 12.0,
      "yes": 1.0
     },
     {
-     "label": "92-93\u00b0F",
-     "lo": 92.0,
-     "hi": 93.0,
+     "label": "13\u00b0C",
+     "lo": 13.0,
+     "hi": 13.0,
      "yes": 0.0
     },
     {
-     "label": "94-95\u00b0F",
-     "lo": 94.0,
-     "hi": 95.0,
+     "label": "14\u00b0C",
+     "lo": 14.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "96-97\u00b0F",
-     "lo": 96.0,
-     "hi": 97.0,
+     "label": "15\u00b0C",
+     "lo": 15.0,
+     "hi": 15.0,
      "yes": 0.0
     },
     {
-     "label": "98\u00b0F or higher",
-     "lo": 98.0,
+     "label": "16\u00b0C",
+     "lo": 16.0,
+     "hi": 16.0,
+     "yes": 0.0
+    },
+    {
+     "label": "17\u00b0C or higher",
+     "lo": 17.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 49425.90756899999
+   "volume": 19439.216919000002
   },
   {
    "city": "Dallas",
@@ -59042,86 +58960,86 @@
    "volume": 27013.520654
   },
   {
-   "city": "Denver",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-denver-on-october-11-2026",
-   "station": null,
+   "city": "Dallas",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-dallas-on-december-10-2026",
+   "station": "KDAL",
    "unit": "F",
    "closed": true,
    "winner": {
-    "label": "84-85\u00b0F",
-    "lo": 84.0,
-    "hi": 85.0
+    "label": "62-63\u00b0F",
+    "lo": 62.0,
+    "hi": 63.0
    },
    "brackets": [
     {
-     "label": "71\u00b0F or below",
+     "label": "51\u00b0F or below",
      "lo": null,
-     "hi": 71.0,
+     "hi": 51.0,
      "yes": 0.0
     },
     {
-     "label": "72-73\u00b0F",
-     "lo": 72.0,
-     "hi": 73.0,
+     "label": "52-53\u00b0F",
+     "lo": 52.0,
+     "hi": 53.0,
      "yes": 0.0
     },
     {
-     "label": "74-75\u00b0F",
-     "lo": 74.0,
-     "hi": 75.0,
+     "label": "54-55\u00b0F",
+     "lo": 54.0,
+     "hi": 55.0,
      "yes": 0.0
     },
     {
-     "label": "76-77\u00b0F",
-     "lo": 76.0,
-     "hi": 77.0,
+     "label": "56-57\u00b0F",
+     "lo": 56.0,
+     "hi": 57.0,
      "yes": 0.0
     },
     {
-     "label": "78-79\u00b0F",
-     "lo": 78.0,
-     "hi": 79.0,
+     "label": "58-59\u00b0F",
+     "lo": 58.0,
+     "hi": 59.0,
      "yes": 0.0
     },
     {
-     "label": "80-81\u00b0F",
-     "lo": 80.0,
-     "hi": 81.0,
+     "label": "60-61\u00b0F",
+     "lo": 60.0,
+     "hi": 61.0,
      "yes": 0.0
     },
     {
-     "label": "82-83\u00b0F",
-     "lo": 82.0,
-     "hi": 83.0,
-     "yes": 0.0
-    },
-    {
-     "label": "84-85\u00b0F",
-     "lo": 84.0,
-     "hi": 85.0,
+     "label": "62-63\u00b0F",
+     "lo": 62.0,
+     "hi": 63.0,
      "yes": 1.0
     },
     {
-     "label": "86-87\u00b0F",
-     "lo": 86.0,
-     "hi": 87.0,
+     "label": "64-65\u00b0F",
+     "lo": 64.0,
+     "hi": 65.0,
      "yes": 0.0
     },
     {
-     "label": "88-89\u00b0F",
-     "lo": 88.0,
-     "hi": 89.0,
+     "label": "66-67\u00b0F",
+     "lo": 66.0,
+     "hi": 67.0,
      "yes": 0.0
     },
     {
-     "label": "90\u00b0F or higher",
-     "lo": 90.0,
+     "label": "68-69\u00b0F",
+     "lo": 68.0,
+     "hi": 69.0,
+     "yes": 0.0
+    },
+    {
+     "label": "70\u00b0F or higher",
+     "lo": 70.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 32054.696980000004
+   "volume": 38066.750853000005
   },
   {
    "city": "Denver",
@@ -63962,86 +63880,86 @@
    "volume": 4020.664537
   },
   {
-   "city": "Guangzhou",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-guangzhou-on-october-11-2026",
-   "station": null,
-   "unit": "C",
+   "city": "Denver",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-denver-on-december-10-2026",
+   "station": "KDEN",
+   "unit": "F",
    "closed": true,
    "winner": {
-    "label": "34\u00b0C",
-    "lo": 34.0,
-    "hi": 34.0
+    "label": "56-57\u00b0F",
+    "lo": 56.0,
+    "hi": 57.0
    },
    "brackets": [
     {
-     "label": "27\u00b0C or below",
+     "label": "43\u00b0F or below",
      "lo": null,
-     "hi": 27.0,
+     "hi": 43.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "44-45\u00b0F",
+     "lo": 44.0,
+     "hi": 45.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
+     "label": "46-47\u00b0F",
+     "lo": 46.0,
+     "hi": 47.0,
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
+     "label": "48-49\u00b0F",
+     "lo": 48.0,
+     "hi": 49.0,
      "yes": 0.0
     },
     {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
+     "label": "50-51\u00b0F",
+     "lo": 50.0,
+     "hi": 51.0,
      "yes": 0.0
     },
     {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
+     "label": "52-53\u00b0F",
+     "lo": 52.0,
+     "hi": 53.0,
      "yes": 0.0
     },
     {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
+     "label": "54-55\u00b0F",
+     "lo": 54.0,
+     "hi": 55.0,
      "yes": 0.0
     },
     {
-     "label": "34\u00b0C",
-     "lo": 34.0,
-     "hi": 34.0,
+     "label": "56-57\u00b0F",
+     "lo": 56.0,
+     "hi": 57.0,
      "yes": 1.0
     },
     {
-     "label": "35\u00b0C",
-     "lo": 35.0,
-     "hi": 35.0,
+     "label": "58-59\u00b0F",
+     "lo": 58.0,
+     "hi": 59.0,
      "yes": 0.0
     },
     {
-     "label": "36\u00b0C",
-     "lo": 36.0,
-     "hi": 36.0,
+     "label": "60-61\u00b0F",
+     "lo": 60.0,
+     "hi": 61.0,
      "yes": 0.0
     },
     {
-     "label": "37\u00b0C or higher",
-     "lo": 37.0,
+     "label": "62\u00b0F or higher",
+     "lo": 62.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 38434.107157000006
+   "volume": 14997.741157
   },
   {
    "city": "Guangzhou",
@@ -68882,86 +68800,86 @@
    "volume": 31128.392374000003
   },
   {
-   "city": "Helsinki",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-helsinki-on-october-11-2026",
-   "station": null,
+   "city": "Guangzhou",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-guangzhou-on-december-10-2026",
+   "station": "ZGGG",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "7\u00b0C",
-    "lo": 7.0,
-    "hi": 7.0
+    "label": "18\u00b0C",
+    "lo": 18.0,
+    "hi": 18.0
    },
    "brackets": [
     {
-     "label": "3\u00b0C or below",
+     "label": "14\u00b0C or below",
      "lo": null,
-     "hi": 3.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "4\u00b0C",
-     "lo": 4.0,
-     "hi": 4.0,
+     "label": "15\u00b0C",
+     "lo": 15.0,
+     "hi": 15.0,
      "yes": 0.0
     },
     {
-     "label": "5\u00b0C",
-     "lo": 5.0,
-     "hi": 5.0,
+     "label": "16\u00b0C",
+     "lo": 16.0,
+     "hi": 16.0,
      "yes": 0.0
     },
     {
-     "label": "6\u00b0C",
-     "lo": 6.0,
-     "hi": 6.0,
+     "label": "17\u00b0C",
+     "lo": 17.0,
+     "hi": 17.0,
      "yes": 0.0
     },
     {
-     "label": "7\u00b0C",
-     "lo": 7.0,
-     "hi": 7.0,
+     "label": "18\u00b0C",
+     "lo": 18.0,
+     "hi": 18.0,
      "yes": 1.0
     },
     {
-     "label": "8\u00b0C",
-     "lo": 8.0,
-     "hi": 8.0,
+     "label": "19\u00b0C",
+     "lo": 19.0,
+     "hi": 19.0,
      "yes": 0.0
     },
     {
-     "label": "9\u00b0C",
-     "lo": 9.0,
-     "hi": 9.0,
+     "label": "20\u00b0C",
+     "lo": 20.0,
+     "hi": 20.0,
      "yes": 0.0
     },
     {
-     "label": "10\u00b0C",
-     "lo": 10.0,
-     "hi": 10.0,
+     "label": "21\u00b0C",
+     "lo": 21.0,
+     "hi": 21.0,
      "yes": 0.0
     },
     {
-     "label": "11\u00b0C",
-     "lo": 11.0,
-     "hi": 11.0,
+     "label": "22\u00b0C",
+     "lo": 22.0,
+     "hi": 22.0,
      "yes": 0.0
     },
     {
-     "label": "12\u00b0C",
-     "lo": 12.0,
-     "hi": 12.0,
+     "label": "23\u00b0C",
+     "lo": 23.0,
+     "hi": 23.0,
      "yes": 0.0
     },
     {
-     "label": "13\u00b0C or higher",
-     "lo": 13.0,
+     "label": "24\u00b0C or higher",
+     "lo": 24.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 42386.356402
+   "volume": 17984.003142
   },
   {
    "city": "Helsinki",
@@ -73802,86 +73720,86 @@
    "volume": 22510.833713
   },
   {
-   "city": "Hong Kong",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-hong-kong-on-october-11-2026",
-   "station": null,
+   "city": "Helsinki",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-helsinki-on-december-10-2026",
+   "station": "EFHK",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "31\u00b0C",
-    "lo": 31.0,
-    "hi": 31.0
+    "label": "-1\u00b0C",
+    "lo": -1.0,
+    "hi": -1.0
    },
    "brackets": [
     {
-     "label": "25\u00b0C or below",
+     "label": "-5\u00b0C or below",
      "lo": null,
-     "hi": 25.0,
+     "hi": -5.0,
      "yes": 0.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "-4\u00b0C",
+     "lo": -4.0,
+     "hi": -4.0,
      "yes": 0.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "-3\u00b0C",
+     "lo": -3.0,
+     "hi": -3.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "-2\u00b0C",
+     "lo": -2.0,
+     "hi": -2.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
-     "yes": 0.0
-    },
-    {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
-     "yes": 0.0
-    },
-    {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
+     "label": "-1\u00b0C",
+     "lo": -1.0,
+     "hi": -1.0,
      "yes": 1.0
     },
     {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
+     "label": "0\u00b0C",
+     "lo": 0.0,
+     "hi": 0.0,
      "yes": 0.0
     },
     {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
+     "label": "1\u00b0C",
+     "lo": 1.0,
+     "hi": 1.0,
      "yes": 0.0
     },
     {
-     "label": "34\u00b0C",
-     "lo": 34.0,
-     "hi": 34.0,
+     "label": "2\u00b0C",
+     "lo": 2.0,
+     "hi": 2.0,
      "yes": 0.0
     },
     {
-     "label": "35\u00b0C or higher",
-     "lo": 35.0,
+     "label": "3\u00b0C",
+     "lo": 3.0,
+     "hi": 3.0,
+     "yes": 0.0
+    },
+    {
+     "label": "4\u00b0C",
+     "lo": 4.0,
+     "hi": 4.0,
+     "yes": 0.0
+    },
+    {
+     "label": "5\u00b0C or higher",
+     "lo": 5.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 64043.68758700001
+   "volume": 23977.797207
   },
   {
    "city": "Hong Kong",
@@ -78722,86 +78640,86 @@
    "volume": 73963.232929
   },
   {
-   "city": "Houston",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-houston-on-october-11-2026",
+   "city": "Hong Kong",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-hong-kong-on-december-10-2026",
    "station": null,
-   "unit": "F",
+   "unit": "C",
    "closed": true,
    "winner": {
-    "label": "88-89\u00b0F",
-    "lo": 88.0,
-    "hi": 89.0
+    "label": "22\u00b0C",
+    "lo": 22.0,
+    "hi": 22.0
    },
    "brackets": [
     {
-     "label": "81\u00b0F or below",
+     "label": "17\u00b0C or below",
      "lo": null,
-     "hi": 81.0,
+     "hi": 17.0,
      "yes": 0.0
     },
     {
-     "label": "82-83\u00b0F",
-     "lo": 82.0,
-     "hi": 83.0,
+     "label": "18\u00b0C",
+     "lo": 18.0,
+     "hi": 18.0,
      "yes": 0.0
     },
     {
-     "label": "84-85\u00b0F",
-     "lo": 84.0,
-     "hi": 85.0,
+     "label": "19\u00b0C",
+     "lo": 19.0,
+     "hi": 19.0,
      "yes": 0.0
     },
     {
-     "label": "86-87\u00b0F",
-     "lo": 86.0,
-     "hi": 87.0,
+     "label": "20\u00b0C",
+     "lo": 20.0,
+     "hi": 20.0,
      "yes": 0.0
     },
     {
-     "label": "88-89\u00b0F",
-     "lo": 88.0,
-     "hi": 89.0,
+     "label": "21\u00b0C",
+     "lo": 21.0,
+     "hi": 21.0,
+     "yes": 0.0
+    },
+    {
+     "label": "22\u00b0C",
+     "lo": 22.0,
+     "hi": 22.0,
      "yes": 1.0
     },
     {
-     "label": "90-91\u00b0F",
-     "lo": 90.0,
-     "hi": 91.0,
+     "label": "23\u00b0C",
+     "lo": 23.0,
+     "hi": 23.0,
      "yes": 0.0
     },
     {
-     "label": "92-93\u00b0F",
-     "lo": 92.0,
-     "hi": 93.0,
+     "label": "24\u00b0C",
+     "lo": 24.0,
+     "hi": 24.0,
      "yes": 0.0
     },
     {
-     "label": "94-95\u00b0F",
-     "lo": 94.0,
-     "hi": 95.0,
+     "label": "25\u00b0C",
+     "lo": 25.0,
+     "hi": 25.0,
      "yes": 0.0
     },
     {
-     "label": "96-97\u00b0F",
-     "lo": 96.0,
-     "hi": 97.0,
+     "label": "26\u00b0C",
+     "lo": 26.0,
+     "hi": 26.0,
      "yes": 0.0
     },
     {
-     "label": "98-99\u00b0F",
-     "lo": 98.0,
-     "hi": 99.0,
-     "yes": 0.0
-    },
-    {
-     "label": "100\u00b0F or higher",
-     "lo": 100.0,
+     "label": "27\u00b0C or higher",
+     "lo": 27.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 36414.972362
+   "volume": 87033.710833
   },
   {
    "city": "Houston",
@@ -83642,86 +83560,86 @@
    "volume": 24691.232788
   },
   {
-   "city": "Istanbul",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-istanbul-on-october-11-2026",
-   "station": null,
-   "unit": "C",
+   "city": "Houston",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-houston-on-december-10-2026",
+   "station": "KHOU",
+   "unit": "F",
    "closed": true,
    "winner": {
-    "label": "27\u00b0C",
-    "lo": 27.0,
-    "hi": 27.0
+    "label": "68-69\u00b0F",
+    "lo": 68.0,
+    "hi": 69.0
    },
    "brackets": [
     {
-     "label": "21\u00b0C or below",
+     "label": "55\u00b0F or below",
      "lo": null,
-     "hi": 21.0,
+     "hi": 55.0,
      "yes": 0.0
     },
     {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
+     "label": "56-57\u00b0F",
+     "lo": 56.0,
+     "hi": 57.0,
      "yes": 0.0
     },
     {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
+     "label": "58-59\u00b0F",
+     "lo": 58.0,
+     "hi": 59.0,
      "yes": 0.0
     },
     {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
+     "label": "60-61\u00b0F",
+     "lo": 60.0,
+     "hi": 61.0,
      "yes": 0.0
     },
     {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
+     "label": "62-63\u00b0F",
+     "lo": 62.0,
+     "hi": 63.0,
      "yes": 0.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "64-65\u00b0F",
+     "lo": 64.0,
+     "hi": 65.0,
      "yes": 0.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "66-67\u00b0F",
+     "lo": 66.0,
+     "hi": 67.0,
+     "yes": 0.0
+    },
+    {
+     "label": "68-69\u00b0F",
+     "lo": 68.0,
+     "hi": 69.0,
      "yes": 1.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "70-71\u00b0F",
+     "lo": 70.0,
+     "hi": 71.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
+     "label": "72-73\u00b0F",
+     "lo": 72.0,
+     "hi": 73.0,
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
-     "yes": 0.0
-    },
-    {
-     "label": "31\u00b0C or higher",
-     "lo": 31.0,
+     "label": "74\u00b0F or higher",
+     "lo": 74.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 30738.895594
+   "volume": 23968.769413
   },
   {
    "city": "Istanbul",
@@ -88562,86 +88480,86 @@
    "volume": 9766.858519000001
   },
   {
-   "city": "Jeddah",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-jeddah-on-october-11-2026",
-   "station": null,
+   "city": "Istanbul",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-istanbul-on-december-10-2026",
+   "station": "LTFM",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "37\u00b0C",
-    "lo": 37.0,
-    "hi": 37.0
+    "label": "11\u00b0C",
+    "lo": 11.0,
+    "hi": 11.0
    },
    "brackets": [
     {
-     "label": "29\u00b0C or below",
+     "label": "4\u00b0C or below",
      "lo": null,
-     "hi": 29.0,
+     "hi": 4.0,
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
+     "label": "5\u00b0C",
+     "lo": 5.0,
+     "hi": 5.0,
      "yes": 0.0
     },
     {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
      "yes": 0.0
     },
     {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
      "yes": 0.0
     },
     {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
      "yes": 0.0
     },
     {
-     "label": "34\u00b0C",
-     "lo": 34.0,
-     "hi": 34.0,
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
      "yes": 0.0
     },
     {
-     "label": "35\u00b0C",
-     "lo": 35.0,
-     "hi": 35.0,
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
      "yes": 0.0
     },
     {
-     "label": "36\u00b0C",
-     "lo": 36.0,
-     "hi": 36.0,
-     "yes": 0.0
-    },
-    {
-     "label": "37\u00b0C",
-     "lo": 37.0,
-     "hi": 37.0,
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
      "yes": 1.0
     },
     {
-     "label": "38\u00b0C",
-     "lo": 38.0,
-     "hi": 38.0,
+     "label": "12\u00b0C",
+     "lo": 12.0,
+     "hi": 12.0,
      "yes": 0.0
     },
     {
-     "label": "39\u00b0C or higher",
-     "lo": 39.0,
+     "label": "13\u00b0C",
+     "lo": 13.0,
+     "hi": 13.0,
+     "yes": 0.0
+    },
+    {
+     "label": "14\u00b0C or higher",
+     "lo": 14.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 24956.181000999997
+   "volume": 7322.852326
   },
   {
    "city": "Jeddah",
@@ -93482,21 +93400,45 @@
    "volume": 7854.812596000001
   },
   {
-   "city": "Karachi",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-karachi-on-october-11-2026",
-   "station": null,
+   "city": "Jeddah",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-jeddah-on-december-10-2026",
+   "station": "OEJN",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "33\u00b0C",
-    "lo": 33.0,
-    "hi": 33.0
+    "label": "29\u00b0C",
+    "lo": 29.0,
+    "hi": 29.0
    },
    "brackets": [
     {
-     "label": "28\u00b0C or below",
+     "label": "24\u00b0C or below",
      "lo": null,
+     "hi": 24.0,
+     "yes": 0.0
+    },
+    {
+     "label": "25\u00b0C",
+     "lo": 25.0,
+     "hi": 25.0,
+     "yes": 0.0
+    },
+    {
+     "label": "26\u00b0C",
+     "lo": 26.0,
+     "hi": 26.0,
+     "yes": 0.0
+    },
+    {
+     "label": "27\u00b0C",
+     "lo": 27.0,
+     "hi": 27.0,
+     "yes": 0.0
+    },
+    {
+     "label": "28\u00b0C",
+     "lo": 28.0,
      "hi": 28.0,
      "yes": 0.0
     },
@@ -93504,7 +93446,7 @@
      "label": "29\u00b0C",
      "lo": 29.0,
      "hi": 29.0,
-     "yes": 0.0
+     "yes": 1.0
     },
     {
      "label": "30\u00b0C",
@@ -93528,40 +93470,16 @@
      "label": "33\u00b0C",
      "lo": 33.0,
      "hi": 33.0,
-     "yes": 1.0
+     "yes": 0.0
     },
     {
-     "label": "34\u00b0C",
+     "label": "34\u00b0C or higher",
      "lo": 34.0,
-     "hi": 34.0,
-     "yes": 0.0
-    },
-    {
-     "label": "35\u00b0C",
-     "lo": 35.0,
-     "hi": 35.0,
-     "yes": 0.0
-    },
-    {
-     "label": "36\u00b0C",
-     "lo": 36.0,
-     "hi": 36.0,
-     "yes": 0.0
-    },
-    {
-     "label": "37\u00b0C",
-     "lo": 37.0,
-     "hi": 37.0,
-     "yes": 0.0
-    },
-    {
-     "label": "38\u00b0C or higher",
-     "lo": 38.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 14715.995667000003
+   "volume": 11344.633771
   },
   {
    "city": "Karachi",
@@ -98402,21 +98320,39 @@
    "volume": 9693.432148
   },
   {
-   "city": "Kuala Lumpur",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-kuala-lumpur-on-october-11-2026",
-   "station": null,
+   "city": "Karachi",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-karachi-on-december-10-2026",
+   "station": "OPKC",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "33\u00b0C",
-    "lo": 33.0,
-    "hi": 33.0
+    "label": "29\u00b0C",
+    "lo": 29.0,
+    "hi": 29.0
    },
    "brackets": [
     {
-     "label": "27\u00b0C or below",
+     "label": "24\u00b0C or below",
      "lo": null,
+     "hi": 24.0,
+     "yes": 0.0
+    },
+    {
+     "label": "25\u00b0C",
+     "lo": 25.0,
+     "hi": 25.0,
+     "yes": 0.0
+    },
+    {
+     "label": "26\u00b0C",
+     "lo": 26.0,
+     "hi": 26.0,
+     "yes": 0.0
+    },
+    {
+     "label": "27\u00b0C",
+     "lo": 27.0,
      "hi": 27.0,
      "yes": 0.0
     },
@@ -98430,7 +98366,7 @@
      "label": "29\u00b0C",
      "lo": 29.0,
      "hi": 29.0,
-     "yes": 0.0
+     "yes": 1.0
     },
     {
      "label": "30\u00b0C",
@@ -98454,34 +98390,16 @@
      "label": "33\u00b0C",
      "lo": 33.0,
      "hi": 33.0,
-     "yes": 1.0
+     "yes": 0.0
     },
     {
-     "label": "34\u00b0C",
+     "label": "34\u00b0C or higher",
      "lo": 34.0,
-     "hi": 34.0,
-     "yes": 0.0
-    },
-    {
-     "label": "35\u00b0C",
-     "lo": 35.0,
-     "hi": 35.0,
-     "yes": 0.0
-    },
-    {
-     "label": "36\u00b0C",
-     "lo": 36.0,
-     "hi": 36.0,
-     "yes": 0.0
-    },
-    {
-     "label": "37\u00b0C or higher",
-     "lo": 37.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 24129.071227999997
+   "volume": 11144.448774
   },
   {
    "city": "Kuala Lumpur",
@@ -103322,86 +103240,86 @@
    "volume": 6699.528147
   },
   {
-   "city": "London",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-london-on-october-11-2026",
-   "station": null,
+   "city": "Kuala Lumpur",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-kuala-lumpur-on-december-10-2026",
+   "station": "WMKK",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "17\u00b0C",
-    "lo": 17.0,
-    "hi": 17.0
+    "label": "34\u00b0C",
+    "lo": 34.0,
+    "hi": 34.0
    },
    "brackets": [
     {
-     "label": "11\u00b0C or below",
+     "label": "28\u00b0C or below",
      "lo": null,
-     "hi": 11.0,
+     "hi": 28.0,
      "yes": 0.0
     },
     {
-     "label": "12\u00b0C",
-     "lo": 12.0,
-     "hi": 12.0,
+     "label": "29\u00b0C",
+     "lo": 29.0,
+     "hi": 29.0,
      "yes": 0.0
     },
     {
-     "label": "13\u00b0C",
-     "lo": 13.0,
-     "hi": 13.0,
+     "label": "30\u00b0C",
+     "lo": 30.0,
+     "hi": 30.0,
      "yes": 0.0
     },
     {
-     "label": "14\u00b0C",
-     "lo": 14.0,
-     "hi": 14.0,
+     "label": "31\u00b0C",
+     "lo": 31.0,
+     "hi": 31.0,
      "yes": 0.0
     },
     {
-     "label": "15\u00b0C",
-     "lo": 15.0,
-     "hi": 15.0,
+     "label": "32\u00b0C",
+     "lo": 32.0,
+     "hi": 32.0,
      "yes": 0.0
     },
     {
-     "label": "16\u00b0C",
-     "lo": 16.0,
-     "hi": 16.0,
+     "label": "33\u00b0C",
+     "lo": 33.0,
+     "hi": 33.0,
      "yes": 0.0
     },
     {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
+     "label": "34\u00b0C",
+     "lo": 34.0,
+     "hi": 34.0,
      "yes": 1.0
     },
     {
-     "label": "18\u00b0C",
-     "lo": 18.0,
-     "hi": 18.0,
+     "label": "35\u00b0C",
+     "lo": 35.0,
+     "hi": 35.0,
      "yes": 0.0
     },
     {
-     "label": "19\u00b0C",
-     "lo": 19.0,
-     "hi": 19.0,
+     "label": "36\u00b0C",
+     "lo": 36.0,
+     "hi": 36.0,
      "yes": 0.0
     },
     {
-     "label": "20\u00b0C",
-     "lo": 20.0,
-     "hi": 20.0,
+     "label": "37\u00b0C",
+     "lo": 37.0,
+     "hi": 37.0,
      "yes": 0.0
     },
     {
-     "label": "21\u00b0C or higher",
-     "lo": 21.0,
+     "label": "38\u00b0C or higher",
+     "lo": 38.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 48864.291163
+   "volume": 11992.498965
   },
   {
    "city": "London",
@@ -108240,6 +108158,88 @@
     }
    ],
    "volume": 29322.359811000002
+  },
+  {
+   "city": "London",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-london-on-december-10-2026",
+   "station": "EGLC",
+   "unit": "C",
+   "closed": true,
+   "winner": {
+    "label": "13\u00b0C",
+    "lo": 13.0,
+    "hi": 13.0
+   },
+   "brackets": [
+    {
+     "label": "7\u00b0C or below",
+     "lo": null,
+     "hi": 7.0,
+     "yes": 0.0
+    },
+    {
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
+     "yes": 0.0
+    },
+    {
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
+     "yes": 0.0
+    },
+    {
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
+     "yes": 0.0
+    },
+    {
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
+     "yes": 0.0
+    },
+    {
+     "label": "12\u00b0C",
+     "lo": 12.0,
+     "hi": 12.0,
+     "yes": 0.0
+    },
+    {
+     "label": "13\u00b0C",
+     "lo": 13.0,
+     "hi": 13.0,
+     "yes": 1.0
+    },
+    {
+     "label": "14\u00b0C",
+     "lo": 14.0,
+     "hi": 14.0,
+     "yes": 0.0
+    },
+    {
+     "label": "15\u00b0C",
+     "lo": 15.0,
+     "hi": 15.0,
+     "yes": 0.0
+    },
+    {
+     "label": "16\u00b0C",
+     "lo": 16.0,
+     "hi": 16.0,
+     "yes": 0.0
+    },
+    {
+     "label": "17\u00b0C or higher",
+     "lo": 17.0,
+     "hi": null,
+     "yes": 0.0
+    }
+   ],
+   "volume": 28583.106226
   },
   {
    "city": "Los Angeles",
@@ -113163,88 +113163,6 @@
   },
   {
    "city": "Lucknow",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-lucknow-on-october-11-2026",
-   "station": null,
-   "unit": "C",
-   "closed": true,
-   "winner": {
-    "label": "31\u00b0C",
-    "lo": 31.0,
-    "hi": 31.0
-   },
-   "brackets": [
-    {
-     "label": "26\u00b0C or below",
-     "lo": null,
-     "hi": 26.0,
-     "yes": 0.0
-    },
-    {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
-     "yes": 0.0
-    },
-    {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
-     "yes": 0.0
-    },
-    {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
-     "yes": 0.0
-    },
-    {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
-     "yes": 0.0
-    },
-    {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
-     "yes": 1.0
-    },
-    {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
-     "yes": 0.0
-    },
-    {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
-     "yes": 0.0
-    },
-    {
-     "label": "34\u00b0C",
-     "lo": 34.0,
-     "hi": 34.0,
-     "yes": 0.0
-    },
-    {
-     "label": "35\u00b0C",
-     "lo": 35.0,
-     "hi": 35.0,
-     "yes": 0.0
-    },
-    {
-     "label": "36\u00b0C or higher",
-     "lo": 36.0,
-     "hi": null,
-     "yes": 0.0
-    }
-   ],
-   "volume": 21467.804788999998
-  },
-  {
-   "city": "Lucknow",
    "date": "2026-10-12",
    "slug": "highest-temperature-in-lucknow-on-october-12-2026",
    "station": null,
@@ -118082,27 +118000,21 @@
    "volume": 22670.877685000003
   },
   {
-   "city": "Madrid",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-madrid-on-october-11-2026",
-   "station": null,
+   "city": "Lucknow",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-lucknow-on-december-10-2026",
+   "station": "VILK",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "25\u00b0C",
-    "lo": 25.0,
-    "hi": 25.0
+    "label": "26\u00b0C",
+    "lo": 26.0,
+    "hi": 26.0
    },
    "brackets": [
     {
-     "label": "19\u00b0C or below",
+     "label": "20\u00b0C or below",
      "lo": null,
-     "hi": 19.0,
-     "yes": 0.0
-    },
-    {
-     "label": "20\u00b0C",
-     "lo": 20.0,
      "hi": 20.0,
      "yes": 0.0
     },
@@ -118134,13 +118046,13 @@
      "label": "25\u00b0C",
      "lo": 25.0,
      "hi": 25.0,
-     "yes": 1.0
+     "yes": 0.0
     },
     {
      "label": "26\u00b0C",
      "lo": 26.0,
      "hi": 26.0,
-     "yes": 0.0
+     "yes": 1.0
     },
     {
      "label": "27\u00b0C",
@@ -118155,13 +118067,19 @@
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C or higher",
+     "label": "29\u00b0C",
      "lo": 29.0,
+     "hi": 29.0,
+     "yes": 0.0
+    },
+    {
+     "label": "30\u00b0C or higher",
+     "lo": 30.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 34305.902055
+   "volume": 28062.924396
   },
   {
    "city": "Madrid",
@@ -123002,86 +122920,86 @@
    "volume": 32458.087537000003
   },
   {
-   "city": "Manila",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-manila-on-october-11-2026",
-   "station": null,
+   "city": "Madrid",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-madrid-on-december-10-2026",
+   "station": "LEMD",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "30\u00b0C",
-    "lo": 30.0,
-    "hi": 30.0
+    "label": "13\u00b0C",
+    "lo": 13.0,
+    "hi": 13.0
    },
    "brackets": [
     {
-     "label": "27\u00b0C or below",
+     "label": "5\u00b0C or below",
      "lo": null,
-     "hi": 27.0,
+     "hi": 5.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
+     "yes": 0.0
+    },
+    {
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
+     "yes": 0.0
+    },
+    {
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
+     "yes": 0.0
+    },
+    {
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
+     "yes": 0.0
+    },
+    {
+     "label": "12\u00b0C",
+     "lo": 12.0,
+     "hi": 12.0,
+     "yes": 0.0
+    },
+    {
+     "label": "13\u00b0C",
+     "lo": 13.0,
+     "hi": 13.0,
      "yes": 1.0
     },
     {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
+     "label": "14\u00b0C",
+     "lo": 14.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
-     "yes": 0.0
-    },
-    {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
-     "yes": 0.0
-    },
-    {
-     "label": "34\u00b0C",
-     "lo": 34.0,
-     "hi": 34.0,
-     "yes": 0.0
-    },
-    {
-     "label": "35\u00b0C",
-     "lo": 35.0,
-     "hi": 35.0,
-     "yes": 0.0
-    },
-    {
-     "label": "36\u00b0C",
-     "lo": 36.0,
-     "hi": 36.0,
-     "yes": 0.0
-    },
-    {
-     "label": "37\u00b0C or higher",
-     "lo": 37.0,
+     "label": "15\u00b0C or higher",
+     "lo": 15.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 31384.766942
+   "volume": 31173.755761
   },
   {
    "city": "Manila",
@@ -127922,86 +127840,86 @@
    "volume": 8973.445277
   },
   {
-   "city": "Mexico City",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-mexico-city-on-october-11-2026",
-   "station": null,
+   "city": "Manila",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-manila-on-december-10-2026",
+   "station": "RPLL",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "25\u00b0C",
-    "lo": 25.0,
-    "hi": 25.0
+    "label": "33\u00b0C",
+    "lo": 33.0,
+    "hi": 33.0
    },
    "brackets": [
     {
-     "label": "16\u00b0C or below",
+     "label": "28\u00b0C or below",
      "lo": null,
-     "hi": 16.0,
+     "hi": 28.0,
      "yes": 0.0
     },
     {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
+     "label": "29\u00b0C",
+     "lo": 29.0,
+     "hi": 29.0,
      "yes": 0.0
     },
     {
-     "label": "18\u00b0C",
-     "lo": 18.0,
-     "hi": 18.0,
+     "label": "30\u00b0C",
+     "lo": 30.0,
+     "hi": 30.0,
      "yes": 0.0
     },
     {
-     "label": "19\u00b0C",
-     "lo": 19.0,
-     "hi": 19.0,
+     "label": "31\u00b0C",
+     "lo": 31.0,
+     "hi": 31.0,
      "yes": 0.0
     },
     {
-     "label": "20\u00b0C",
-     "lo": 20.0,
-     "hi": 20.0,
+     "label": "32\u00b0C",
+     "lo": 32.0,
+     "hi": 32.0,
      "yes": 0.0
     },
     {
-     "label": "21\u00b0C",
-     "lo": 21.0,
-     "hi": 21.0,
-     "yes": 0.0
-    },
-    {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
-     "yes": 0.0
-    },
-    {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
-     "yes": 0.0
-    },
-    {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
-     "yes": 0.0
-    },
-    {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
+     "label": "33\u00b0C",
+     "lo": 33.0,
+     "hi": 33.0,
      "yes": 1.0
     },
     {
-     "label": "26\u00b0C or higher",
-     "lo": 26.0,
+     "label": "34\u00b0C",
+     "lo": 34.0,
+     "hi": 34.0,
+     "yes": 0.0
+    },
+    {
+     "label": "35\u00b0C",
+     "lo": 35.0,
+     "hi": 35.0,
+     "yes": 0.0
+    },
+    {
+     "label": "36\u00b0C",
+     "lo": 36.0,
+     "hi": 36.0,
+     "yes": 0.0
+    },
+    {
+     "label": "37\u00b0C",
+     "lo": 37.0,
+     "hi": 37.0,
+     "yes": 0.0
+    },
+    {
+     "label": "38\u00b0C or higher",
+     "lo": 38.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 20522.865424000003
+   "volume": 10593.295918
   },
   {
    "city": "Mexico City",
@@ -132842,86 +132760,86 @@
    "volume": 16264.809148
   },
   {
-   "city": "Miami",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-miami-on-october-11-2026",
-   "station": null,
-   "unit": "F",
+   "city": "Mexico City",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-mexico-city-on-december-10-2026",
+   "station": "MMMX",
+   "unit": "C",
    "closed": true,
    "winner": {
-    "label": "90-91\u00b0F",
-    "lo": 90.0,
-    "hi": 91.0
+    "label": "22\u00b0C",
+    "lo": 22.0,
+    "hi": 22.0
    },
    "brackets": [
     {
-     "label": "81\u00b0F or below",
+     "label": "14\u00b0C or below",
      "lo": null,
-     "hi": 81.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "82-83\u00b0F",
-     "lo": 82.0,
-     "hi": 83.0,
+     "label": "15\u00b0C",
+     "lo": 15.0,
+     "hi": 15.0,
      "yes": 0.0
     },
     {
-     "label": "84-85\u00b0F",
-     "lo": 84.0,
-     "hi": 85.0,
+     "label": "16\u00b0C",
+     "lo": 16.0,
+     "hi": 16.0,
      "yes": 0.0
     },
     {
-     "label": "86-87\u00b0F",
-     "lo": 86.0,
-     "hi": 87.0,
+     "label": "17\u00b0C",
+     "lo": 17.0,
+     "hi": 17.0,
      "yes": 0.0
     },
     {
-     "label": "88-89\u00b0F",
-     "lo": 88.0,
-     "hi": 89.0,
+     "label": "18\u00b0C",
+     "lo": 18.0,
+     "hi": 18.0,
      "yes": 0.0
     },
     {
-     "label": "90-91\u00b0F",
-     "lo": 90.0,
-     "hi": 91.0,
+     "label": "19\u00b0C",
+     "lo": 19.0,
+     "hi": 19.0,
+     "yes": 0.0
+    },
+    {
+     "label": "20\u00b0C",
+     "lo": 20.0,
+     "hi": 20.0,
+     "yes": 0.0
+    },
+    {
+     "label": "21\u00b0C",
+     "lo": 21.0,
+     "hi": 21.0,
+     "yes": 0.0
+    },
+    {
+     "label": "22\u00b0C",
+     "lo": 22.0,
+     "hi": 22.0,
      "yes": 1.0
     },
     {
-     "label": "92-93\u00b0F",
-     "lo": 92.0,
-     "hi": 93.0,
+     "label": "23\u00b0C",
+     "lo": 23.0,
+     "hi": 23.0,
      "yes": 0.0
     },
     {
-     "label": "94-95\u00b0F",
-     "lo": 94.0,
-     "hi": 95.0,
-     "yes": 0.0
-    },
-    {
-     "label": "96-97\u00b0F",
-     "lo": 96.0,
-     "hi": 97.0,
-     "yes": 0.0
-    },
-    {
-     "label": "98-99\u00b0F",
-     "lo": 98.0,
-     "hi": 99.0,
-     "yes": 0.0
-    },
-    {
-     "label": "100\u00b0F or higher",
-     "lo": 100.0,
+     "label": "24\u00b0C or higher",
+     "lo": 24.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 33813.704888
+   "volume": 15934.015736
   },
   {
    "city": "Miami",
@@ -137762,86 +137680,86 @@
    "volume": 29652.638373
   },
   {
-   "city": "Milan",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-milan-on-october-11-2026",
-   "station": null,
-   "unit": "C",
+   "city": "Miami",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-miami-on-december-10-2026",
+   "station": "KMIA",
+   "unit": "F",
    "closed": true,
    "winner": {
-    "label": "21\u00b0C",
-    "lo": 21.0,
-    "hi": 21.0
+    "label": "86-87\u00b0F",
+    "lo": 86.0,
+    "hi": 87.0
    },
    "brackets": [
     {
-     "label": "14\u00b0C or below",
+     "label": "77\u00b0F or below",
      "lo": null,
-     "hi": 14.0,
+     "hi": 77.0,
      "yes": 0.0
     },
     {
-     "label": "15\u00b0C",
-     "lo": 15.0,
-     "hi": 15.0,
+     "label": "78-79\u00b0F",
+     "lo": 78.0,
+     "hi": 79.0,
      "yes": 0.0
     },
     {
-     "label": "16\u00b0C",
-     "lo": 16.0,
-     "hi": 16.0,
+     "label": "80-81\u00b0F",
+     "lo": 80.0,
+     "hi": 81.0,
      "yes": 0.0
     },
     {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
+     "label": "82-83\u00b0F",
+     "lo": 82.0,
+     "hi": 83.0,
      "yes": 0.0
     },
     {
-     "label": "18\u00b0C",
-     "lo": 18.0,
-     "hi": 18.0,
+     "label": "84-85\u00b0F",
+     "lo": 84.0,
+     "hi": 85.0,
      "yes": 0.0
     },
     {
-     "label": "19\u00b0C",
-     "lo": 19.0,
-     "hi": 19.0,
-     "yes": 0.0
-    },
-    {
-     "label": "20\u00b0C",
-     "lo": 20.0,
-     "hi": 20.0,
-     "yes": 0.0
-    },
-    {
-     "label": "21\u00b0C",
-     "lo": 21.0,
-     "hi": 21.0,
+     "label": "86-87\u00b0F",
+     "lo": 86.0,
+     "hi": 87.0,
      "yes": 1.0
     },
     {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
+     "label": "88-89\u00b0F",
+     "lo": 88.0,
+     "hi": 89.0,
      "yes": 0.0
     },
     {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
+     "label": "90-91\u00b0F",
+     "lo": 90.0,
+     "hi": 91.0,
      "yes": 0.0
     },
     {
-     "label": "24\u00b0C or higher",
-     "lo": 24.0,
+     "label": "92-93\u00b0F",
+     "lo": 92.0,
+     "hi": 93.0,
+     "yes": 0.0
+    },
+    {
+     "label": "94-95\u00b0F",
+     "lo": 94.0,
+     "hi": 95.0,
+     "yes": 0.0
+    },
+    {
+     "label": "96\u00b0F or higher",
+     "lo": 96.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 32387.623552999998
+   "volume": 25926.054348
   },
   {
    "city": "Milan",
@@ -142682,21 +142600,69 @@
    "volume": 27097.897151
   },
   {
-   "city": "Moscow",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-moscow-on-october-11-2026",
-   "station": null,
+   "city": "Milan",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-milan-on-december-10-2026",
+   "station": "LIMC",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "15\u00b0C",
-    "lo": 15.0,
-    "hi": 15.0
+    "label": "10\u00b0C",
+    "lo": 10.0,
+    "hi": 10.0
    },
    "brackets": [
     {
-     "label": "9\u00b0C or below",
+     "label": "1\u00b0C or below",
      "lo": null,
+     "hi": 1.0,
+     "yes": 0.0
+    },
+    {
+     "label": "2\u00b0C",
+     "lo": 2.0,
+     "hi": 2.0,
+     "yes": 0.0
+    },
+    {
+     "label": "3\u00b0C",
+     "lo": 3.0,
+     "hi": 3.0,
+     "yes": 0.0
+    },
+    {
+     "label": "4\u00b0C",
+     "lo": 4.0,
+     "hi": 4.0,
+     "yes": 0.0
+    },
+    {
+     "label": "5\u00b0C",
+     "lo": 5.0,
+     "hi": 5.0,
+     "yes": 0.0
+    },
+    {
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
+     "yes": 0.0
+    },
+    {
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
+     "yes": 0.0
+    },
+    {
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
+     "yes": 0.0
+    },
+    {
+     "label": "9\u00b0C",
+     "lo": 9.0,
      "hi": 9.0,
      "yes": 0.0
     },
@@ -142704,64 +142670,16 @@
      "label": "10\u00b0C",
      "lo": 10.0,
      "hi": 10.0,
-     "yes": 0.0
-    },
-    {
-     "label": "11\u00b0C",
-     "lo": 11.0,
-     "hi": 11.0,
-     "yes": 0.0
-    },
-    {
-     "label": "12\u00b0C",
-     "lo": 12.0,
-     "hi": 12.0,
-     "yes": 0.0
-    },
-    {
-     "label": "13\u00b0C",
-     "lo": 13.0,
-     "hi": 13.0,
-     "yes": 0.0
-    },
-    {
-     "label": "14\u00b0C",
-     "lo": 14.0,
-     "hi": 14.0,
-     "yes": 0.0
-    },
-    {
-     "label": "15\u00b0C",
-     "lo": 15.0,
-     "hi": 15.0,
      "yes": 1.0
     },
     {
-     "label": "16\u00b0C",
-     "lo": 16.0,
-     "hi": 16.0,
-     "yes": 0.0
-    },
-    {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
-     "yes": 0.0
-    },
-    {
-     "label": "18\u00b0C",
-     "lo": 18.0,
-     "hi": 18.0,
-     "yes": 0.0
-    },
-    {
-     "label": "19\u00b0C or higher",
-     "lo": 19.0,
+     "label": "11\u00b0C or higher",
+     "lo": 11.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 21671.011659
+   "volume": 40277.133138000005
   },
   {
    "city": "Moscow",
@@ -147602,86 +147520,86 @@
    "volume": 17754.024678
   },
   {
-   "city": "Munich",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-munich-on-october-11-2026",
-   "station": null,
+   "city": "Moscow",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-moscow-on-december-10-2026",
+   "station": "UUWW",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "14\u00b0C",
-    "lo": 14.0,
-    "hi": 14.0
+    "label": "-5\u00b0C",
+    "lo": -5.0,
+    "hi": -5.0
    },
    "brackets": [
     {
-     "label": "9\u00b0C or below",
+     "label": "-12\u00b0C or below",
      "lo": null,
-     "hi": 9.0,
+     "hi": -12.0,
      "yes": 0.0
     },
     {
-     "label": "10\u00b0C",
-     "lo": 10.0,
-     "hi": 10.0,
+     "label": "-11\u00b0C",
+     "lo": -11.0,
+     "hi": -11.0,
      "yes": 0.0
     },
     {
-     "label": "11\u00b0C",
-     "lo": 11.0,
-     "hi": 11.0,
+     "label": "-10\u00b0C",
+     "lo": -10.0,
+     "hi": -10.0,
      "yes": 0.0
     },
     {
-     "label": "12\u00b0C",
-     "lo": 12.0,
-     "hi": 12.0,
+     "label": "-9\u00b0C",
+     "lo": -9.0,
+     "hi": -9.0,
      "yes": 0.0
     },
     {
-     "label": "13\u00b0C",
-     "lo": 13.0,
-     "hi": 13.0,
+     "label": "-8\u00b0C",
+     "lo": -8.0,
+     "hi": -8.0,
      "yes": 0.0
     },
     {
-     "label": "14\u00b0C",
-     "lo": 14.0,
-     "hi": 14.0,
+     "label": "-7\u00b0C",
+     "lo": -7.0,
+     "hi": -7.0,
+     "yes": 0.0
+    },
+    {
+     "label": "-6\u00b0C",
+     "lo": -6.0,
+     "hi": -6.0,
+     "yes": 0.0
+    },
+    {
+     "label": "-5\u00b0C",
+     "lo": -5.0,
+     "hi": -5.0,
      "yes": 1.0
     },
     {
-     "label": "15\u00b0C",
-     "lo": 15.0,
-     "hi": 15.0,
+     "label": "-4\u00b0C",
+     "lo": -4.0,
+     "hi": -4.0,
      "yes": 0.0
     },
     {
-     "label": "16\u00b0C",
-     "lo": 16.0,
-     "hi": 16.0,
+     "label": "-3\u00b0C",
+     "lo": -3.0,
+     "hi": -3.0,
      "yes": 0.0
     },
     {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
-     "yes": 0.0
-    },
-    {
-     "label": "18\u00b0C",
-     "lo": 18.0,
-     "hi": 18.0,
-     "yes": 0.0
-    },
-    {
-     "label": "19\u00b0C or higher",
-     "lo": 19.0,
+     "label": "-2\u00b0C or higher",
+     "lo": -2.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 32972.261178
+   "volume": 25892.328242000003
   },
   {
    "city": "Munich",
@@ -152522,86 +152440,86 @@
    "volume": 36917.034717
   },
   {
-   "city": "NYC",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-nyc-on-october-11-2026",
-   "station": null,
-   "unit": "F",
+   "city": "Munich",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-munich-on-december-10-2026",
+   "station": "EDDM",
+   "unit": "C",
    "closed": true,
    "winner": {
-    "label": "60-61\u00b0F",
-    "lo": 60.0,
-    "hi": 61.0
+    "label": "8\u00b0C",
+    "lo": 8.0,
+    "hi": 8.0
    },
    "brackets": [
     {
-     "label": "55\u00b0F or below",
+     "label": "1\u00b0C or below",
      "lo": null,
-     "hi": 55.0,
+     "hi": 1.0,
      "yes": 0.0
     },
     {
-     "label": "56-57\u00b0F",
-     "lo": 56.0,
-     "hi": 57.0,
+     "label": "2\u00b0C",
+     "lo": 2.0,
+     "hi": 2.0,
      "yes": 0.0
     },
     {
-     "label": "58-59\u00b0F",
-     "lo": 58.0,
-     "hi": 59.0,
+     "label": "3\u00b0C",
+     "lo": 3.0,
+     "hi": 3.0,
      "yes": 0.0
     },
     {
-     "label": "60-61\u00b0F",
-     "lo": 60.0,
-     "hi": 61.0,
+     "label": "4\u00b0C",
+     "lo": 4.0,
+     "hi": 4.0,
+     "yes": 0.0
+    },
+    {
+     "label": "5\u00b0C",
+     "lo": 5.0,
+     "hi": 5.0,
+     "yes": 0.0
+    },
+    {
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
+     "yes": 0.0
+    },
+    {
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
+     "yes": 0.0
+    },
+    {
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
      "yes": 1.0
     },
     {
-     "label": "62-63\u00b0F",
-     "lo": 62.0,
-     "hi": 63.0,
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
      "yes": 0.0
     },
     {
-     "label": "64-65\u00b0F",
-     "lo": 64.0,
-     "hi": 65.0,
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
      "yes": 0.0
     },
     {
-     "label": "66-67\u00b0F",
-     "lo": 66.0,
-     "hi": 67.0,
-     "yes": 0.0
-    },
-    {
-     "label": "68-69\u00b0F",
-     "lo": 68.0,
-     "hi": 69.0,
-     "yes": 0.0
-    },
-    {
-     "label": "70-71\u00b0F",
-     "lo": 70.0,
-     "hi": 71.0,
-     "yes": 0.0
-    },
-    {
-     "label": "72-73\u00b0F",
-     "lo": 72.0,
-     "hi": 73.0,
-     "yes": 0.0
-    },
-    {
-     "label": "74\u00b0F or higher",
-     "lo": 74.0,
+     "label": "11\u00b0C or higher",
+     "lo": 11.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 91673.47240000003
+   "volume": 40453.649343000005
   },
   {
    "city": "NYC",
@@ -157442,86 +157360,86 @@
    "volume": 29452.886758
   },
   {
-   "city": "Panama City",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-panama-city-on-october-11-2026",
-   "station": null,
-   "unit": "C",
+   "city": "NYC",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-nyc-on-december-10-2026",
+   "station": "KLGA",
+   "unit": "F",
    "closed": true,
    "winner": {
-    "label": "31\u00b0C",
-    "lo": 31.0,
-    "hi": 31.0
+    "label": "48-49\u00b0F",
+    "lo": 48.0,
+    "hi": 49.0
    },
    "brackets": [
     {
-     "label": "24\u00b0C or below",
+     "label": "41\u00b0F or below",
      "lo": null,
-     "hi": 24.0,
+     "hi": 41.0,
      "yes": 0.0
     },
     {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
+     "label": "42-43\u00b0F",
+     "lo": 42.0,
+     "hi": 43.0,
      "yes": 0.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "44-45\u00b0F",
+     "lo": 44.0,
+     "hi": 45.0,
      "yes": 0.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "46-47\u00b0F",
+     "lo": 46.0,
+     "hi": 47.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
-     "yes": 0.0
-    },
-    {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
-     "yes": 0.0
-    },
-    {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
-     "yes": 0.0
-    },
-    {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
+     "label": "48-49\u00b0F",
+     "lo": 48.0,
+     "hi": 49.0,
      "yes": 1.0
     },
     {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
+     "label": "50-51\u00b0F",
+     "lo": 50.0,
+     "hi": 51.0,
      "yes": 0.0
     },
     {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
+     "label": "52-53\u00b0F",
+     "lo": 52.0,
+     "hi": 53.0,
      "yes": 0.0
     },
     {
-     "label": "34\u00b0C or higher",
-     "lo": 34.0,
+     "label": "54-55\u00b0F",
+     "lo": 54.0,
+     "hi": 55.0,
+     "yes": 0.0
+    },
+    {
+     "label": "56-57\u00b0F",
+     "lo": 56.0,
+     "hi": 57.0,
+     "yes": 0.0
+    },
+    {
+     "label": "58-59\u00b0F",
+     "lo": 58.0,
+     "hi": 59.0,
+     "yes": 0.0
+    },
+    {
+     "label": "60\u00b0F or higher",
+     "lo": 60.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 24272.526283000003
+   "volume": 38636.424514000006
   },
   {
    "city": "Panama City",
@@ -162362,86 +162280,86 @@
    "volume": 2913.5020930000005
   },
   {
-   "city": "Paris",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-paris-on-october-11-2026",
-   "station": null,
+   "city": "Panama City",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-panama-city-on-december-10-2026",
+   "station": "MPMG",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "17\u00b0C",
-    "lo": 17.0,
-    "hi": 17.0
+    "label": "32\u00b0C",
+    "lo": 32.0,
+    "hi": 32.0
    },
    "brackets": [
     {
-     "label": "10\u00b0C or below",
+     "label": "25\u00b0C or below",
      "lo": null,
-     "hi": 10.0,
+     "hi": 25.0,
      "yes": 0.0
     },
     {
-     "label": "11\u00b0C",
-     "lo": 11.0,
-     "hi": 11.0,
+     "label": "26\u00b0C",
+     "lo": 26.0,
+     "hi": 26.0,
      "yes": 0.0
     },
     {
-     "label": "12\u00b0C",
-     "lo": 12.0,
-     "hi": 12.0,
+     "label": "27\u00b0C",
+     "lo": 27.0,
+     "hi": 27.0,
      "yes": 0.0
     },
     {
-     "label": "13\u00b0C",
-     "lo": 13.0,
-     "hi": 13.0,
+     "label": "28\u00b0C",
+     "lo": 28.0,
+     "hi": 28.0,
      "yes": 0.0
     },
     {
-     "label": "14\u00b0C",
-     "lo": 14.0,
-     "hi": 14.0,
+     "label": "29\u00b0C",
+     "lo": 29.0,
+     "hi": 29.0,
      "yes": 0.0
     },
     {
-     "label": "15\u00b0C",
-     "lo": 15.0,
-     "hi": 15.0,
+     "label": "30\u00b0C",
+     "lo": 30.0,
+     "hi": 30.0,
      "yes": 0.0
     },
     {
-     "label": "16\u00b0C",
-     "lo": 16.0,
-     "hi": 16.0,
+     "label": "31\u00b0C",
+     "lo": 31.0,
+     "hi": 31.0,
      "yes": 0.0
     },
     {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
+     "label": "32\u00b0C",
+     "lo": 32.0,
+     "hi": 32.0,
      "yes": 1.0
     },
     {
-     "label": "18\u00b0C",
-     "lo": 18.0,
-     "hi": 18.0,
+     "label": "33\u00b0C",
+     "lo": 33.0,
+     "hi": 33.0,
      "yes": 0.0
     },
     {
-     "label": "19\u00b0C",
-     "lo": 19.0,
-     "hi": 19.0,
+     "label": "34\u00b0C",
+     "lo": 34.0,
+     "hi": 34.0,
      "yes": 0.0
     },
     {
-     "label": "20\u00b0C or higher",
-     "lo": 20.0,
+     "label": "35\u00b0C or higher",
+     "lo": 35.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 61879.244337
+   "volume": 3422.6101970000004
   },
   {
    "city": "Paris",
@@ -167282,86 +167200,86 @@
    "volume": 28813.634818000002
   },
   {
-   "city": "Qingdao",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-qingdao-on-october-11-2026",
-   "station": null,
+   "city": "Paris",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-paris-on-december-10-2026",
+   "station": "LFPB",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "26\u00b0C",
-    "lo": 26.0,
-    "hi": 26.0
+    "label": "12\u00b0C",
+    "lo": 12.0,
+    "hi": 12.0
    },
    "brackets": [
     {
-     "label": "20\u00b0C or below",
+     "label": "6\u00b0C or below",
      "lo": null,
-     "hi": 20.0,
+     "hi": 6.0,
      "yes": 0.0
     },
     {
-     "label": "21\u00b0C",
-     "lo": 21.0,
-     "hi": 21.0,
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
      "yes": 0.0
     },
     {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
      "yes": 0.0
     },
     {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
      "yes": 0.0
     },
     {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
      "yes": 0.0
     },
     {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
      "yes": 0.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "12\u00b0C",
+     "lo": 12.0,
+     "hi": 12.0,
      "yes": 1.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "13\u00b0C",
+     "lo": 13.0,
+     "hi": 13.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "14\u00b0C",
+     "lo": 14.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
+     "label": "15\u00b0C",
+     "lo": 15.0,
+     "hi": 15.0,
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C or higher",
-     "lo": 30.0,
+     "label": "16\u00b0C or higher",
+     "lo": 16.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 36811.609252
+   "volume": 31990.015403000005
   },
   {
    "city": "Qingdao",
@@ -172200,6 +172118,88 @@
     }
    ],
    "volume": 6714.73797
+  },
+  {
+   "city": "Qingdao",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-qingdao-on-december-10-2026",
+   "station": "ZSQD",
+   "unit": "C",
+   "closed": true,
+   "winner": {
+    "label": "3\u00b0C",
+    "lo": 3.0,
+    "hi": 3.0
+   },
+   "brackets": [
+    {
+     "label": "0\u00b0C or below",
+     "lo": null,
+     "hi": 0.0,
+     "yes": 0.0
+    },
+    {
+     "label": "1\u00b0C",
+     "lo": 1.0,
+     "hi": 1.0,
+     "yes": 0.0
+    },
+    {
+     "label": "2\u00b0C",
+     "lo": 2.0,
+     "hi": 2.0,
+     "yes": 0.0
+    },
+    {
+     "label": "3\u00b0C",
+     "lo": 3.0,
+     "hi": 3.0,
+     "yes": 1.0
+    },
+    {
+     "label": "4\u00b0C",
+     "lo": 4.0,
+     "hi": 4.0,
+     "yes": 0.0
+    },
+    {
+     "label": "5\u00b0C",
+     "lo": 5.0,
+     "hi": 5.0,
+     "yes": 0.0
+    },
+    {
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
+     "yes": 0.0
+    },
+    {
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
+     "yes": 0.0
+    },
+    {
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
+     "yes": 0.0
+    },
+    {
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
+     "yes": 0.0
+    },
+    {
+     "label": "10\u00b0C or higher",
+     "lo": 10.0,
+     "hi": null,
+     "yes": 0.0
+    }
+   ],
+   "volume": 18243.086031000003
   },
   {
    "city": "San Francisco",
@@ -177123,88 +177123,6 @@
   },
   {
    "city": "Sao Paulo",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-sao-paulo-on-october-11-2026",
-   "station": null,
-   "unit": "C",
-   "closed": true,
-   "winner": {
-    "label": "25\u00b0C",
-    "lo": 25.0,
-    "hi": 25.0
-   },
-   "brackets": [
-    {
-     "label": "24\u00b0C or below",
-     "lo": null,
-     "hi": 24.0,
-     "yes": 0.0
-    },
-    {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
-     "yes": 1.0
-    },
-    {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
-     "yes": 0.0
-    },
-    {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
-     "yes": 0.0
-    },
-    {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
-     "yes": 0.0
-    },
-    {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
-     "yes": 0.0
-    },
-    {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
-     "yes": 0.0
-    },
-    {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
-     "yes": 0.0
-    },
-    {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
-     "yes": 0.0
-    },
-    {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
-     "yes": 0.0
-    },
-    {
-     "label": "34\u00b0C or higher",
-     "lo": 34.0,
-     "hi": null,
-     "yes": 0.0
-    }
-   ],
-   "volume": 50807.624960999994
-  },
-  {
-   "city": "Sao Paulo",
    "date": "2026-10-12",
    "slug": "highest-temperature-in-sao-paulo-on-october-12-2026",
    "station": null,
@@ -182040,6 +181958,88 @@
     }
    ],
    "volume": 14548.621102000001
+  },
+  {
+   "city": "Sao Paulo",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-sao-paulo-on-december-10-2026",
+   "station": "SBGR",
+   "unit": "C",
+   "closed": true,
+   "winner": {
+    "label": "26\u00b0C",
+    "lo": 26.0,
+    "hi": 26.0
+   },
+   "brackets": [
+    {
+     "label": "23\u00b0C or below",
+     "lo": null,
+     "hi": 23.0,
+     "yes": 0.0
+    },
+    {
+     "label": "24\u00b0C",
+     "lo": 24.0,
+     "hi": 24.0,
+     "yes": 0.0
+    },
+    {
+     "label": "25\u00b0C",
+     "lo": 25.0,
+     "hi": 25.0,
+     "yes": 0.0
+    },
+    {
+     "label": "26\u00b0C",
+     "lo": 26.0,
+     "hi": 26.0,
+     "yes": 1.0
+    },
+    {
+     "label": "27\u00b0C",
+     "lo": 27.0,
+     "hi": 27.0,
+     "yes": 0.0
+    },
+    {
+     "label": "28\u00b0C",
+     "lo": 28.0,
+     "hi": 28.0,
+     "yes": 0.0
+    },
+    {
+     "label": "29\u00b0C",
+     "lo": 29.0,
+     "hi": 29.0,
+     "yes": 0.0
+    },
+    {
+     "label": "30\u00b0C",
+     "lo": 30.0,
+     "hi": 30.0,
+     "yes": 0.0
+    },
+    {
+     "label": "31\u00b0C",
+     "lo": 31.0,
+     "hi": 31.0,
+     "yes": 0.0
+    },
+    {
+     "label": "32\u00b0C",
+     "lo": 32.0,
+     "hi": 32.0,
+     "yes": 0.0
+    },
+    {
+     "label": "33\u00b0C or higher",
+     "lo": 33.0,
+     "hi": null,
+     "yes": 0.0
+    }
+   ],
+   "volume": 24025.676290000003
   },
   {
    "city": "Seattle",
@@ -186963,88 +186963,6 @@
   },
   {
    "city": "Seoul",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-seoul-on-october-11-2026",
-   "station": null,
-   "unit": "C",
-   "closed": true,
-   "winner": {
-    "label": "26\u00b0C",
-    "lo": 26.0,
-    "hi": 26.0
-   },
-   "brackets": [
-    {
-     "label": "20\u00b0C or below",
-     "lo": null,
-     "hi": 20.0,
-     "yes": 0.0
-    },
-    {
-     "label": "21\u00b0C",
-     "lo": 21.0,
-     "hi": 21.0,
-     "yes": 0.0
-    },
-    {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
-     "yes": 0.0
-    },
-    {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
-     "yes": 0.0
-    },
-    {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
-     "yes": 0.0
-    },
-    {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
-     "yes": 0.0
-    },
-    {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
-     "yes": 1.0
-    },
-    {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
-     "yes": 0.0
-    },
-    {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
-     "yes": 0.0
-    },
-    {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
-     "yes": 0.0
-    },
-    {
-     "label": "30\u00b0C or higher",
-     "lo": 30.0,
-     "hi": null,
-     "yes": 0.0
-    }
-   ],
-   "volume": 70870.578564
-  },
-  {
-   "city": "Seoul",
    "date": "2026-10-12",
    "slug": "highest-temperature-in-seoul-on-october-12-2026",
    "station": null,
@@ -191882,86 +191800,86 @@
    "volume": 50686.111155000006
   },
   {
-   "city": "Shanghai",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-shanghai-on-october-11-2026",
-   "station": null,
+   "city": "Seoul",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-seoul-on-december-10-2026",
+   "station": "RKSI",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "26\u00b0C",
-    "lo": 26.0,
-    "hi": 26.0
+    "label": "7\u00b0C",
+    "lo": 7.0,
+    "hi": 7.0
    },
    "brackets": [
     {
-     "label": "19\u00b0C or below",
+     "label": "2\u00b0C or below",
      "lo": null,
-     "hi": 19.0,
+     "hi": 2.0,
      "yes": 0.0
     },
     {
-     "label": "20\u00b0C",
-     "lo": 20.0,
-     "hi": 20.0,
+     "label": "3\u00b0C",
+     "lo": 3.0,
+     "hi": 3.0,
      "yes": 0.0
     },
     {
-     "label": "21\u00b0C",
-     "lo": 21.0,
-     "hi": 21.0,
+     "label": "4\u00b0C",
+     "lo": 4.0,
+     "hi": 4.0,
      "yes": 0.0
     },
     {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
+     "label": "5\u00b0C",
+     "lo": 5.0,
+     "hi": 5.0,
      "yes": 0.0
     },
     {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
      "yes": 0.0
     },
     {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
-     "yes": 0.0
-    },
-    {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
-     "yes": 0.0
-    },
-    {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
      "yes": 1.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C or higher",
-     "lo": 29.0,
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
+     "yes": 0.0
+    },
+    {
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
+     "yes": 0.0
+    },
+    {
+     "label": "12\u00b0C or higher",
+     "lo": 12.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 35033.1975
+   "volume": 35307.137563000004
   },
   {
    "city": "Shanghai",
@@ -196802,86 +196720,86 @@
    "volume": 49775.039879
   },
   {
-   "city": "Shenzhen",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-shenzhen-on-october-11-2026",
-   "station": null,
+   "city": "Shanghai",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-shanghai-on-december-10-2026",
+   "station": "ZSPD",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "31\u00b0C",
-    "lo": 31.0,
-    "hi": 31.0
+    "label": "10\u00b0C",
+    "lo": 10.0,
+    "hi": 10.0
    },
    "brackets": [
     {
-     "label": "26\u00b0C or below",
+     "label": "4\u00b0C or below",
      "lo": null,
-     "hi": 26.0,
+     "hi": 4.0,
      "yes": 0.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "5\u00b0C",
+     "lo": 5.0,
+     "hi": 5.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
      "yes": 0.0
     },
     {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
+     "yes": 0.0
+    },
+    {
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
      "yes": 1.0
     },
     {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
      "yes": 0.0
     },
     {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
+     "label": "12\u00b0C",
+     "lo": 12.0,
+     "hi": 12.0,
      "yes": 0.0
     },
     {
-     "label": "34\u00b0C",
-     "lo": 34.0,
-     "hi": 34.0,
+     "label": "13\u00b0C",
+     "lo": 13.0,
+     "hi": 13.0,
      "yes": 0.0
     },
     {
-     "label": "35\u00b0C",
-     "lo": 35.0,
-     "hi": 35.0,
-     "yes": 0.0
-    },
-    {
-     "label": "36\u00b0C or higher",
-     "lo": 36.0,
+     "label": "14\u00b0C or higher",
+     "lo": 14.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 30674.57032
+   "volume": 36149.885440000005
   },
   {
    "city": "Shenzhen",
@@ -201722,86 +201640,86 @@
    "volume": 30413.330678000002
   },
   {
-   "city": "Singapore",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-singapore-on-october-11-2026",
-   "station": null,
+   "city": "Shenzhen",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-shenzhen-on-december-10-2026",
+   "station": "ZGSZ",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "33\u00b0C",
-    "lo": 33.0,
-    "hi": 33.0
+    "label": "20\u00b0C",
+    "lo": 20.0,
+    "hi": 20.0
    },
    "brackets": [
     {
-     "label": "25\u00b0C or below",
+     "label": "14\u00b0C or below",
      "lo": null,
-     "hi": 25.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "15\u00b0C",
+     "lo": 15.0,
+     "hi": 15.0,
      "yes": 0.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "16\u00b0C",
+     "lo": 16.0,
+     "hi": 16.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "17\u00b0C",
+     "lo": 17.0,
+     "hi": 17.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
+     "label": "18\u00b0C",
+     "lo": 18.0,
+     "hi": 18.0,
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
+     "label": "19\u00b0C",
+     "lo": 19.0,
+     "hi": 19.0,
      "yes": 0.0
     },
     {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
-     "yes": 0.0
-    },
-    {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
-     "yes": 0.0
-    },
-    {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
+     "label": "20\u00b0C",
+     "lo": 20.0,
+     "hi": 20.0,
      "yes": 1.0
     },
     {
-     "label": "34\u00b0C",
-     "lo": 34.0,
-     "hi": 34.0,
+     "label": "21\u00b0C",
+     "lo": 21.0,
+     "hi": 21.0,
      "yes": 0.0
     },
     {
-     "label": "35\u00b0C or higher",
-     "lo": 35.0,
+     "label": "22\u00b0C",
+     "lo": 22.0,
+     "hi": 22.0,
+     "yes": 0.0
+    },
+    {
+     "label": "23\u00b0C",
+     "lo": 23.0,
+     "hi": 23.0,
+     "yes": 0.0
+    },
+    {
+     "label": "24\u00b0C or higher",
+     "lo": 24.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 31016.392979
+   "volume": 29341.894708000003
   },
   {
    "city": "Singapore",
@@ -206642,39 +206560,21 @@
    "volume": 18036.264402
   },
   {
-   "city": "Taipei",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-taipei-on-october-11-2026",
-   "station": "RCSS",
+   "city": "Singapore",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-singapore-on-december-10-2026",
+   "station": "WSSS",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "30\u00b0C",
-    "lo": 30.0,
-    "hi": 30.0
+    "label": "32\u00b0C",
+    "lo": 32.0,
+    "hi": 32.0
    },
    "brackets": [
     {
-     "label": "24\u00b0C or below",
+     "label": "27\u00b0C or below",
      "lo": null,
-     "hi": 24.0,
-     "yes": 0.0
-    },
-    {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
-     "yes": 0.0
-    },
-    {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
-     "yes": 0.0
-    },
-    {
-     "label": "27\u00b0C",
-     "lo": 27.0,
      "hi": 27.0,
      "yes": 0.0
     },
@@ -206694,7 +206594,7 @@
      "label": "30\u00b0C",
      "lo": 30.0,
      "hi": 30.0,
-     "yes": 1.0
+     "yes": 0.0
     },
     {
      "label": "31\u00b0C",
@@ -206706,7 +206606,7 @@
      "label": "32\u00b0C",
      "lo": 32.0,
      "hi": 32.0,
-     "yes": 0.0
+     "yes": 1.0
     },
     {
      "label": "33\u00b0C",
@@ -206715,13 +206615,31 @@
      "yes": 0.0
     },
     {
-     "label": "34\u00b0C or higher",
+     "label": "34\u00b0C",
      "lo": 34.0,
+     "hi": 34.0,
+     "yes": 0.0
+    },
+    {
+     "label": "35\u00b0C",
+     "lo": 35.0,
+     "hi": 35.0,
+     "yes": 0.0
+    },
+    {
+     "label": "36\u00b0C",
+     "lo": 36.0,
+     "hi": 36.0,
+     "yes": 0.0
+    },
+    {
+     "label": "37\u00b0C or higher",
+     "lo": 37.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 45434.25113000001
+   "volume": 13606.169852
   },
   {
    "city": "Taipei",
@@ -211562,21 +211480,69 @@
    "volume": 49197.771074
   },
   {
-   "city": "Tel Aviv",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-tel-aviv-on-october-11-2026",
-   "station": null,
+   "city": "Taipei",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-taipei-on-december-10-2026",
+   "station": "RCSS",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "30\u00b0C",
-    "lo": 30.0,
-    "hi": 30.0
+    "label": "21\u00b0C",
+    "lo": 21.0,
+    "hi": 21.0
    },
    "brackets": [
     {
-     "label": "26\u00b0C or below",
+     "label": "18\u00b0C or below",
      "lo": null,
+     "hi": 18.0,
+     "yes": 0.0
+    },
+    {
+     "label": "19\u00b0C",
+     "lo": 19.0,
+     "hi": 19.0,
+     "yes": 0.0
+    },
+    {
+     "label": "20\u00b0C",
+     "lo": 20.0,
+     "hi": 20.0,
+     "yes": 0.0
+    },
+    {
+     "label": "21\u00b0C",
+     "lo": 21.0,
+     "hi": 21.0,
+     "yes": 1.0
+    },
+    {
+     "label": "22\u00b0C",
+     "lo": 22.0,
+     "hi": 22.0,
+     "yes": 0.0
+    },
+    {
+     "label": "23\u00b0C",
+     "lo": 23.0,
+     "hi": 23.0,
+     "yes": 0.0
+    },
+    {
+     "label": "24\u00b0C",
+     "lo": 24.0,
+     "hi": 24.0,
+     "yes": 0.0
+    },
+    {
+     "label": "25\u00b0C",
+     "lo": 25.0,
+     "hi": 25.0,
+     "yes": 0.0
+    },
+    {
+     "label": "26\u00b0C",
+     "lo": 26.0,
      "hi": 26.0,
      "yes": 0.0
     },
@@ -211587,61 +211553,13 @@
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
+     "label": "28\u00b0C or higher",
      "lo": 28.0,
-     "hi": 28.0,
-     "yes": 0.0
-    },
-    {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
-     "yes": 0.0
-    },
-    {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
-     "yes": 1.0
-    },
-    {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
-     "yes": 0.0
-    },
-    {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
-     "yes": 0.0
-    },
-    {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
-     "yes": 0.0
-    },
-    {
-     "label": "34\u00b0C",
-     "lo": 34.0,
-     "hi": 34.0,
-     "yes": 0.0
-    },
-    {
-     "label": "35\u00b0C",
-     "lo": 35.0,
-     "hi": 35.0,
-     "yes": 0.0
-    },
-    {
-     "label": "36\u00b0C or higher",
-     "lo": 36.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 25457.097034
+   "volume": 26194.288468000002
   },
   {
    "city": "Tel Aviv",
@@ -216482,86 +216400,86 @@
    "volume": 13718.461587000002
   },
   {
-   "city": "Tokyo",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-tokyo-on-october-11-2026",
-   "station": null,
+   "city": "Tel Aviv",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-tel-aviv-on-december-10-2026",
+   "station": "LLBG",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "26\u00b0C",
-    "lo": 26.0,
-    "hi": 26.0
+    "label": "16\u00b0C",
+    "lo": 16.0,
+    "hi": 16.0
    },
    "brackets": [
     {
-     "label": "20\u00b0C or below",
+     "label": "10\u00b0C or below",
      "lo": null,
-     "hi": 20.0,
+     "hi": 10.0,
      "yes": 0.0
     },
     {
-     "label": "21\u00b0C",
-     "lo": 21.0,
-     "hi": 21.0,
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
      "yes": 0.0
     },
     {
-     "label": "22\u00b0C",
-     "lo": 22.0,
-     "hi": 22.0,
+     "label": "12\u00b0C",
+     "lo": 12.0,
+     "hi": 12.0,
      "yes": 0.0
     },
     {
-     "label": "23\u00b0C",
-     "lo": 23.0,
-     "hi": 23.0,
+     "label": "13\u00b0C",
+     "lo": 13.0,
+     "hi": 13.0,
      "yes": 0.0
     },
     {
-     "label": "24\u00b0C",
-     "lo": 24.0,
-     "hi": 24.0,
+     "label": "14\u00b0C",
+     "lo": 14.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "25\u00b0C",
-     "lo": 25.0,
-     "hi": 25.0,
+     "label": "15\u00b0C",
+     "lo": 15.0,
+     "hi": 15.0,
      "yes": 0.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "16\u00b0C",
+     "lo": 16.0,
+     "hi": 16.0,
      "yes": 1.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "17\u00b0C",
+     "lo": 17.0,
+     "hi": 17.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "18\u00b0C",
+     "lo": 18.0,
+     "hi": 18.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
+     "label": "19\u00b0C",
+     "lo": 19.0,
+     "hi": 19.0,
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C or higher",
-     "lo": 30.0,
+     "label": "20\u00b0C or higher",
+     "lo": 20.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 52826.157348
+   "volume": 13829.891450000001
   },
   {
    "city": "Tokyo",
@@ -221402,21 +221320,51 @@
    "volume": 49366.226801000004
   },
   {
-   "city": "Toronto",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-toronto-on-october-11-2026",
-   "station": null,
+   "city": "Tokyo",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-tokyo-on-december-10-2026",
+   "station": "RJTT",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "17\u00b0C",
-    "lo": 17.0,
-    "hi": 17.0
+    "label": "10\u00b0C",
+    "lo": 10.0,
+    "hi": 10.0
    },
    "brackets": [
     {
-     "label": "11\u00b0C or below",
+     "label": "6\u00b0C or below",
      "lo": null,
+     "hi": 6.0,
+     "yes": 0.0
+    },
+    {
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
+     "yes": 0.0
+    },
+    {
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
+     "yes": 0.0
+    },
+    {
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
+     "yes": 0.0
+    },
+    {
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
+     "yes": 1.0
+    },
+    {
+     "label": "11\u00b0C",
+     "lo": 11.0,
      "hi": 11.0,
      "yes": 0.0
     },
@@ -221445,43 +221393,13 @@
      "yes": 0.0
     },
     {
-     "label": "16\u00b0C",
+     "label": "16\u00b0C or higher",
      "lo": 16.0,
-     "hi": 16.0,
-     "yes": 0.0
-    },
-    {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
-     "yes": 1.0
-    },
-    {
-     "label": "18\u00b0C",
-     "lo": 18.0,
-     "hi": 18.0,
-     "yes": 0.0
-    },
-    {
-     "label": "19\u00b0C",
-     "lo": 19.0,
-     "hi": 19.0,
-     "yes": 0.0
-    },
-    {
-     "label": "20\u00b0C",
-     "lo": 20.0,
-     "hi": 20.0,
-     "yes": 0.0
-    },
-    {
-     "label": "21\u00b0C or higher",
-     "lo": 21.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 35802.310951
+   "volume": 31840.231085
   },
   {
    "city": "Toronto",
@@ -226322,21 +226240,69 @@
    "volume": 22380.7825
   },
   {
-   "city": "Warsaw",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-warsaw-on-october-11-2026",
-   "station": null,
+   "city": "Toronto",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-toronto-on-december-10-2026",
+   "station": "CYYZ",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "14\u00b0C",
-    "lo": 14.0,
-    "hi": 14.0
+    "label": "9\u00b0C",
+    "lo": 9.0,
+    "hi": 9.0
    },
    "brackets": [
     {
-     "label": "8\u00b0C or below",
+     "label": "0\u00b0C or below",
      "lo": null,
+     "hi": 0.0,
+     "yes": 0.0
+    },
+    {
+     "label": "1\u00b0C",
+     "lo": 1.0,
+     "hi": 1.0,
+     "yes": 0.0
+    },
+    {
+     "label": "2\u00b0C",
+     "lo": 2.0,
+     "hi": 2.0,
+     "yes": 0.0
+    },
+    {
+     "label": "3\u00b0C",
+     "lo": 3.0,
+     "hi": 3.0,
+     "yes": 0.0
+    },
+    {
+     "label": "4\u00b0C",
+     "lo": 4.0,
+     "hi": 4.0,
+     "yes": 0.0
+    },
+    {
+     "label": "5\u00b0C",
+     "lo": 5.0,
+     "hi": 5.0,
+     "yes": 0.0
+    },
+    {
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
+     "yes": 0.0
+    },
+    {
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
+     "yes": 0.0
+    },
+    {
+     "label": "8\u00b0C",
+     "lo": 8.0,
      "hi": 8.0,
      "yes": 0.0
     },
@@ -226344,64 +226310,16 @@
      "label": "9\u00b0C",
      "lo": 9.0,
      "hi": 9.0,
-     "yes": 0.0
-    },
-    {
-     "label": "10\u00b0C",
-     "lo": 10.0,
-     "hi": 10.0,
-     "yes": 0.0
-    },
-    {
-     "label": "11\u00b0C",
-     "lo": 11.0,
-     "hi": 11.0,
-     "yes": 0.0
-    },
-    {
-     "label": "12\u00b0C",
-     "lo": 12.0,
-     "hi": 12.0,
-     "yes": 0.0
-    },
-    {
-     "label": "13\u00b0C",
-     "lo": 13.0,
-     "hi": 13.0,
-     "yes": 0.0
-    },
-    {
-     "label": "14\u00b0C",
-     "lo": 14.0,
-     "hi": 14.0,
      "yes": 1.0
     },
     {
-     "label": "15\u00b0C",
-     "lo": 15.0,
-     "hi": 15.0,
-     "yes": 0.0
-    },
-    {
-     "label": "16\u00b0C",
-     "lo": 16.0,
-     "hi": 16.0,
-     "yes": 0.0
-    },
-    {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
-     "yes": 0.0
-    },
-    {
-     "label": "18\u00b0C or higher",
-     "lo": 18.0,
+     "label": "10\u00b0C or higher",
+     "lo": 10.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 33210.881037
+   "volume": 11250.372306000001
   },
   {
    "city": "Warsaw",
@@ -231242,86 +231160,86 @@
    "volume": 30235.242863000003
   },
   {
-   "city": "Wellington",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-wellington-on-october-11-2026",
-   "station": null,
+   "city": "Warsaw",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-warsaw-on-december-10-2026",
+   "station": "EPWA",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "17\u00b0C",
-    "lo": 17.0,
-    "hi": 17.0
+    "label": "4\u00b0C",
+    "lo": 4.0,
+    "hi": 4.0
    },
    "brackets": [
     {
-     "label": "11\u00b0C or below",
+     "label": "-2\u00b0C or below",
      "lo": null,
-     "hi": 11.0,
+     "hi": -2.0,
      "yes": 0.0
     },
     {
-     "label": "12\u00b0C",
-     "lo": 12.0,
-     "hi": 12.0,
+     "label": "-1\u00b0C",
+     "lo": -1.0,
+     "hi": -1.0,
      "yes": 0.0
     },
     {
-     "label": "13\u00b0C",
-     "lo": 13.0,
-     "hi": 13.0,
+     "label": "0\u00b0C",
+     "lo": 0.0,
+     "hi": 0.0,
      "yes": 0.0
     },
     {
-     "label": "14\u00b0C",
-     "lo": 14.0,
-     "hi": 14.0,
+     "label": "1\u00b0C",
+     "lo": 1.0,
+     "hi": 1.0,
      "yes": 0.0
     },
     {
-     "label": "15\u00b0C",
-     "lo": 15.0,
-     "hi": 15.0,
+     "label": "2\u00b0C",
+     "lo": 2.0,
+     "hi": 2.0,
      "yes": 0.0
     },
     {
-     "label": "16\u00b0C",
-     "lo": 16.0,
-     "hi": 16.0,
+     "label": "3\u00b0C",
+     "lo": 3.0,
+     "hi": 3.0,
      "yes": 0.0
     },
     {
-     "label": "17\u00b0C",
-     "lo": 17.0,
-     "hi": 17.0,
+     "label": "4\u00b0C",
+     "lo": 4.0,
+     "hi": 4.0,
      "yes": 1.0
     },
     {
-     "label": "18\u00b0C",
-     "lo": 18.0,
-     "hi": 18.0,
+     "label": "5\u00b0C",
+     "lo": 5.0,
+     "hi": 5.0,
      "yes": 0.0
     },
     {
-     "label": "19\u00b0C",
-     "lo": 19.0,
-     "hi": 19.0,
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
      "yes": 0.0
     },
     {
-     "label": "20\u00b0C",
-     "lo": 20.0,
-     "hi": 20.0,
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
      "yes": 0.0
     },
     {
-     "label": "21\u00b0C or higher",
-     "lo": 21.0,
+     "label": "8\u00b0C or higher",
+     "lo": 8.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 54568.010063999995
+   "volume": 17591.745253
   },
   {
    "city": "Wellington",
@@ -236162,86 +236080,86 @@
    "volume": 41152.239447
   },
   {
-   "city": "Wuhan",
-   "date": "2026-10-11",
-   "slug": "highest-temperature-in-wuhan-on-october-11-2026",
-   "station": null,
+   "city": "Wellington",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-wellington-on-december-10-2026",
+   "station": "NZWN",
    "unit": "C",
    "closed": true,
    "winner": {
-    "label": "30\u00b0C",
-    "lo": 30.0,
-    "hi": 30.0
+    "label": "21\u00b0C",
+    "lo": 21.0,
+    "hi": 21.0
    },
    "brackets": [
     {
-     "label": "25\u00b0C or below",
+     "label": "13\u00b0C or below",
      "lo": null,
-     "hi": 25.0,
+     "hi": 13.0,
      "yes": 0.0
     },
     {
-     "label": "26\u00b0C",
-     "lo": 26.0,
-     "hi": 26.0,
+     "label": "14\u00b0C",
+     "lo": 14.0,
+     "hi": 14.0,
      "yes": 0.0
     },
     {
-     "label": "27\u00b0C",
-     "lo": 27.0,
-     "hi": 27.0,
+     "label": "15\u00b0C",
+     "lo": 15.0,
+     "hi": 15.0,
      "yes": 0.0
     },
     {
-     "label": "28\u00b0C",
-     "lo": 28.0,
-     "hi": 28.0,
+     "label": "16\u00b0C",
+     "lo": 16.0,
+     "hi": 16.0,
      "yes": 0.0
     },
     {
-     "label": "29\u00b0C",
-     "lo": 29.0,
-     "hi": 29.0,
+     "label": "17\u00b0C",
+     "lo": 17.0,
+     "hi": 17.0,
      "yes": 0.0
     },
     {
-     "label": "30\u00b0C",
-     "lo": 30.0,
-     "hi": 30.0,
+     "label": "18\u00b0C",
+     "lo": 18.0,
+     "hi": 18.0,
+     "yes": 0.0
+    },
+    {
+     "label": "19\u00b0C",
+     "lo": 19.0,
+     "hi": 19.0,
+     "yes": 0.0
+    },
+    {
+     "label": "20\u00b0C",
+     "lo": 20.0,
+     "hi": 20.0,
+     "yes": 0.0
+    },
+    {
+     "label": "21\u00b0C",
+     "lo": 21.0,
+     "hi": 21.0,
      "yes": 1.0
     },
     {
-     "label": "31\u00b0C",
-     "lo": 31.0,
-     "hi": 31.0,
+     "label": "22\u00b0C",
+     "lo": 22.0,
+     "hi": 22.0,
      "yes": 0.0
     },
     {
-     "label": "32\u00b0C",
-     "lo": 32.0,
-     "hi": 32.0,
-     "yes": 0.0
-    },
-    {
-     "label": "33\u00b0C",
-     "lo": 33.0,
-     "hi": 33.0,
-     "yes": 0.0
-    },
-    {
-     "label": "34\u00b0C",
-     "lo": 34.0,
-     "hi": 34.0,
-     "yes": 0.0
-    },
-    {
-     "label": "35\u00b0C or higher",
-     "lo": 35.0,
+     "label": "23\u00b0C or higher",
+     "lo": 23.0,
      "hi": null,
      "yes": 0.0
     }
    ],
-   "volume": 46638.557893
+   "volume": 35811.827993
   },
   {
    "city": "Wuhan",
@@ -241080,6 +240998,88 @@
     }
    ],
    "volume": 23898.114662
+  },
+  {
+   "city": "Wuhan",
+   "date": "2026-12-10",
+   "slug": "highest-temperature-in-wuhan-on-december-10-2026",
+   "station": "ZHHH",
+   "unit": "C",
+   "closed": true,
+   "winner": {
+    "label": "9\u00b0C",
+    "lo": 9.0,
+    "hi": 9.0
+   },
+   "brackets": [
+    {
+     "label": "2\u00b0C or below",
+     "lo": null,
+     "hi": 2.0,
+     "yes": 0.0
+    },
+    {
+     "label": "3\u00b0C",
+     "lo": 3.0,
+     "hi": 3.0,
+     "yes": 0.0
+    },
+    {
+     "label": "4\u00b0C",
+     "lo": 4.0,
+     "hi": 4.0,
+     "yes": 0.0
+    },
+    {
+     "label": "5\u00b0C",
+     "lo": 5.0,
+     "hi": 5.0,
+     "yes": 0.0
+    },
+    {
+     "label": "6\u00b0C",
+     "lo": 6.0,
+     "hi": 6.0,
+     "yes": 0.0
+    },
+    {
+     "label": "7\u00b0C",
+     "lo": 7.0,
+     "hi": 7.0,
+     "yes": 0.0
+    },
+    {
+     "label": "8\u00b0C",
+     "lo": 8.0,
+     "hi": 8.0,
+     "yes": 0.0
+    },
+    {
+     "label": "9\u00b0C",
+     "lo": 9.0,
+     "hi": 9.0,
+     "yes": 1.0
+    },
+    {
+     "label": "10\u00b0C",
+     "lo": 10.0,
+     "hi": 10.0,
+     "yes": 0.0
+    },
+    {
+     "label": "11\u00b0C",
+     "lo": 11.0,
+     "hi": 11.0,
+     "yes": 0.0
+    },
+    {
+     "label": "12\u00b0C or higher",
+     "lo": 12.0,
+     "hi": null,
+     "yes": 0.0
+    }
+   ],
+   "volume": 24709.222515
   }
  ],
  "missing": [
@@ -241089,6 +241089,10 @@
   ],
   [
    "Jinan",
+   "2026-12-10"
+  ],
+  [
+   "Jinan",
    "2026-12-09"
   ],
   [
@@ -241328,8 +241332,20 @@
    "2026-10-11"
   ],
   [
-   "Jinan",
-   "2026-10-10"
+   "Los Angeles",
+   "2026-12-10 (unresolved)"
+  ],
+  [
+   "San Francisco",
+   "2026-12-10 (unresolved)"
+  ],
+  [
+   "Seattle",
+   "2026-12-10 (unresolved)"
+  ],
+  [
+   "Zhengzhou",
+   "2026-12-10"
   ],
   [
    "Zhengzhou",
@@ -241570,10 +241586,6 @@
   [
    "Zhengzhou",
    "2026-10-11"
-  ],
-  [
-   "Zhengzhou",
-   "2026-10-10"
   ]
  ]
 }
