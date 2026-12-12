@@ -186,29 +186,6 @@
    "rank": 8
   },
   {
-   "city": "Seattle",
-   "station": "KSEA",
-   "station_name": "Seattle\u2013Tacoma International Airport",
-   "unit": "F",
-   "test_days": 7,
-   "train_days": 53,
-   "accuracy_pct": 71,
-   "raw_accuracy_pct": 71,
-   "best_model": "ecmwf_ifs025",
-   "best_model_accuracy_pct": 43,
-   "within_one_bracket_pct": 86,
-   "mae_deg": 1.12,
-   "bias_deg": -1.35,
-   "avg_model_spread": 3.56,
-   "accuracy_30d_pct": 47,
-   "days_30d": 30,
-   "sigma_deg": 2.2,
-   "bias_30d_deg": -1.36,
-   "train_raw_accuracy_pct": 30,
-   "obs_matches_polymarket_pct": 98,
-   "rank": 9
-  },
-  {
    "city": "Mexico City",
    "station": "MMMX",
    "station_name": "Mexico City Benito Ju\u00e1rez International Airport",
@@ -229,7 +206,7 @@
    "bias_30d_deg": -0.13,
    "train_raw_accuracy_pct": 32,
    "obs_matches_polymarket_pct": 100,
-   "rank": 10
+   "rank": 9
   },
   {
    "city": "Helsinki",
@@ -252,7 +229,7 @@
    "bias_30d_deg": -0.33,
    "train_raw_accuracy_pct": 49,
    "obs_matches_polymarket_pct": 100,
-   "rank": 11
+   "rank": 10
   },
   {
    "city": "Guangzhou",
@@ -275,7 +252,7 @@
    "bias_30d_deg": -1.77,
    "train_raw_accuracy_pct": 6,
    "obs_matches_polymarket_pct": 100,
-   "rank": 12
+   "rank": 11
   },
   {
    "city": "Dallas",
@@ -298,7 +275,7 @@
    "bias_30d_deg": -2.98,
    "train_raw_accuracy_pct": 19,
    "obs_matches_polymarket_pct": 100,
-   "rank": 13
+   "rank": 12
   },
   {
    "city": "London",
@@ -321,7 +298,7 @@
    "bias_30d_deg": -0.39,
    "train_raw_accuracy_pct": 38,
    "obs_matches_polymarket_pct": 100,
-   "rank": 14
+   "rank": 13
   },
   {
    "city": "Shenzhen",
@@ -344,7 +321,7 @@
    "bias_30d_deg": -0.1,
    "train_raw_accuracy_pct": 49,
    "obs_matches_polymarket_pct": 98,
-   "rank": 15
+   "rank": 14
   },
   {
    "city": "San Francisco",
@@ -357,15 +334,38 @@
    "raw_accuracy_pct": 43,
    "best_model": "ukmo_seamless",
    "best_model_accuracy_pct": 29,
-   "within_one_bracket_pct": 86,
-   "mae_deg": 1.1,
-   "bias_deg": -0.7,
+   "within_one_bracket_pct": 71,
+   "mae_deg": 1.54,
+   "bias_deg": -0.69,
+   "avg_model_spread": 3.49,
+   "accuracy_30d_pct": 43,
+   "days_30d": 30,
+   "sigma_deg": 1.72,
+   "bias_30d_deg": -0.34,
+   "train_raw_accuracy_pct": 40,
+   "obs_matches_polymarket_pct": 98,
+   "rank": 15
+  },
+  {
+   "city": "Seattle",
+   "station": "KSEA",
+   "station_name": "Seattle\u2013Tacoma International Airport",
+   "unit": "F",
+   "test_days": 7,
+   "train_days": 53,
+   "accuracy_pct": 57,
+   "raw_accuracy_pct": 57,
+   "best_model": "ecmwf_ifs025",
+   "best_model_accuracy_pct": 29,
+   "within_one_bracket_pct": 71,
+   "mae_deg": 1.57,
+   "bias_deg": -1.37,
    "avg_model_spread": 3.51,
    "accuracy_30d_pct": 43,
    "days_30d": 30,
-   "sigma_deg": 1.55,
-   "bias_30d_deg": -0.56,
-   "train_raw_accuracy_pct": 40,
+   "sigma_deg": 2.28,
+   "bias_30d_deg": -1.46,
+   "train_raw_accuracy_pct": 30,
    "obs_matches_polymarket_pct": 98,
    "rank": 16
   },
@@ -403,15 +403,15 @@
    "raw_accuracy_pct": 14,
    "best_model": "icon_seamless",
    "best_model_accuracy_pct": 43,
-   "within_one_bracket_pct": 86,
-   "mae_deg": 1.26,
-   "bias_deg": -1.05,
-   "avg_model_spread": 6.46,
+   "within_one_bracket_pct": 100,
+   "mae_deg": 0.98,
+   "bias_deg": -1.16,
+   "avg_model_spread": 7.3,
    "accuracy_30d_pct": 67,
    "days_30d": 30,
-   "sigma_deg": 1.07,
-   "bias_30d_deg": -1.31,
-   "train_raw_accuracy_pct": 43,
+   "sigma_deg": 1.09,
+   "bias_30d_deg": -1.41,
+   "train_raw_accuracy_pct": 42,
    "obs_matches_polymarket_pct": 98,
    "rank": 18
   },
@@ -33362,28 +33362,6 @@
   },
   {
    "city": "Los Angeles",
-   "date": "2026-10-11",
-   "winner": "72-73\u00b0F",
-   "lo": 72.0,
-   "hi": 73.0,
-   "observed": 72.0,
-   "truth": 72.0,
-   "ensemble": 73.37,
-   "spread": 6.9,
-   "models": {
-    "ecmwf_ifs025": 72.9,
-    "gfs_seamless": 69.6,
-    "icon_seamless": 71.8,
-    "gem_seamless": 74.4,
-    "jma_seamless": 75.1,
-    "meteofrance_seamless": 76.5,
-    "ukmo_seamless": 73.3
-   },
-   "window": "train",
-   "hit_raw": true
-  },
-  {
-   "city": "Los Angeles",
    "date": "2026-10-12",
    "winner": "68-69\u00b0F",
    "lo": 68.0,
@@ -33490,9 +33468,7 @@
     "ukmo_seamless": 92.1
    },
    "window": "train",
-   "hit_raw": false,
-   "wf_corrected": 95.73,
-   "wf_hit": false
+   "hit_raw": false
   },
   {
    "city": "Los Angeles",
@@ -33515,7 +33491,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 90.42,
+   "wf_corrected": 90.87,
    "wf_hit": false
   },
   {
@@ -33539,8 +33515,8 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 85.47,
-   "wf_hit": true
+   "wf_corrected": 85.81,
+   "wf_hit": false
   },
   {
    "city": "Los Angeles",
@@ -33563,7 +33539,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 81.43,
+   "wf_corrected": 81.69,
    "wf_hit": false
   },
   {
@@ -33587,7 +33563,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 77.91,
+   "wf_corrected": 78.1,
    "wf_hit": false
   },
   {
@@ -33611,8 +33587,8 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 71.48,
-   "wf_hit": false
+   "wf_corrected": 71.67,
+   "wf_hit": true
   },
   {
    "city": "Los Angeles",
@@ -33635,7 +33611,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 67.42,
+   "wf_corrected": 67.6,
    "wf_hit": false
   },
   {
@@ -33659,7 +33635,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 70.36,
+   "wf_corrected": 70.55,
    "wf_hit": true
   },
   {
@@ -33683,8 +33659,8 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 75.42,
-   "wf_hit": true
+   "wf_corrected": 75.6,
+   "wf_hit": false
   },
   {
    "city": "Los Angeles",
@@ -33707,7 +33683,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 78.15,
+   "wf_corrected": 78.31,
    "wf_hit": false
   },
   {
@@ -33731,7 +33707,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 76.36,
+   "wf_corrected": 76.51,
    "wf_hit": true
   },
   {
@@ -33755,7 +33731,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 75.1,
+   "wf_corrected": 75.24,
    "wf_hit": true
   },
   {
@@ -33779,8 +33755,8 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 73.47,
-   "wf_hit": false
+   "wf_corrected": 73.6,
+   "wf_hit": true
   },
   {
    "city": "Los Angeles",
@@ -33803,7 +33779,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 72.14,
+   "wf_corrected": 72.26,
    "wf_hit": true
   },
   {
@@ -33827,7 +33803,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 71.24,
+   "wf_corrected": 71.36,
    "wf_hit": true
   },
   {
@@ -33851,7 +33827,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 70.24,
+   "wf_corrected": 70.35,
    "wf_hit": true
   },
   {
@@ -33875,7 +33851,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 69.26,
+   "wf_corrected": 69.36,
    "wf_hit": false
   },
   {
@@ -33899,7 +33875,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 72.36,
+   "wf_corrected": 72.46,
    "wf_hit": true
   },
   {
@@ -33923,7 +33899,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 72.91,
+   "wf_corrected": 73.01,
    "wf_hit": true
   },
   {
@@ -33947,7 +33923,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 74.18,
+   "wf_corrected": 74.28,
    "wf_hit": false
   },
   {
@@ -33971,7 +33947,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 77.54,
+   "wf_corrected": 77.63,
    "wf_hit": true
   },
   {
@@ -33995,7 +33971,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 81.21,
+   "wf_corrected": 81.3,
    "wf_hit": false
   },
   {
@@ -34019,7 +33995,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 83.08,
+   "wf_corrected": 83.16,
    "wf_hit": false
   },
   {
@@ -34043,7 +34019,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 86.63,
+   "wf_corrected": 86.72,
    "wf_hit": false
   },
   {
@@ -34067,8 +34043,8 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 85.47,
-   "wf_hit": true
+   "wf_corrected": 85.55,
+   "wf_hit": false
   },
   {
    "city": "Los Angeles",
@@ -34091,7 +34067,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 83.76,
+   "wf_corrected": 83.84,
    "wf_hit": false
   },
   {
@@ -34641,13 +34617,8 @@
     "meteofrance_seamless": 64.9,
     "ukmo_seamless": 65.7
    },
-   "corrected": 66.42,
+   "window": "train",
    "hit_raw": false,
-   "hit_corrected": false,
-   "miss_corrected": 4.0,
-   "best_model_corrected": 66.85,
-   "hit_best_model": false,
-   "window": "test",
    "wf_corrected": 66.57,
    "wf_hit": false
   },
@@ -34670,11 +34641,11 @@
     "meteofrance_seamless": 63.1,
     "ukmo_seamless": 64.1
    },
-   "corrected": 63.81,
+   "corrected": 63.92,
    "hit_raw": false,
    "hit_corrected": true,
    "miss_corrected": 0,
-   "best_model_corrected": 64.85,
+   "best_model_corrected": 64.89,
    "hit_best_model": true,
    "window": "test",
    "wf_corrected": 64.09,
@@ -34699,11 +34670,11 @@
     "meteofrance_seamless": 61.8,
     "ukmo_seamless": 63.2
    },
-   "corrected": 65.31,
+   "corrected": 65.42,
    "hit_raw": false,
    "hit_corrected": false,
    "miss_corrected": 1.0,
-   "best_model_corrected": 65.05,
+   "best_model_corrected": 65.09,
    "hit_best_model": false,
    "window": "test",
    "wf_corrected": 65.67,
@@ -34728,11 +34699,11 @@
     "meteofrance_seamless": 63.8,
     "ukmo_seamless": 65.0
    },
-   "corrected": 67.25,
+   "corrected": 67.36,
    "hit_raw": true,
    "hit_corrected": true,
    "miss_corrected": 0,
-   "best_model_corrected": 67.05,
+   "best_model_corrected": 67.09,
    "hit_best_model": true,
    "window": "test",
    "wf_corrected": 67.63,
@@ -34757,11 +34728,11 @@
     "meteofrance_seamless": 65.8,
     "ukmo_seamless": 67.2
    },
-   "corrected": 68.99,
+   "corrected": 69.1,
    "hit_raw": false,
    "hit_corrected": false,
    "miss_corrected": 1.0,
-   "best_model_corrected": 69.55,
+   "best_model_corrected": 69.59,
    "hit_best_model": true,
    "window": "test",
    "wf_corrected": 69.31,
@@ -34786,11 +34757,11 @@
     "meteofrance_seamless": 68.1,
     "ukmo_seamless": 67.2
    },
-   "corrected": 70.64,
+   "corrected": 70.75,
    "hit_raw": false,
    "hit_corrected": false,
    "miss_corrected": 2.0,
-   "best_model_corrected": 73.25,
+   "best_model_corrected": 73.29,
    "hit_best_model": false,
    "window": "test",
    "wf_corrected": 70.97,
@@ -34815,15 +34786,44 @@
     "meteofrance_seamless": 74.0,
     "ukmo_seamless": 70.8
    },
-   "corrected": 74.54,
+   "corrected": 74.65,
    "hit_raw": false,
    "hit_corrected": true,
    "miss_corrected": 0,
-   "best_model_corrected": 77.15,
+   "best_model_corrected": 77.19,
    "hit_best_model": false,
    "window": "test",
    "wf_corrected": 74.77,
    "wf_hit": true
+  },
+  {
+   "city": "Los Angeles",
+   "date": "2026-12-10",
+   "winner": "80-81\u00b0F",
+   "lo": 80.0,
+   "hi": 81.0,
+   "observed": 80.0,
+   "truth": 80.0,
+   "ensemble": 77.01,
+   "spread": 10.5,
+   "models": {
+    "ecmwf_ifs025": 73.5,
+    "gfs_seamless": 82.8,
+    "icon_seamless": 80.0,
+    "gem_seamless": 81.6,
+    "jma_seamless": 73.6,
+    "meteofrance_seamless": 75.3,
+    "ukmo_seamless": 72.3
+   },
+   "corrected": 78.17,
+   "hit_raw": false,
+   "hit_corrected": false,
+   "miss_corrected": 2.0,
+   "best_model_corrected": 79.29,
+   "hit_best_model": false,
+   "window": "test",
+   "wf_corrected": 78.33,
+   "wf_hit": false
   },
   {
    "city": "Lucknow",
@@ -52407,28 +52407,6 @@
   },
   {
    "city": "San Francisco",
-   "date": "2026-10-11",
-   "winner": "64-65\u00b0F",
-   "lo": 64.0,
-   "hi": 65.0,
-   "observed": 65.0,
-   "truth": 65.0,
-   "ensemble": 65.63,
-   "spread": 6.9,
-   "models": {
-    "ecmwf_ifs025": 67.3,
-    "gfs_seamless": 68.2,
-    "icon_seamless": 65.6,
-    "gem_seamless": 62.7,
-    "jma_seamless": 61.3,
-    "meteofrance_seamless": 67.6,
-    "ukmo_seamless": 66.7
-   },
-   "window": "train",
-   "hit_raw": false
-  },
-  {
-   "city": "San Francisco",
    "date": "2026-10-12",
    "winner": "68-69\u00b0F",
    "lo": 68.0,
@@ -52535,9 +52513,7 @@
     "ukmo_seamless": 85.4
    },
    "window": "train",
-   "hit_raw": true,
-   "wf_corrected": 86.64,
-   "wf_hit": false
+   "hit_raw": true
   },
   {
    "city": "San Francisco",
@@ -52560,7 +52536,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 83.63,
+   "wf_corrected": 83.96,
    "wf_hit": false
   },
   {
@@ -52584,7 +52560,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 67.66,
+   "wf_corrected": 67.83,
    "wf_hit": false
   },
   {
@@ -52608,7 +52584,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 62.84,
+   "wf_corrected": 62.92,
    "wf_hit": false
   },
   {
@@ -52632,7 +52608,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 67.28,
+   "wf_corrected": 67.36,
    "wf_hit": true
   },
   {
@@ -52656,7 +52632,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 67.05,
+   "wf_corrected": 67.12,
    "wf_hit": false
   },
   {
@@ -52680,7 +52656,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 64.24,
+   "wf_corrected": 64.29,
    "wf_hit": false
   },
   {
@@ -52704,7 +52680,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 66.13,
+   "wf_corrected": 66.15,
    "wf_hit": false
   },
   {
@@ -52728,7 +52704,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 68.85,
+   "wf_corrected": 68.89,
    "wf_hit": false
   },
   {
@@ -52752,7 +52728,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 68.32,
+   "wf_corrected": 68.37,
    "wf_hit": false
   },
   {
@@ -52776,7 +52752,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 65.82,
+   "wf_corrected": 65.89,
    "wf_hit": false
   },
   {
@@ -52800,7 +52776,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 63.96,
+   "wf_corrected": 64.03,
    "wf_hit": true
   },
   {
@@ -52824,7 +52800,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 66.95,
+   "wf_corrected": 67.02,
    "wf_hit": false
   },
   {
@@ -52848,7 +52824,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 67.12,
+   "wf_corrected": 67.19,
    "wf_hit": false
   },
   {
@@ -52872,7 +52848,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 65.44,
+   "wf_corrected": 65.5,
    "wf_hit": false
   },
   {
@@ -52896,7 +52872,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 64.32,
+   "wf_corrected": 64.38,
    "wf_hit": true
   },
   {
@@ -52920,7 +52896,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 63.0,
+   "wf_corrected": 63.06,
    "wf_hit": false
   },
   {
@@ -52944,7 +52920,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 64.97,
+   "wf_corrected": 65.03,
    "wf_hit": true
   },
   {
@@ -52968,7 +52944,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 64.37,
+   "wf_corrected": 64.42,
    "wf_hit": true
   },
   {
@@ -52992,7 +52968,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 66.09,
+   "wf_corrected": 66.15,
    "wf_hit": true
   },
   {
@@ -53016,7 +52992,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 69.12,
+   "wf_corrected": 69.17,
    "wf_hit": false
   },
   {
@@ -53040,7 +53016,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 69.2,
+   "wf_corrected": 69.25,
    "wf_hit": true
   },
   {
@@ -53064,7 +53040,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 69.02,
+   "wf_corrected": 69.07,
    "wf_hit": false
   },
   {
@@ -53088,7 +53064,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 68.12,
+   "wf_corrected": 68.17,
    "wf_hit": true
   },
   {
@@ -53112,7 +53088,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 69.36,
+   "wf_corrected": 69.41,
    "wf_hit": true
   },
   {
@@ -53136,7 +53112,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 70.5,
+   "wf_corrected": 70.55,
    "wf_hit": false
   },
   {
@@ -53686,13 +53662,8 @@
     "meteofrance_seamless": 58.3,
     "ukmo_seamless": 60.0
    },
-   "corrected": 58.84,
+   "window": "train",
    "hit_raw": false,
-   "hit_corrected": false,
-   "miss_corrected": 2.0,
-   "best_model_corrected": 59.77,
-   "hit_best_model": false,
-   "window": "test",
    "wf_corrected": 58.94,
    "wf_hit": false
   },
@@ -53715,11 +53686,11 @@
     "meteofrance_seamless": 57.5,
     "ukmo_seamless": 59.8
    },
-   "corrected": 59.07,
+   "corrected": 59.06,
    "hit_raw": true,
    "hit_corrected": true,
    "miss_corrected": 0,
-   "best_model_corrected": 59.57,
+   "best_model_corrected": 59.55,
    "hit_best_model": false,
    "window": "test",
    "wf_corrected": 59.1,
@@ -53744,11 +53715,11 @@
     "meteofrance_seamless": 58.9,
     "ukmo_seamless": 57.8
    },
-   "corrected": 59.43,
+   "corrected": 59.42,
    "hit_raw": false,
    "hit_corrected": false,
    "miss_corrected": 1.0,
-   "best_model_corrected": 57.57,
+   "best_model_corrected": 57.55,
    "hit_best_model": false,
    "window": "test",
    "wf_corrected": 59.43,
@@ -53773,11 +53744,11 @@
     "meteofrance_seamless": 53.6,
     "ukmo_seamless": 56.1
    },
-   "corrected": 56.01,
+   "corrected": 56.0,
    "hit_raw": false,
    "hit_corrected": true,
    "miss_corrected": 0,
-   "best_model_corrected": 55.87,
+   "best_model_corrected": 55.85,
    "hit_best_model": true,
    "window": "test",
    "wf_corrected": 56.0,
@@ -53802,11 +53773,11 @@
     "meteofrance_seamless": 56.8,
     "ukmo_seamless": 56.0
    },
-   "corrected": 58.29,
+   "corrected": 58.28,
    "hit_raw": true,
    "hit_corrected": true,
    "miss_corrected": 0,
-   "best_model_corrected": 55.77,
+   "best_model_corrected": 55.75,
    "hit_best_model": false,
    "window": "test",
    "wf_corrected": 58.29,
@@ -53831,11 +53802,11 @@
     "meteofrance_seamless": 58.3,
     "ukmo_seamless": 58.6
    },
-   "corrected": 60.44,
+   "corrected": 60.43,
    "hit_raw": true,
    "hit_corrected": true,
    "miss_corrected": 0,
-   "best_model_corrected": 58.37,
+   "best_model_corrected": 58.35,
    "hit_best_model": false,
    "window": "test",
    "wf_corrected": 60.4,
@@ -53860,14 +53831,43 @@
     "meteofrance_seamless": 58.7,
     "ukmo_seamless": 59.4
    },
-   "corrected": 61.91,
+   "corrected": 61.9,
    "hit_raw": false,
    "hit_corrected": false,
    "miss_corrected": 3.0,
-   "best_model_corrected": 59.17,
+   "best_model_corrected": 59.15,
    "hit_best_model": true,
    "window": "test",
    "wf_corrected": 61.86,
+   "wf_hit": false
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-10",
+   "winner": "54-55\u00b0F",
+   "lo": 54.0,
+   "hi": 55.0,
+   "observed": 54.0,
+   "truth": 54.0,
+   "ensemble": 58.26,
+   "spread": 2.9,
+   "models": {
+    "ecmwf_ifs025": 58.6,
+    "gfs_seamless": 57.8,
+    "icon_seamless": 59.4,
+    "gem_seamless": 59.1,
+    "jma_seamless": 57.9,
+    "meteofrance_seamless": 56.5,
+    "ukmo_seamless": 58.5
+   },
+   "corrected": 58.95,
+   "hit_raw": false,
+   "hit_corrected": false,
+   "miss_corrected": 4.0,
+   "best_model_corrected": 58.25,
+   "hit_best_model": false,
+   "window": "test",
+   "wf_corrected": 58.82,
    "wf_hit": false
   },
   {
@@ -55337,28 +55337,6 @@
   },
   {
    "city": "Seattle",
-   "date": "2026-10-11",
-   "winner": "58-59\u00b0F",
-   "lo": 58.0,
-   "hi": 59.0,
-   "observed": 59.0,
-   "truth": 59.0,
-   "ensemble": 59.04,
-   "spread": 3.5,
-   "models": {
-    "ecmwf_ifs025": 57.7,
-    "gfs_seamless": 60.2,
-    "icon_seamless": 58.1,
-    "gem_seamless": 59.5,
-    "jma_seamless": 57.9,
-    "meteofrance_seamless": 58.7,
-    "ukmo_seamless": 61.2
-   },
-   "window": "train",
-   "hit_raw": true
-  },
-  {
-   "city": "Seattle",
    "date": "2026-10-12",
    "winner": "60-61\u00b0F",
    "lo": 60.0,
@@ -55465,9 +55443,7 @@
     "ukmo_seamless": 70.7
    },
    "window": "train",
-   "hit_raw": false,
-   "wf_corrected": 71.65,
-   "wf_hit": false
+   "hit_raw": false
   },
   {
    "city": "Seattle",
@@ -55490,7 +55466,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 59.81,
+   "wf_corrected": 59.87,
    "wf_hit": false
   },
   {
@@ -55514,7 +55490,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 58.12,
+   "wf_corrected": 58.22,
    "wf_hit": true
   },
   {
@@ -55538,7 +55514,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 60.73,
+   "wf_corrected": 60.83,
    "wf_hit": false
   },
   {
@@ -55562,7 +55538,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 61.37,
+   "wf_corrected": 61.48,
    "wf_hit": false
   },
   {
@@ -55586,7 +55562,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 65.21,
+   "wf_corrected": 65.31,
    "wf_hit": true
   },
   {
@@ -55610,7 +55586,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 57.01,
+   "wf_corrected": 57.09,
    "wf_hit": false
   },
   {
@@ -55634,7 +55610,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 55.88,
+   "wf_corrected": 55.97,
    "wf_hit": false
   },
   {
@@ -55658,7 +55634,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 56.61,
+   "wf_corrected": 56.71,
    "wf_hit": false
   },
   {
@@ -55682,7 +55658,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 55.13,
+   "wf_corrected": 55.22,
    "wf_hit": false
   },
   {
@@ -55706,7 +55682,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 56.4,
+   "wf_corrected": 56.49,
    "wf_hit": false
   },
   {
@@ -55730,7 +55706,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 54.45,
+   "wf_corrected": 54.54,
    "wf_hit": false
   },
   {
@@ -55754,7 +55730,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 52.75,
+   "wf_corrected": 52.84,
    "wf_hit": false
   },
   {
@@ -55778,7 +55754,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 53.59,
+   "wf_corrected": 53.68,
    "wf_hit": true
   },
   {
@@ -55802,7 +55778,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 51.06,
+   "wf_corrected": 51.15,
    "wf_hit": false
   },
   {
@@ -55826,7 +55802,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 53.33,
+   "wf_corrected": 53.41,
    "wf_hit": false
   },
   {
@@ -55850,7 +55826,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 52.45,
+   "wf_corrected": 52.53,
    "wf_hit": false
   },
   {
@@ -55874,7 +55850,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 53.56,
+   "wf_corrected": 53.62,
    "wf_hit": false
   },
   {
@@ -55898,7 +55874,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 55.5,
+   "wf_corrected": 55.56,
    "wf_hit": true
   },
   {
@@ -55922,7 +55898,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 57.32,
+   "wf_corrected": 57.37,
    "wf_hit": true
   },
   {
@@ -55946,7 +55922,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 56.87,
+   "wf_corrected": 56.92,
    "wf_hit": true
   },
   {
@@ -55970,7 +55946,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 57.04,
+   "wf_corrected": 57.09,
    "wf_hit": true
   },
   {
@@ -55994,7 +55970,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 62.04,
+   "wf_corrected": 62.08,
    "wf_hit": true
   },
   {
@@ -56018,7 +55994,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 56.25,
+   "wf_corrected": 56.29,
    "wf_hit": true
   },
   {
@@ -56042,7 +56018,7 @@
    },
    "window": "train",
    "hit_raw": true,
-   "wf_corrected": 56.53,
+   "wf_corrected": 56.58,
    "wf_hit": false
   },
   {
@@ -56066,7 +56042,7 @@
    },
    "window": "train",
    "hit_raw": false,
-   "wf_corrected": 57.65,
+   "wf_corrected": 57.69,
    "wf_hit": true
   },
   {
@@ -56616,13 +56592,8 @@
     "meteofrance_seamless": 47.1,
     "ukmo_seamless": 45.3
    },
-   "corrected": 47.02,
+   "window": "train",
    "hit_raw": true,
-   "hit_corrected": true,
-   "miss_corrected": 0,
-   "best_model_corrected": 47.02,
-   "hit_best_model": true,
-   "window": "test",
    "wf_corrected": 47.16,
    "wf_hit": true
   },
@@ -56645,7 +56616,7 @@
     "meteofrance_seamless": 47.3,
     "ukmo_seamless": 46.7
    },
-   "corrected": 48.61,
+   "corrected": 48.63,
    "hit_raw": true,
    "hit_corrected": false,
    "miss_corrected": 2.0,
@@ -56674,7 +56645,7 @@
     "meteofrance_seamless": 48.5,
     "ukmo_seamless": 44.3
    },
-   "corrected": 48.92,
+   "corrected": 48.94,
    "hit_raw": true,
    "hit_corrected": true,
    "miss_corrected": 0,
@@ -56703,7 +56674,7 @@
     "meteofrance_seamless": 46.8,
     "ukmo_seamless": 47.5
    },
-   "corrected": 48.64,
+   "corrected": 48.66,
    "hit_raw": false,
    "hit_corrected": false,
    "miss_corrected": 4.0,
@@ -56732,7 +56703,7 @@
     "meteofrance_seamless": 49.3,
     "ukmo_seamless": 50.4
    },
-   "corrected": 51.01,
+   "corrected": 51.03,
    "hit_raw": true,
    "hit_corrected": true,
    "miss_corrected": 0,
@@ -56761,7 +56732,7 @@
     "meteofrance_seamless": 52.8,
     "ukmo_seamless": 53.6
    },
-   "corrected": 54.99,
+   "corrected": 55.01,
    "hit_raw": true,
    "hit_corrected": true,
    "miss_corrected": 0,
@@ -56790,7 +56761,7 @@
     "meteofrance_seamless": 53.4,
     "ukmo_seamless": 53.0
    },
-   "corrected": 54.54,
+   "corrected": 54.56,
    "hit_raw": false,
    "hit_corrected": true,
    "miss_corrected": 0,
@@ -56799,6 +56770,35 @@
    "window": "test",
    "wf_corrected": 54.47,
    "wf_hit": true
+  },
+  {
+   "city": "Seattle",
+   "date": "2026-12-10",
+   "winner": "58-59\u00b0F",
+   "lo": 58.0,
+   "hi": 59.0,
+   "observed": 58.0,
+   "truth": 58.0,
+   "ensemble": 53.46,
+   "spread": 3.5,
+   "models": {
+    "ecmwf_ifs025": 53.7,
+    "gfs_seamless": 51.7,
+    "icon_seamless": 54.6,
+    "gem_seamless": 52.5,
+    "jma_seamless": 52.4,
+    "meteofrance_seamless": 55.2,
+    "ukmo_seamless": 54.1
+   },
+   "corrected": 54.83,
+   "hit_raw": false,
+   "hit_corrected": false,
+   "miss_corrected": 3.0,
+   "best_model_corrected": 55.02,
+   "hit_best_model": false,
+   "window": "test",
+   "wf_corrected": 54.82,
+   "wf_hit": false
   },
   {
    "city": "Seoul",
