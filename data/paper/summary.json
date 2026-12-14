@@ -1,12 +1,12 @@
 {
- "updated": 1797267506.097336,
+ "updated": 1797267821.9023786,
  "stake": 10.0,
  "strategies": {
   "NO-maker": {
-   "orders_posted": 11,
-   "filled": 0,
-   "awaiting_result": 0,
-   "open": 11,
+   "orders_posted": 14,
+   "filled": 4,
+   "awaiting_result": 4,
+   "open": 10,
    "trades_settled": 0,
    "wins": 0,
    "win_rate_pct": null,
@@ -19,10 +19,10 @@
    "fees": 0
   },
   "YES-maker": {
-   "orders_posted": 5,
+   "orders_posted": 8,
    "filled": 0,
    "awaiting_result": 0,
-   "open": 5,
+   "open": 8,
    "trades_settled": 0,
    "wins": 0,
    "win_rate_pct": null,

@@ -44,8 +44,10 @@
 "placed_local": "2026-12-14 18:58",
 "stake": 10.0,
 "limit": 0.8,
-"status": "open",
-"cancel_ts": 1797321600
+"status": "filled",
+"cancel_ts": 1797321600,
+"fill_ts": 1797267788,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -60,8 +62,10 @@
 "placed_local": "2026-12-14 18:58",
 "stake": 10.0,
 "limit": 0.785,
-"status": "open",
-"cancel_ts": 1797321600
+"status": "filled",
+"cancel_ts": 1797321600,
+"fill_ts": 1797267812,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -76,8 +80,10 @@
 "placed_local": "2026-12-14 18:58",
 "stake": 10.0,
 "limit": 0.795,
-"status": "open",
-"cancel_ts": 1797321600
+"status": "filled",
+"cancel_ts": 1797321600,
+"fill_ts": 1797267821,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -108,8 +114,10 @@
 "placed_local": "2026-12-14 18:58",
 "stake": 10.0,
 "limit": 0.78,
-"status": "open",
-"cancel_ts": 1797321600
+"status": "filled",
+"cancel_ts": 1797321600,
+"fill_ts": 1797267781,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -254,5 +262,101 @@
 "limit": 0.47,
 "status": "open",
 "cancel_ts": 1797321600
+},
+{
+"strategy": "YES-maker",
+"city": "Amsterdam",
+"date": "2026-12-15",
+"slug": "highest-temperature-in-amsterdam-on-december-15-2026",
+"bracket": "12\u00b0C",
+"token": "1180286446862907694543174167061302478624765983280569237589296138417774528256",
+"side": "YES",
+"price_at_order": 0.665,
+"placed_ts": 1797267821,
+"placed_local": "2026-12-14 18:03",
+"stake": 10.0,
+"limit": 0.615,
+"status": "open",
+"cancel_ts": 1797325200
+},
+{
+"strategy": "NO-maker",
+"city": "Cape Town",
+"date": "2026-12-15",
+"slug": "highest-temperature-in-cape-town-on-december-15-2026",
+"bracket": "28\u00b0C",
+"token": "1214775080969819584453556084372901330567345323395891422793368692428439029760",
+"side": "NO",
+"price_at_order": 0.81,
+"placed_ts": 1797267821,
+"placed_local": "2026-12-14 19:03",
+"stake": 10.0,
+"limit": 0.76,
+"status": "open",
+"cancel_ts": 1797321600
+},
+{
+"strategy": "YES-maker",
+"city": "Madrid",
+"date": "2026-12-15",
+"slug": "highest-temperature-in-madrid-on-december-15-2026",
+"bracket": "13\u00b0C",
+"token": "955012585860871044873045441961514133722005678463553862112499759316220249856",
+"side": "YES",
+"price_at_order": 0.51,
+"placed_ts": 1797267821,
+"placed_local": "2026-12-14 18:03",
+"stake": 10.0,
+"limit": 0.46,
+"status": "open",
+"cancel_ts": 1797325200
+},
+{
+"strategy": "NO-maker",
+"city": "Milan",
+"date": "2026-12-15",
+"slug": "highest-temperature-in-milan-on-december-15-2026",
+"bracket": "12\u00b0C",
+"token": "1128164322588553141045527923477773297232355348434394243389830600668315911936",
+"side": "NO",
+"price_at_order": 0.85,
+"placed_ts": 1797267821,
+"placed_local": "2026-12-14 18:03",
+"stake": 10.0,
+"limit": 0.8,
+"status": "open",
+"cancel_ts": 1797325200
+},
+{
+"strategy": "YES-maker",
+"city": "Paris",
+"date": "2026-12-15",
+"slug": "highest-temperature-in-paris-on-december-15-2026",
+"bracket": "12\u00b0C",
+"token": "1152873381809988610723297043353372951185227578532330483375266482914922071808",
+"side": "YES",
+"price_at_order": 0.6,
+"placed_ts": 1797267821,
+"placed_local": "2026-12-14 18:03",
+"stake": 10.0,
+"limit": 0.55,
+"status": "open",
+"cancel_ts": 1797325200
+},
+{
+"strategy": "NO-maker",
+"city": "Warsaw",
+"date": "2026-12-15",
+"slug": "highest-temperature-in-warsaw-on-december-15-2026",
+"bracket": "1\u00b0C",
+"token": "1076289502689861069464132256916441613689422167590111032726882979873225180672",
+"side": "NO",
+"price_at_order": 0.88,
+"placed_ts": 1797267821,
+"placed_local": "2026-12-14 18:03",
+"stake": 10.0,
+"limit": 0.83,
+"status": "open",
+"cancel_ts": 1797325200
 }
 ]
