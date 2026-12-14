@@ -19,30 +19,32 @@ def run_for(day, tz):
     t = entry - dt.timedelta(hours=LAG)
     return t.replace(hour=t.hour - t.hour % 6, minute=0, second=0, microsecond=0), entry
 
-def daily_max(j, day):
+def daily_max(j, day, tz):
+    """Hourly UTC series -> max over the station's local calendar day."""
+    z = ZoneInfo(tz)
     h, out = j["hourly"], {}
+    local = [dt.datetime.fromisoformat(t).replace(tzinfo=dt.timezone.utc).astimezone(z).date().isoformat() for t in h["time"]]
     for k, vals in h.items():
         if k == "time": continue
-        v = [x for t, x in zip(h["time"], vals) if t[:10] == day and x is not None]
+        v = [x for d, x in zip(local, vals) if d == day and x is not None]
         if len(v) >= 20: out[k.replace("temperature_2m_", "").replace("temperature_2m", MODELS[0])] = max(v)
     return out
 
 def one(task):
     city, lat, lon, tz, unit, day = task
     run, entry = run_for(dt.date.fromisoformat(day), tz)
-    base = {"latitude": lat, "longitude": lon, "hourly": "temperature_2m", "timezone": tz,
-            "start_date": day, "end_date": day, "run": run.strftime("%Y-%m-%dT%H:%M"),
+    base = {"latitude": lat, "longitude": lon, "hourly": "temperature_2m", "run": run.strftime("%Y-%m-%dT%H:%M"),
             "temperature_unit": "fahrenheit" if unit == "F" else "celsius"}
     models = {}
     try:
-        models = daily_max(get(URL, {**base, "models": ",".join(MODELS)}), day)
+        models = daily_max(get(URL, {**base, "models": ",".join(MODELS)}), day, tz)
     except Exception as e:
         print(f"multi-model failed {city} {day}: {str(e)[:200]}", file=sys.stderr)
     if len(models) < 3:  # fall back to one call per model
         for m in MODELS:
             if m in models: continue
             try:
-                d = daily_max(get(URL, {**base, "models": m}), day)
+                d = daily_max(get(URL, {**base, "models": m}), day, tz)
                 if d: models[m] = list(d.values())[0]
             except Exception:
                 pass
