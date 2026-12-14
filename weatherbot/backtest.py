@@ -3,6 +3,7 @@
 Two entry times per city-day D (station local time):
   eve   : D-1 18:00, using the forecast issued ~2 days ahead (Open-Meteo previous_day2)
   morn  : D   08:00, using the forecast issued ~1 day ahead  (Open-Meteo previous_day1)
+  fresh : D   08:00, using the latest model run published by then (data/fresh_forecasts.json)
 Bias and error size (sigma) come only from days whose result was known before the entry time
 (eve: days <= D-2, morn: days <= D-1), up to 30 of them.
 
@@ -39,7 +40,7 @@ def price_at(h, ts):
     if best and ts - best[0] <= MAX_STALE_H * 3600: return best[1]
     return None
 
-def build(prices, pm, wx):
+def build(prices, pm, wx, fresh=None):
     """One candidate row per (city-day, setup, bracket, side)."""
     by_city = {}
     for r in pm: by_city.setdefault(r["city"], []).append(r)
@@ -58,6 +59,8 @@ def build(prices, pm, wx):
                 vals = [fc.get(f"temperature_2m_previous_day{lead}_{m}", {}).get(d) for m in MODELS]
                 vals = [v for v in vals if v is not None]
                 if len(vals) >= 3: ens[lead] = (stats.mean(vals), max(vals) - min(vals))
+            fv = list(((fresh or {}).get(city, {}).get(d) or {}).get("models", {}).values())
+            if len(fv) >= 3: ens["F"] = (stats.mean(fv), max(fv) - min(fv))
             days.append({"date": d, "truth": truth, "ens": ens, "slug": r["slug"]})
         for i, x in enumerate(days):
             ev = prices.get(x["slug"])
@@ -65,7 +68,8 @@ def build(prices, pm, wx):
             D = dt.date.fromisoformat(x["date"])
             for setup, lead, entry, known_upto in (
                     ("eve", 2, dt.datetime.combine(D - dt.timedelta(days=1), dt.time(18), tz), D - dt.timedelta(days=2)),
-                    ("morn", 1, dt.datetime.combine(D, dt.time(8), tz), D - dt.timedelta(days=1))):
+                    ("morn", 1, dt.datetime.combine(D, dt.time(8), tz), D - dt.timedelta(days=1)),
+                    ("fresh", "F", dt.datetime.combine(D, dt.time(8), tz), D - dt.timedelta(days=1))):
                 if lead not in x["ens"]: continue
                 prior = [y for y in days[:i] if dt.date.fromisoformat(y["date"]) <= known_upto and lead in y["ens"]][-WINDOW:]
                 if len(prior) < MIN_PRIOR: continue
@@ -115,7 +119,7 @@ def summary(rows):
 def rule_grid():
     """Each rule is a filter on candidates. Kept small and readable on purpose."""
     rules = []
-    for setup in ("eve", "morn"):
+    for setup in ("eve", "morn", "fresh"):
         # NO on brackets the model calls very unlikely, bought below a price cap
         for pmin in (0.85, 0.9, 0.95, 0.97, 0.99):
             for gap in (0, 1, 1.5, 2, 3):
@@ -145,7 +149,9 @@ def main(out="data/backtest"):
     prices = json.load(gzip.open("data/prices.json.gz", "rt"))["events"]
     pm = json.load(open("data/polymarket_resolved.json"))["rows"]
     wx = json.load(open("data/weather.json"))
-    cands = build(prices, pm, wx)
+    import os
+    fresh = json.load(open("data/fresh_forecasts.json")) if os.path.exists("data/fresh_forecasts.json") else None
+    cands = build(prices, pm, wx, fresh)
     dates = sorted({c["date"] for c in cands})
     split = dates[len(dates) // 2]
     train = [c for c in cands if c["date"] < split]; test = [c for c in cands if c["date"] >= split]
@@ -160,7 +166,7 @@ def main(out="data/backtest"):
         w.writeheader(); w.writerows(res)
     # baselines: every NO / every YES at each setup, and NO on everything priced >= cap
     base = {}
-    for setup in ("eve", "morn"):
+    for setup in ("eve", "morn", "fresh"):
         for side in ("NO", "YES"):
             base[f"all {side} {setup}"] = summary([c for c in test if c["setup"] == setup and c["side"] == side])
         for lo in (0.90, 0.95, 0.97):
