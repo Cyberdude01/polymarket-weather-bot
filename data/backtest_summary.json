@@ -86,7 +86,47 @@
    "roi_pct": -0.1,
    "avg_cost": 0.997,
    "days": 27
+  },
+  "all NO fresh": {
+   "n": 14487,
+   "win_pct": 90.9,
+   "profit": -147.25,
+   "roi_pct": -1.0,
+   "avg_cost": 0.912,
+   "days": 27
+  },
+  "all YES fresh": {
+   "n": 14487,
+   "win_pct": 9.1,
+   "profit": -9740.94,
+   "roi_pct": -67.2,
+   "avg_cost": 0.103,
+   "days": 27
+  },
+  "market-only NO fresh price>=0.9": {
+   "n": 11231,
+   "win_pct": 99.1,
+   "profit": -9.65,
+   "roi_pct": -0.1,
+   "avg_cost": 0.992,
+   "days": 27
+  },
+  "market-only NO fresh price>=0.95": {
+   "n": 10574,
+   "win_pct": 99.5,
+   "profit": -10.32,
+   "roi_pct": -0.1,
+   "avg_cost": 0.996,
+   "days": 27
+  },
+  "market-only NO fresh price>=0.97": {
+   "n": 10109,
+   "win_pct": 99.7,
+   "profit": -9.08,
+   "roi_pct": -0.1,
+   "avg_cost": 0.997,
+   "days": 27
   }
  },
- "n_candidates": 112838
+ "n_candidates": 169818
 }

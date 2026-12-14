@@ -8,3 +8,6 @@ Research and trading signals for Polymarket's daily "Highest temperature in <cit
 - `weatherbot/signals.py`: for open markets, turns the corrected forecast into a probability per bracket and flags YES/NO trades where it beats the live price by 8+ points (paper-trading research, not financial advice).
 
 Run all three with the "Pull data and score cities" workflow. Results land in `data/`.
+- `weatherbot/prices.py`: historical YES-price history (5-minute steps) for every resolved bracket, from Polymarket's data-api v2 (`data/prices.json.gz`). Workflow "Pull historical Polymarket prices".
+- `weatherbot/fresh.py`: the latest model run published before 08:00 local on each resolved day (Open-Meteo Single Runs API, `data/fresh_forecasts.json`). Workflow "Pull point-in-time morning forecasts".
+- `weatherbot/backtest.py`: replays YES/NO rules against those prices with point-in-time forecasts, a 1c spread and the 5% weather taker fee; rules tuned on the first half of the days, scored on the second (`data/backtest_*`). Run locally: `python -m weatherbot.backtest`.
