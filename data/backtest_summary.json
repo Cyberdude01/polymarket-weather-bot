@@ -1,0 +1,132 @@
+{
+ "split": "2026-11-16",
+ "dates": [
+  "2026-10-20",
+  "2026-12-12"
+ ],
+ "slip": 0.01,
+ "fee_rate": 0.05,
+ "baselines_test": {
+  "all NO eve": {
+   "n": 14465,
+   "win_pct": 90.9,
+   "profit": -167.86,
+   "roi_pct": -1.2,
+   "avg_cost": 0.912,
+   "days": 27
+  },
+  "all YES eve": {
+   "n": 14465,
+   "win_pct": 9.1,
+   "profit": -9257.3,
+   "roi_pct": -64.0,
+   "avg_cost": 0.103,
+   "days": 27
+  },
+  "market-only NO eve price>=0.9": {
+   "n": 10943,
+   "win_pct": 98.9,
+   "profit": -13.0,
+   "roi_pct": -0.1,
+   "avg_cost": 0.99,
+   "days": 27
+  },
+  "market-only NO eve price>=0.95": {
+   "n": 10162,
+   "win_pct": 99.4,
+   "profit": -12.1,
+   "roi_pct": -0.1,
+   "avg_cost": 0.995,
+   "days": 27
+  },
+  "market-only NO eve price>=0.97": {
+   "n": 9601,
+   "win_pct": 99.6,
+   "profit": -8.4,
+   "roi_pct": -0.1,
+   "avg_cost": 0.997,
+   "days": 27
+  },
+  "all NO morn": {
+   "n": 14487,
+   "win_pct": 90.9,
+   "profit": -147.25,
+   "roi_pct": -1.0,
+   "avg_cost": 0.912,
+   "days": 27
+  },
+  "all YES morn": {
+   "n": 14487,
+   "win_pct": 9.1,
+   "profit": -9740.94,
+   "roi_pct": -67.2,
+   "avg_cost": 0.103,
+   "days": 27
+  },
+  "market-only NO morn price>=0.9": {
+   "n": 11231,
+   "win_pct": 99.1,
+   "profit": -9.65,
+   "roi_pct": -0.1,
+   "avg_cost": 0.992,
+   "days": 27
+  },
+  "market-only NO morn price>=0.95": {
+   "n": 10574,
+   "win_pct": 99.5,
+   "profit": -10.32,
+   "roi_pct": -0.1,
+   "avg_cost": 0.996,
+   "days": 27
+  },
+  "market-only NO morn price>=0.97": {
+   "n": 10109,
+   "win_pct": 99.7,
+   "profit": -9.08,
+   "roi_pct": -0.1,
+   "avg_cost": 0.997,
+   "days": 27
+  },
+  "all NO fresh": {
+   "n": 14487,
+   "win_pct": 90.9,
+   "profit": -147.25,
+   "roi_pct": -1.0,
+   "avg_cost": 0.912,
+   "days": 27
+  },
+  "all YES fresh": {
+   "n": 14487,
+   "win_pct": 9.1,
+   "profit": -9740.94,
+   "roi_pct": -67.2,
+   "avg_cost": 0.103,
+   "days": 27
+  },
+  "market-only NO fresh price>=0.9": {
+   "n": 11231,
+   "win_pct": 99.1,
+   "profit": -9.65,
+   "roi_pct": -0.1,
+   "avg_cost": 0.992,
+   "days": 27
+  },
+  "market-only NO fresh price>=0.95": {
+   "n": 10574,
+   "win_pct": 99.5,
+   "profit": -10.32,
+   "roi_pct": -0.1,
+   "avg_cost": 0.996,
+   "days": 27
+  },
+  "market-only NO fresh price>=0.97": {
+   "n": 10109,
+   "win_pct": 99.7,
+   "profit": -9.08,
+   "roi_pct": -0.1,
+   "avg_cost": 0.997,
+   "days": 27
+  }
+ },
+ "n_candidates": 169818
+}

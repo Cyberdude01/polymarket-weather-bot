@@ -1,0 +1,25 @@
+name: Pull point-in-time morning forecasts
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-w0rp19]
+    paths: [weatherbot/fresh.py, .github/workflows/fresh.yml]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m weatherbot.fresh
+      - name: Commit results
+        run: |
+          git config user.name "weatherbot"
+          git config user.email "weatherbot@users.noreply.github.com"
+          git add data/fresh_forecasts.json
+          git commit -m "Fresh forecasts $(date -u +%F)" || echo "no changes"
+          git pull --rebase origin ${GITHUB_REF_NAME} && git push origin HEAD:${GITHUB_REF_NAME}

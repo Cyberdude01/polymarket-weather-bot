@@ -1,0 +1,59 @@
+{
+ "updated": 1797267506.097336,
+ "stake": 10.0,
+ "strategies": {
+  "NO-maker": {
+   "orders_posted": 11,
+   "filled": 0,
+   "awaiting_result": 0,
+   "open": 11,
+   "trades_settled": 0,
+   "wins": 0,
+   "win_rate_pct": null,
+   "staked": 0,
+   "net_profit": 0,
+   "return_per_dollar_pct": null,
+   "return_90pct_range": null,
+   "max_drawdown": 0.0,
+   "days": 0,
+   "fees": 0
+  },
+  "YES-maker": {
+   "orders_posted": 5,
+   "filled": 0,
+   "awaiting_result": 0,
+   "open": 5,
+   "trades_settled": 0,
+   "wins": 0,
+   "win_rate_pct": null,
+   "staked": 0,
+   "net_profit": 0,
+   "return_per_dollar_pct": null,
+   "return_90pct_range": null,
+   "max_drawdown": 0.0,
+   "days": 0,
+   "fees": 0
+  },
+  "YES-fav": {
+   "orders_posted": 0,
+   "filled": 0,
+   "awaiting_result": 0,
+   "open": 0,
+   "trades_settled": 0,
+   "wins": 0,
+   "win_rate_pct": null,
+   "staked": 0,
+   "net_profit": 0,
+   "return_per_dollar_pct": null,
+   "return_90pct_range": null,
+   "max_drawdown": 0.0,
+   "days": 0,
+   "fees": 0
+  }
+ },
+ "rank": [
+  "NO-maker",
+  "YES-maker",
+  "YES-fav"
+ ]
+}

@@ -1,0 +1,30 @@
+name: Paper trading
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-w0rp19]
+    paths: [weatherbot/papertrade.py, .github/workflows/papertrade.yml]
+  schedule:
+    - cron: "*/30 * * * *"
+concurrency:
+  group: papertrade
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m weatherbot.papertrade
+      - name: Commit results
+        run: |
+          git config user.name "weatherbot"
+          git config user.email "weatherbot@users.noreply.github.com"
+          git add data/paper/
+          git commit -m "Paper trading $(date -u +%FT%H:%MZ)" || echo "no changes"
+          for i in 1 2 3; do git pull --rebase origin ${GITHUB_REF_NAME} && git push origin HEAD:${GITHUB_REF_NAME} && break; sleep 5; done
