@@ -431,10 +431,12 @@
 "placed_local": "2026-12-15 18:25",
 "stake": 10.0,
 "limit": 0.835,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797397200,
 "fill_ts": 1797364500,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 1.976
 },
 {
 "strategy": "YES-maker",
@@ -449,10 +451,12 @@
 "placed_local": "2026-12-15 18:25",
 "stake": 10.0,
 "limit": 0.495,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797397200,
 "fill_ts": 1797386700,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 10.202
 },
 {
 "strategy": "YES-fav",
@@ -467,9 +471,11 @@
 "placed_local": "2026-12-16 09:43",
 "stake": 10.0,
 "limit": 0.92,
-"status": "filled",
+"status": "settled",
 "fill_ts": 1797403431,
-"fee": 0.04
+"fee": 0.04,
+"won": true,
+"pnl": 0.8296
 },
 {
 "strategy": "NO-maker",
@@ -484,7 +490,7 @@
 "placed_local": "2026-12-16 19:43",
 "stake": 10.0,
 "limit": 0.834,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797454800
 },
 {
@@ -550,8 +556,10 @@
 "placed_local": "2026-12-16 19:44",
 "stake": 10.0,
 "limit": 0.7715,
-"status": "open",
-"cancel_ts": 1797494400
+"status": "filled",
+"cancel_ts": 1797494400,
+"fill_ts": 1797445200,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -566,8 +574,10 @@
 "placed_local": "2026-12-16 19:44",
 "stake": 10.0,
 "limit": 0.46,
-"status": "open",
-"cancel_ts": 1797494400
+"status": "filled",
+"cancel_ts": 1797494400,
+"fill_ts": 1797463020,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -582,8 +592,10 @@
 "placed_local": "2026-12-16 18:44",
 "stake": 10.0,
 "limit": 0.845,
-"status": "open",
-"cancel_ts": 1797498000
+"status": "filled",
+"cancel_ts": 1797498000,
+"fill_ts": 1797457200,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -678,8 +690,10 @@
 "placed_local": "2026-12-16 19:44",
 "stake": 10.0,
 "limit": 0.805,
-"status": "open",
-"cancel_ts": 1797494400
+"status": "filled",
+"cancel_ts": 1797494400,
+"fill_ts": 1797448860,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -712,5 +726,85 @@
 "limit": 0.52,
 "status": "open",
 "cancel_ts": 1797498000
+},
+{
+"strategy": "NO-maker",
+"city": "Miami",
+"date": "2026-12-17",
+"slug": "highest-temperature-in-miami-on-december-17-2026",
+"bracket": "72-73\u00b0F",
+"token": "1132864982992458797170755573999231244535007927962250480281610417970853446656",
+"side": "NO",
+"price_at_order": 0.81,
+"placed_ts": 1797464523,
+"placed_local": "2026-12-16 18:42",
+"stake": 10.0,
+"limit": 0.76,
+"status": "open",
+"cancel_ts": 1797519600
+},
+{
+"strategy": "YES-maker",
+"city": "Miami",
+"date": "2026-12-17",
+"slug": "highest-temperature-in-miami-on-december-17-2026",
+"bracket": "74-75\u00b0F",
+"token": "1132864982992458797170755573999231244535007927962250480281610417970853446912",
+"side": "YES",
+"price_at_order": 0.55,
+"placed_ts": 1797464523,
+"placed_local": "2026-12-16 18:42",
+"stake": 10.0,
+"limit": 0.5,
+"status": "open",
+"cancel_ts": 1797519600
+},
+{
+"strategy": "NO-maker",
+"city": "NYC",
+"date": "2026-12-17",
+"slug": "highest-temperature-in-nyc-on-december-17-2026",
+"bracket": "42-43\u00b0F",
+"token": "1167647074972223201582750042601836169202797500031567956804881283189445755904",
+"side": "NO",
+"price_at_order": 0.89,
+"placed_ts": 1797464523,
+"placed_local": "2026-12-16 18:42",
+"stake": 10.0,
+"limit": 0.84,
+"status": "open",
+"cancel_ts": 1797519600
+},
+{
+"strategy": "NO-maker",
+"city": "Panama City",
+"date": "2026-12-17",
+"slug": "highest-temperature-in-panama-city-on-december-17-2026",
+"bracket": "34\u00b0C",
+"token": "1320701244215010340014443440994935096422013076610361974949942698770947900928",
+"side": "NO",
+"price_at_order": 0.895,
+"placed_ts": 1797464523,
+"placed_local": "2026-12-16 18:42",
+"stake": 10.0,
+"limit": 0.845,
+"status": "open",
+"cancel_ts": 1797519600
+},
+{
+"strategy": "YES-maker",
+"city": "Panama City",
+"date": "2026-12-17",
+"slug": "highest-temperature-in-panama-city-on-december-17-2026",
+"bracket": "33\u00b0C",
+"token": "1320701244215010340014443440994935096422013076610361974949942698770947900672",
+"side": "YES",
+"price_at_order": 0.59,
+"placed_ts": 1797464523,
+"placed_local": "2026-12-16 18:42",
+"stake": 10.0,
+"limit": 0.54,
+"status": "open",
+"cancel_ts": 1797519600
 }
 ]
