@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:54:48.833451+00:00",
+ "generated": "2026-12-16T17:36:19.227169+00:00",
  "rows": [
   {
    "city": "Amsterdam",
@@ -108243,88 +108243,6 @@
   },
   {
    "city": "Los Angeles",
-   "date": "2026-10-16",
-   "slug": "highest-temperature-in-los-angeles-on-october-16-2026",
-   "station": null,
-   "unit": "F",
-   "closed": true,
-   "winner": {
-    "label": "98-99\u00b0F",
-    "lo": 98.0,
-    "hi": 99.0
-   },
-   "brackets": [
-    {
-     "label": "81\u00b0F or below",
-     "lo": null,
-     "hi": 81.0,
-     "yes": 0.0
-    },
-    {
-     "label": "82-83\u00b0F",
-     "lo": 82.0,
-     "hi": 83.0,
-     "yes": 0.0
-    },
-    {
-     "label": "84-85\u00b0F",
-     "lo": 84.0,
-     "hi": 85.0,
-     "yes": 0.0
-    },
-    {
-     "label": "86-87\u00b0F",
-     "lo": 86.0,
-     "hi": 87.0,
-     "yes": 0.0
-    },
-    {
-     "label": "88-89\u00b0F",
-     "lo": 88.0,
-     "hi": 89.0,
-     "yes": 0.0
-    },
-    {
-     "label": "90-91\u00b0F",
-     "lo": 90.0,
-     "hi": 91.0,
-     "yes": 0.0
-    },
-    {
-     "label": "92-93\u00b0F",
-     "lo": 92.0,
-     "hi": 93.0,
-     "yes": 0.0
-    },
-    {
-     "label": "94-95\u00b0F",
-     "lo": 94.0,
-     "hi": 95.0,
-     "yes": 0.0
-    },
-    {
-     "label": "96-97\u00b0F",
-     "lo": 96.0,
-     "hi": 97.0,
-     "yes": 0.0
-    },
-    {
-     "label": "98-99\u00b0F",
-     "lo": 98.0,
-     "hi": 99.0,
-     "yes": 1.0
-    },
-    {
-     "label": "100\u00b0F or higher",
-     "lo": 100.0,
-     "hi": null,
-     "yes": 0.0
-    }
-   ],
-   "volume": 59545.893566
-  },
-  {
-   "city": "Los Angeles",
    "date": "2026-10-17",
    "slug": "highest-temperature-in-los-angeles-on-october-17-2026",
    "station": null,
@@ -113160,6 +113078,88 @@
     }
    ],
    "volume": 19116.952533
+  },
+  {
+   "city": "Los Angeles",
+   "date": "2026-12-15",
+   "slug": "highest-temperature-in-los-angeles-on-december-15-2026",
+   "station": "KLAX",
+   "unit": "F",
+   "closed": true,
+   "winner": {
+    "label": "74-75\u00b0F",
+    "lo": 74.0,
+    "hi": 75.0
+   },
+   "brackets": [
+    {
+     "label": "65\u00b0F or below",
+     "lo": null,
+     "hi": 65.0,
+     "yes": 0.0
+    },
+    {
+     "label": "66-67\u00b0F",
+     "lo": 66.0,
+     "hi": 67.0,
+     "yes": 0.0
+    },
+    {
+     "label": "68-69\u00b0F",
+     "lo": 68.0,
+     "hi": 69.0,
+     "yes": 0.0
+    },
+    {
+     "label": "70-71\u00b0F",
+     "lo": 70.0,
+     "hi": 71.0,
+     "yes": 0.0
+    },
+    {
+     "label": "72-73\u00b0F",
+     "lo": 72.0,
+     "hi": 73.0,
+     "yes": 0.0
+    },
+    {
+     "label": "74-75\u00b0F",
+     "lo": 74.0,
+     "hi": 75.0,
+     "yes": 1.0
+    },
+    {
+     "label": "76-77\u00b0F",
+     "lo": 76.0,
+     "hi": 77.0,
+     "yes": 0.0
+    },
+    {
+     "label": "78-79\u00b0F",
+     "lo": 78.0,
+     "hi": 79.0,
+     "yes": 0.0
+    },
+    {
+     "label": "80-81\u00b0F",
+     "lo": 80.0,
+     "hi": 81.0,
+     "yes": 0.0
+    },
+    {
+     "label": "82-83\u00b0F",
+     "lo": 82.0,
+     "hi": 83.0,
+     "yes": 0.0
+    },
+    {
+     "label": "84\u00b0F or higher",
+     "lo": 84.0,
+     "hi": null,
+     "yes": 0.0
+    }
+   ],
+   "volume": 19088.817146
   },
   {
    "city": "Lucknow",
@@ -172203,88 +172203,6 @@
   },
   {
    "city": "San Francisco",
-   "date": "2026-10-16",
-   "slug": "highest-temperature-in-san-francisco-on-october-16-2026",
-   "station": null,
-   "unit": "F",
-   "closed": true,
-   "winner": {
-    "label": "84-85\u00b0F",
-    "lo": 84.0,
-    "hi": 85.0
-   },
-   "brackets": [
-    {
-     "label": "77\u00b0F or below",
-     "lo": null,
-     "hi": 77.0,
-     "yes": 0.0
-    },
-    {
-     "label": "78-79\u00b0F",
-     "lo": 78.0,
-     "hi": 79.0,
-     "yes": 0.0
-    },
-    {
-     "label": "80-81\u00b0F",
-     "lo": 80.0,
-     "hi": 81.0,
-     "yes": 0.0
-    },
-    {
-     "label": "82-83\u00b0F",
-     "lo": 82.0,
-     "hi": 83.0,
-     "yes": 0.0
-    },
-    {
-     "label": "84-85\u00b0F",
-     "lo": 84.0,
-     "hi": 85.0,
-     "yes": 1.0
-    },
-    {
-     "label": "86-87\u00b0F",
-     "lo": 86.0,
-     "hi": 87.0,
-     "yes": 0.0
-    },
-    {
-     "label": "88-89\u00b0F",
-     "lo": 88.0,
-     "hi": 89.0,
-     "yes": 0.0
-    },
-    {
-     "label": "90-91\u00b0F",
-     "lo": 90.0,
-     "hi": 91.0,
-     "yes": 0.0
-    },
-    {
-     "label": "92-93\u00b0F",
-     "lo": 92.0,
-     "hi": 93.0,
-     "yes": 0.0
-    },
-    {
-     "label": "94-95\u00b0F",
-     "lo": 94.0,
-     "hi": 95.0,
-     "yes": 0.0
-    },
-    {
-     "label": "96\u00b0F or higher",
-     "lo": 96.0,
-     "hi": null,
-     "yes": 0.0
-    }
-   ],
-   "volume": 80740.416277
-  },
-  {
-   "city": "San Francisco",
    "date": "2026-10-17",
    "slug": "highest-temperature-in-san-francisco-on-october-17-2026",
    "station": null,
@@ -177120,6 +177038,88 @@
     }
    ],
    "volume": 21473.956993
+  },
+  {
+   "city": "San Francisco",
+   "date": "2026-12-15",
+   "slug": "highest-temperature-in-san-francisco-on-december-15-2026",
+   "station": "KSFO",
+   "unit": "F",
+   "closed": true,
+   "winner": {
+    "label": "56-57\u00b0F",
+    "lo": 56.0,
+    "hi": 57.0
+   },
+   "brackets": [
+    {
+     "label": "49\u00b0F or below",
+     "lo": null,
+     "hi": 49.0,
+     "yes": 0.0
+    },
+    {
+     "label": "50-51\u00b0F",
+     "lo": 50.0,
+     "hi": 51.0,
+     "yes": 0.0
+    },
+    {
+     "label": "52-53\u00b0F",
+     "lo": 52.0,
+     "hi": 53.0,
+     "yes": 0.0
+    },
+    {
+     "label": "54-55\u00b0F",
+     "lo": 54.0,
+     "hi": 55.0,
+     "yes": 0.0
+    },
+    {
+     "label": "56-57\u00b0F",
+     "lo": 56.0,
+     "hi": 57.0,
+     "yes": 1.0
+    },
+    {
+     "label": "58-59\u00b0F",
+     "lo": 58.0,
+     "hi": 59.0,
+     "yes": 0.0
+    },
+    {
+     "label": "60-61\u00b0F",
+     "lo": 60.0,
+     "hi": 61.0,
+     "yes": 0.0
+    },
+    {
+     "label": "62-63\u00b0F",
+     "lo": 62.0,
+     "hi": 63.0,
+     "yes": 0.0
+    },
+    {
+     "label": "64-65\u00b0F",
+     "lo": 64.0,
+     "hi": 65.0,
+     "yes": 0.0
+    },
+    {
+     "label": "66-67\u00b0F",
+     "lo": 66.0,
+     "hi": 67.0,
+     "yes": 0.0
+    },
+    {
+     "label": "68\u00b0F or higher",
+     "lo": 68.0,
+     "hi": null,
+     "yes": 0.0
+    }
+   ],
+   "volume": 15892.512908
   },
   {
    "city": "Sao Paulo",
@@ -182043,88 +182043,6 @@
   },
   {
    "city": "Seattle",
-   "date": "2026-10-16",
-   "slug": "highest-temperature-in-seattle-on-october-16-2026",
-   "station": null,
-   "unit": "F",
-   "closed": true,
-   "winner": {
-    "label": "74-75\u00b0F",
-    "lo": 74.0,
-    "hi": 75.0
-   },
-   "brackets": [
-    {
-     "label": "63\u00b0F or below",
-     "lo": null,
-     "hi": 63.0,
-     "yes": 0.0
-    },
-    {
-     "label": "64-65\u00b0F",
-     "lo": 64.0,
-     "hi": 65.0,
-     "yes": 0.0
-    },
-    {
-     "label": "66-67\u00b0F",
-     "lo": 66.0,
-     "hi": 67.0,
-     "yes": 0.0
-    },
-    {
-     "label": "68-69\u00b0F",
-     "lo": 68.0,
-     "hi": 69.0,
-     "yes": 0.0
-    },
-    {
-     "label": "70-71\u00b0F",
-     "lo": 70.0,
-     "hi": 71.0,
-     "yes": 0.0
-    },
-    {
-     "label": "72-73\u00b0F",
-     "lo": 72.0,
-     "hi": 73.0,
-     "yes": 0.0
-    },
-    {
-     "label": "74-75\u00b0F",
-     "lo": 74.0,
-     "hi": 75.0,
-     "yes": 1.0
-    },
-    {
-     "label": "76-77\u00b0F",
-     "lo": 76.0,
-     "hi": 77.0,
-     "yes": 0.0
-    },
-    {
-     "label": "78-79\u00b0F",
-     "lo": 78.0,
-     "hi": 79.0,
-     "yes": 0.0
-    },
-    {
-     "label": "80-81\u00b0F",
-     "lo": 80.0,
-     "hi": 81.0,
-     "yes": 0.0
-    },
-    {
-     "label": "82\u00b0F or higher",
-     "lo": 82.0,
-     "hi": null,
-     "yes": 0.0
-    }
-   ],
-   "volume": 39160.996673
-  },
-  {
-   "city": "Seattle",
    "date": "2026-10-17",
    "slug": "highest-temperature-in-seattle-on-october-17-2026",
    "station": null,
@@ -186960,6 +186878,88 @@
     }
    ],
    "volume": 7194.695171
+  },
+  {
+   "city": "Seattle",
+   "date": "2026-12-15",
+   "slug": "highest-temperature-in-seattle-on-december-15-2026",
+   "station": "KSEA",
+   "unit": "F",
+   "closed": true,
+   "winner": {
+    "label": "48-49\u00b0F",
+    "lo": 48.0,
+    "hi": 49.0
+   },
+   "brackets": [
+    {
+     "label": "39\u00b0F or below",
+     "lo": null,
+     "hi": 39.0,
+     "yes": 0.0
+    },
+    {
+     "label": "40-41\u00b0F",
+     "lo": 40.0,
+     "hi": 41.0,
+     "yes": 0.0
+    },
+    {
+     "label": "42-43\u00b0F",
+     "lo": 42.0,
+     "hi": 43.0,
+     "yes": 0.0
+    },
+    {
+     "label": "44-45\u00b0F",
+     "lo": 44.0,
+     "hi": 45.0,
+     "yes": 0.0
+    },
+    {
+     "label": "46-47\u00b0F",
+     "lo": 46.0,
+     "hi": 47.0,
+     "yes": 0.0
+    },
+    {
+     "label": "48-49\u00b0F",
+     "lo": 48.0,
+     "hi": 49.0,
+     "yes": 1.0
+    },
+    {
+     "label": "50-51\u00b0F",
+     "lo": 50.0,
+     "hi": 51.0,
+     "yes": 0.0
+    },
+    {
+     "label": "52-53\u00b0F",
+     "lo": 52.0,
+     "hi": 53.0,
+     "yes": 0.0
+    },
+    {
+     "label": "54-55\u00b0F",
+     "lo": 54.0,
+     "hi": 55.0,
+     "yes": 0.0
+    },
+    {
+     "label": "56-57\u00b0F",
+     "lo": 56.0,
+     "hi": 57.0,
+     "yes": 0.0
+    },
+    {
+     "label": "58\u00b0F or higher",
+     "lo": 58.0,
+     "hi": null,
+     "yes": 0.0
+    }
+   ],
+   "volume": 5454.746448
   },
   {
    "city": "Seoul",
@@ -241326,18 +241326,6 @@
   [
    "Jinan",
    "2026-10-16"
-  ],
-  [
-   "Los Angeles",
-   "2026-12-15 (unresolved)"
-  ],
-  [
-   "San Francisco",
-   "2026-12-15 (unresolved)"
-  ],
-  [
-   "Seattle",
-   "2026-12-15 (unresolved)"
   ],
   [
    "Zhengzhou",
