@@ -1,6 +1,6 @@
 """Paper trading (no real money) of three rules from the backtest, run every 30 minutes.
 
-  NO-maker   18:00-20:00 local the day before: for each bracket whose NO price is 80-90c, post a paper
+  NO-maker   18:00 local the day before: for each bracket whose NO price is 80-90c, post a paper
              NO buy 5c below it. Filled only if the NO price later trades below the order before
              10:00 local on the day. No fee (makers pay none).
   YES-maker  same timing: for each bracket whose YES price is 50-70c, post a paper YES buy 5c below it.
@@ -24,6 +24,7 @@ STRATEGIES = {
     "YES-maker": {"side": "YES", "lo": 0.50, "hi": 0.70, "offset": 0.05, "day": -1, "open": 18, "close": 20, "maker": True},
     "YES-fav":   {"side": "YES", "lo": 0.90, "hi": 0.95, "slip": 0.01, "day": 0, "open": 8, "close": 10, "maker": False},
 }
+START_TS = 1797181200  # 2026-12-14 17:00 UTC: paper trading began; no earlier entries
 CANCEL_HOUR = 10  # maker orders are cancelled at 10:00 local on the market day
 S = requests.Session(); S.headers["User-Agent"] = "weatherbot-research/0.1"
 
@@ -44,44 +45,57 @@ def yes_now(token, now):
     h = history(token, now - 3 * 3600, now + 60)
     return h[-1][1] if h and now - h[-1][0] <= 3 * 3600 else None
 
-def markets(ev):
+def markets(ev, include_closed=False):
     out = []
     for m in ev.get("markets", []):
         label = m.get("groupItemTitle") or ""
         toks = m.get("clobTokenIds"); toks = json.loads(toks) if isinstance(toks, str) else toks
-        if parse_bracket(label) and toks and not m.get("closed"): out.append((label, toks[0]))
+        if parse_bracket(label) and toks and (include_closed or not m.get("closed")): out.append((label, toks[0]))
     return out
 
-def place(orders, now):
-    have = {(o["strategy"], o["slug"], o["bracket"]) for o in orders}
+def price_at(token, ts):
+    """YES price at or before ts (at most 3 h old): what a live run at ts would have seen."""
+    h = [x for x in history(token, ts - 3 * 3600, ts + 1) if x[0] <= ts]
+    return h[-1][1] if h else None
+
+def place(orders, evaluated, now):
+    """Orders are placed as of each rule's entry time (18:00 or 08:00 local) using the price at that time.
+    GitHub's scheduler often skips runs, so a run also places orders whose entry time passed in the last
+    48 hours. The decision only uses the price at entry and fills only count price moves after entry, so a
+    late run makes the same decision a run on time would have."""
     W = json.load(open("data/weather.json"))
     for city, w in sorted(W.items()):
-        tz = ZoneInfo(w["tz"]); local = dt.datetime.fromtimestamp(now, tz)
+        tz = ZoneInfo(w["tz"]); today = dt.datetime.fromtimestamp(now, tz).date()
         for name, s in STRATEGIES.items():
-            if not s["open"] <= local.hour < s["close"]: continue
-            day = local.date() + dt.timedelta(days=-s["day"])  # day -1 = order for tomorrow's market
-            try: ev = fetch_event(city, day)
-            except Exception as e: print(f"!! {city} {day}: {e}", file=sys.stderr); continue
-            if not ev or ev.get("closed"): continue
-            for label, token in markets(ev):
-                if (name, ev["slug"], label) in have: continue
-                y = yes_now(token, now)
-                if y is None: continue
-                px = y if s["side"] == "YES" else 1 - y
-                if not s["lo"] <= px < s["hi"]: continue
-                o = {"strategy": name, "city": city, "date": day.isoformat(), "slug": ev["slug"], "bracket": label,
-                     "token": token, "side": s["side"], "price_at_order": round(px, 4),
-                     "placed_ts": int(now), "placed_local": local.strftime("%Y-%m-%d %H:%M"), "stake": STAKE}
-                if s["maker"]:
-                    o.update(limit=round(px - s["offset"], 4), status="open",
-                             cancel_ts=int(dt.datetime.combine(day, dt.time(CANCEL_HOUR), tz).timestamp()))
-                else:
-                    cost = min(0.99, px + s["slip"])
-                    o.update(limit=round(cost, 4), status="filled", fill_ts=int(now),
-                             fee=round(STAKE / cost * FEE_RATE * cost * (1 - cost), 4))
-                orders.append(o); have.add((name, ev["slug"], label))
-                print(f"placed {name} {city} {day} {label} @ {o['limit']}", file=sys.stderr)
-            time.sleep(0.2)
+            for k in (-2, -1, 0, 1, 2):
+                day = today + dt.timedelta(days=k)
+                entry = dt.datetime.combine(day + dt.timedelta(days=s["day"]), dt.time(s["open"]), tz).timestamp()
+                if not max(START_TS, now - 48 * 3600) <= entry <= now: continue
+                key = f"{name}|{city}|{day.isoformat()}"
+                if key in evaluated: continue
+                try: ev = fetch_event(city, day)
+                except Exception as e: print(f"!! {city} {day}: {e}", file=sys.stderr); continue
+                if not ev: continue  # market not listed yet: try again next run
+                for label, token in markets(ev, include_closed=True):
+                    y = price_at(token, entry)
+                    if y is None: continue
+                    px = y if s["side"] == "YES" else 1 - y
+                    if not s["lo"] <= px < s["hi"]: continue
+                    o = {"strategy": name, "city": city, "date": day.isoformat(), "slug": ev["slug"], "bracket": label,
+                         "token": token, "side": s["side"], "price_at_order": round(px, 4), "placed_ts": int(entry),
+                         "placed_local": dt.datetime.fromtimestamp(entry, tz).strftime("%Y-%m-%d %H:%M"),
+                         "recorded_ts": int(now), "stake": STAKE}
+                    if s["maker"]:
+                        o.update(limit=round(px - s["offset"], 4), status="open",
+                                 cancel_ts=int(dt.datetime.combine(day, dt.time(CANCEL_HOUR), tz).timestamp()))
+                    else:
+                        cost = min(0.99, px + s["slip"])
+                        o.update(limit=round(cost, 4), status="filled", fill_ts=int(entry),
+                                 fee=round(STAKE / cost * FEE_RATE * cost * (1 - cost), 4))
+                    orders.append(o)
+                    print(f"placed {name} {city} {day} {label} @ {o['limit']}", file=sys.stderr)
+                evaluated.add(key)
+                time.sleep(0.2)
 
 def check_fills(orders, now):
     for o in orders:
@@ -162,8 +176,13 @@ def write_summary(board, now):
 def main():
     os.makedirs("data/paper", exist_ok=True)
     orders = json.load(open(STATE)) if os.path.exists(STATE) else []
+    EV = "data/paper/evaluated.json"
+    evaluated = set(json.load(open(EV))) if os.path.exists(EV) else set()
+    # markets already handled by the earlier live-only placement
+    evaluated |= {f"{o['strategy']}|{o['city']}|{o['date']}" for o in orders}
     now = time.time()
-    place(orders, now)
+    place(orders, evaluated, now)
+    json.dump(sorted(evaluated), open(EV, "w"), indent=0)
     check_fills(orders, now)
     settle(orders)
     json.dump(orders, open(STATE, "w"), indent=0)

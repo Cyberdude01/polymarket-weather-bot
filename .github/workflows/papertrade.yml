@@ -5,7 +5,7 @@ on:
     branches: [claude/project-thread-w0rp19]
     paths: [weatherbot/papertrade.py, .github/workflows/papertrade.yml]
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "7,37 * * * *"   # GitHub often skips runs; the trader backfills missed entry times
 concurrency:
   group: papertrade
   cancel-in-progress: false
