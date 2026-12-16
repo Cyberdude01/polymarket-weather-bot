@@ -24,7 +24,7 @@ STRATEGIES = {
     "YES-maker": {"side": "YES", "lo": 0.50, "hi": 0.70, "offset": 0.05, "day": -1, "open": 18, "close": 20, "maker": True},
     "YES-fav":   {"side": "YES", "lo": 0.90, "hi": 0.95, "slip": 0.01, "day": 0, "open": 8, "close": 10, "maker": False},
 }
-START_TS = 1797181200  # 2026-12-14 17:00 UTC: paper trading began; no earlier entries
+START_TS = 1797267600  # 2026-12-14 17:00 UTC: paper trading began; no earlier entries
 CANCEL_HOUR = 10  # maker orders are cancelled at 10:00 local on the market day
 S = requests.Session(); S.headers["User-Agent"] = "weatherbot-research/0.1"
 
