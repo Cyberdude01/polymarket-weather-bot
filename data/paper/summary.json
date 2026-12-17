@@ -1,12 +1,12 @@
 {
- "updated": 1797464523.961524,
+ "updated": 1797480923.4387546,
  "stake": 10.0,
  "strategies": {
   "NO-maker": {
    "orders_posted": 27,
-   "filled": 14,
-   "awaiting_result": 3,
-   "open": 8,
+   "filled": 17,
+   "awaiting_result": 6,
+   "open": 5,
    "trades_settled": 11,
    "wins": 11,
    "win_rate_pct": 100.0,
