@@ -766,10 +766,12 @@
 "placed_local": "2026-12-16 18:42",
 "stake": 10.0,
 "limit": 0.76,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797519600,
 "fill_ts": 1797487320,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 3.1579
 },
 {
 "strategy": "YES-maker",
@@ -800,10 +802,12 @@
 "placed_local": "2026-12-16 18:42",
 "stake": 10.0,
 "limit": 0.84,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797519600,
 "fill_ts": 1797519600,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 1.9048
 },
 {
 "strategy": "NO-maker",
@@ -1258,7 +1262,7 @@
 "placed_local": "2026-12-17 19:17",
 "stake": 10.0,
 "limit": 0.8315,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797580800
 },
 {
@@ -1274,7 +1278,7 @@
 "placed_local": "2026-12-17 19:17",
 "stake": 10.0,
 "limit": 0.535,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797580800
 },
 {
@@ -1344,8 +1348,10 @@
 "placed_local": "2026-12-17 18:53",
 "stake": 10.0,
 "limit": 0.485,
-"status": "open",
-"cancel_ts": 1797609600
+"status": "filled",
+"cancel_ts": 1797609600,
+"fill_ts": 1797595800,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -1448,5 +1454,38 @@
 "cancel_ts": 1797606000,
 "fill_ts": 1797570420,
 "fee": 0.0
+},
+{
+"strategy": "NO-maker",
+"city": "Lucknow",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-lucknow-on-december-19-2026",
+"bracket": "19\u00b0C",
+"token": "947234047014168724261956243189126439335117379229475211614233614137585304576",
+"side": "NO",
+"price_at_order": 0.81,
+"placed_ts": 1797599368,
+"placed_local": "2026-12-18 18:39",
+"stake": 10.0,
+"limit": 0.76,
+"status": "open",
+"cancel_ts": 1797654600
+},
+{
+"strategy": "YES-fav",
+"city": "Toronto",
+"date": "2026-12-18",
+"slug": "highest-temperature-in-toronto-on-december-18-2026",
+"bracket": "4\u00b0C",
+"token": "1323569023652679943042472289749197366754570122714799617529298802517536147200",
+"side": "YES",
+"price_at_order": 0.92,
+"placed_ts": 1797599368,
+"placed_local": "2026-12-18 08:09",
+"stake": 10.0,
+"limit": 0.93,
+"status": "filled",
+"fill_ts": 1797599368,
+"fee": 0.035
 }
 ]
