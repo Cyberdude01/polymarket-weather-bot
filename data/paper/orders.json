@@ -818,10 +818,12 @@
 "placed_local": "2026-12-16 18:42",
 "stake": 10.0,
 "limit": 0.845,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797519600,
 "fill_ts": 1797476580,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 1.8343
 },
 {
 "strategy": "YES-maker",
@@ -870,7 +872,7 @@
 "placed_local": "2026-12-17 19:09",
 "stake": 10.0,
 "limit": 0.815,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797559200
 },
 {
@@ -940,7 +942,7 @@
 "placed_local": "2026-12-17 19:09",
 "stake": 10.0,
 "limit": 0.78,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797559200
 },
 {
@@ -956,7 +958,7 @@
 "placed_local": "2026-12-17 19:09",
 "stake": 10.0,
 "limit": 0.81,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797559200
 },
 {
@@ -1008,7 +1010,7 @@
 "placed_local": "2026-12-17 19:09",
 "stake": 10.0,
 "limit": 0.795,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797559200
 },
 {
@@ -1024,8 +1026,10 @@
 "placed_local": "2026-12-17 19:09",
 "stake": 10.0,
 "limit": 0.79,
-"status": "open",
-"cancel_ts": 1797559200
+"status": "filled",
+"cancel_ts": 1797559200,
+"fill_ts": 1797558600,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -1058,7 +1062,7 @@
 "placed_local": "2026-12-17 19:09",
 "stake": 10.0,
 "limit": 0.825,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797559200
 },
 {
@@ -1304,8 +1308,10 @@
 "placed_local": "2026-12-17 19:53",
 "stake": 10.0,
 "limit": 0.49,
-"status": "open",
-"cancel_ts": 1797606000
+"status": "filled",
+"cancel_ts": 1797606000,
+"fill_ts": 1797555540,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -1320,8 +1326,10 @@
 "placed_local": "2026-12-17 18:53",
 "stake": 10.0,
 "limit": 0.825,
-"status": "open",
-"cancel_ts": 1797609600
+"status": "filled",
+"cancel_ts": 1797609600,
+"fill_ts": 1797573120,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -1368,8 +1376,10 @@
 "placed_local": "2026-12-17 18:53",
 "stake": 10.0,
 "limit": 0.785,
-"status": "open",
-"cancel_ts": 1797609600
+"status": "filled",
+"cancel_ts": 1797609600,
+"fill_ts": 1797573720,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -1400,8 +1410,10 @@
 "placed_local": "2026-12-17 19:53",
 "stake": 10.0,
 "limit": 0.815,
-"status": "open",
-"cancel_ts": 1797606000
+"status": "filled",
+"cancel_ts": 1797606000,
+"fill_ts": 1797573240,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -1432,7 +1444,9 @@
 "placed_local": "2026-12-17 19:53",
 "stake": 10.0,
 "limit": 0.51,
-"status": "open",
-"cancel_ts": 1797606000
+"status": "filled",
+"cancel_ts": 1797606000,
+"fill_ts": 1797570420,
+"fee": 0.0
 }
 ]
