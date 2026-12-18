@@ -1541,8 +1541,10 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.775,
-"status": "open",
-"cancel_ts": 1797670800
+"status": "filled",
+"cancel_ts": 1797670800,
+"fill_ts": 1797629280,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -1621,8 +1623,10 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.7845,
-"status": "open",
-"cancel_ts": 1797670800
+"status": "filled",
+"cancel_ts": 1797670800,
+"fill_ts": 1797628080,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -1653,8 +1657,10 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.8,
-"status": "open",
-"cancel_ts": 1797670800
+"status": "filled",
+"cancel_ts": 1797670800,
+"fill_ts": 1797629460,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -1671,5 +1677,53 @@
 "limit": 0.81,
 "status": "open",
 "cancel_ts": 1797670800
+},
+{
+"strategy": "NO-maker",
+"city": "Buenos Aires",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-buenos-aires-on-december-19-2026",
+"bracket": "32\u00b0C",
+"token": "1082811681677570846054401886618616101552172083531618449432054021357475727616",
+"side": "NO",
+"price_at_order": 0.81,
+"placed_ts": 1797632176,
+"placed_local": "2026-12-18 19:16",
+"stake": 10.0,
+"limit": 0.76,
+"status": "open",
+"cancel_ts": 1797685200
+},
+{
+"strategy": "NO-maker",
+"city": "Sao Paulo",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-sao-paulo-on-december-19-2026",
+"bracket": "29\u00b0C",
+"token": "962872005676946618105746098186224352948238033906510209025166117755116586752",
+"side": "NO",
+"price_at_order": 0.88,
+"placed_ts": 1797632176,
+"placed_local": "2026-12-18 19:16",
+"stake": 10.0,
+"limit": 0.83,
+"status": "open",
+"cancel_ts": 1797685200
+},
+{
+"strategy": "NO-maker",
+"city": "Sao Paulo",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-sao-paulo-on-december-19-2026",
+"bracket": "32\u00b0C or higher",
+"token": "962872005676946618105746098186224352948238033906510209025166117755116587520",
+"side": "NO",
+"price_at_order": 0.81,
+"placed_ts": 1797632176,
+"placed_local": "2026-12-18 19:16",
+"stake": 10.0,
+"limit": 0.76,
+"status": "open",
+"cancel_ts": 1797685200
 }
 ]
