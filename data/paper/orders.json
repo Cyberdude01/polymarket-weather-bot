@@ -2108,8 +2108,10 @@
 "placed_local": "2026-12-19 18:26",
 "stake": 10.0,
 "limit": 0.8175,
-"status": "open",
-"cancel_ts": 1797757200
+"status": "filled",
+"cancel_ts": 1797757200,
+"fill_ts": 1797721080,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -2140,8 +2142,10 @@
 "placed_local": "2026-12-19 18:26",
 "stake": 10.0,
 "limit": 0.785,
-"status": "open",
-"cancel_ts": 1797757200
+"status": "filled",
+"cancel_ts": 1797757200,
+"fill_ts": 1797720720,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -2206,5 +2210,85 @@
 "limit": 0.48,
 "status": "open",
 "cancel_ts": 1797757200
+},
+{
+"strategy": "YES-maker",
+"city": "Atlanta",
+"date": "2026-12-20",
+"slug": "highest-temperature-in-atlanta-on-december-20-2026",
+"bracket": "56\u00b0F to 57\u00b0F",
+"token": "965386937763820565431761915289848348608268539166588442088345891665440933376",
+"side": "YES",
+"price_at_order": 0.57,
+"placed_ts": 1797722138,
+"placed_local": "2026-12-19 18:15",
+"stake": 10.0,
+"limit": 0.52,
+"status": "open",
+"cancel_ts": 1797778800
+},
+{
+"strategy": "YES-maker",
+"city": "Miami",
+"date": "2026-12-20",
+"slug": "highest-temperature-in-miami-on-december-20-2026",
+"bracket": "72\u00b0F to 73\u00b0F",
+"token": "1038178236408931997096275837606646567860004001163327374861949093008927360000",
+"side": "YES",
+"price_at_order": 0.625,
+"placed_ts": 1797722138,
+"placed_local": "2026-12-19 18:15",
+"stake": 10.0,
+"limit": 0.575,
+"status": "open",
+"cancel_ts": 1797778800
+},
+{
+"strategy": "NO-maker",
+"city": "NYC",
+"date": "2026-12-20",
+"slug": "highest-temperature-in-nyc-on-december-20-2026",
+"bracket": "42\u00b0F to 43\u00b0F",
+"token": "933607354303667005605491956598160258717343876945166723124769679525690737664",
+"side": "NO",
+"price_at_order": 0.82,
+"placed_ts": 1797722138,
+"placed_local": "2026-12-19 18:15",
+"stake": 10.0,
+"limit": 0.77,
+"status": "open",
+"cancel_ts": 1797778800
+},
+{
+"strategy": "YES-maker",
+"city": "Panama City",
+"date": "2026-12-20",
+"slug": "highest-temperature-in-panama-city-on-december-20-2026",
+"bracket": "32\u00b0C",
+"token": "1173031747842931336954266039392014546841764710181531280604184394332345730304",
+"side": "YES",
+"price_at_order": 0.59,
+"placed_ts": 1797722138,
+"placed_local": "2026-12-19 18:15",
+"stake": 10.0,
+"limit": 0.54,
+"status": "open",
+"cancel_ts": 1797778800
+},
+{
+"strategy": "NO-maker",
+"city": "Toronto",
+"date": "2026-12-20",
+"slug": "highest-temperature-in-toronto-on-december-20-2026",
+"bracket": "7\u00b0C",
+"token": "1319145491226151357575992449047640643885460297561136817208729289889234814976",
+"side": "NO",
+"price_at_order": 0.8455,
+"placed_ts": 1797722138,
+"placed_local": "2026-12-19 18:15",
+"stake": 10.0,
+"limit": 0.7955,
+"status": "open",
+"cancel_ts": 1797778800
 }
 ]
