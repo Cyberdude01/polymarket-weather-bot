@@ -1522,10 +1522,12 @@
 "placed_local": "2026-12-18 18:39",
 "stake": 10.0,
 "limit": 0.76,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797654600,
 "fill_ts": 1797617735,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 3.1579
 },
 {
 "strategy": "YES-fav",
@@ -2038,8 +2040,10 @@
 "placed_local": "2026-12-19 18:26",
 "stake": 10.0,
 "limit": 0.565,
-"status": "open",
-"cancel_ts": 1797757200
+"status": "filled",
+"cancel_ts": 1797757200,
+"fill_ts": 1797703440,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -2054,8 +2058,10 @@
 "placed_local": "2026-12-19 19:26",
 "stake": 10.0,
 "limit": 0.75,
-"status": "open",
-"cancel_ts": 1797753600
+"status": "filled",
+"cancel_ts": 1797753600,
+"fill_ts": 1797709140,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
