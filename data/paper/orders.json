@@ -1138,10 +1138,12 @@
 "placed_local": "2026-12-17 19:17",
 "stake": 10.0,
 "limit": 0.785,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797580800,
 "fill_ts": 1797537120,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.7389
 },
 {
 "strategy": "NO-maker",
@@ -1156,10 +1158,12 @@
 "placed_local": "2026-12-17 19:17",
 "stake": 10.0,
 "limit": 0.805,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797580800,
 "fill_ts": 1797536040,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.4224
 },
 {
 "strategy": "NO-maker",
@@ -1174,10 +1178,12 @@
 "placed_local": "2026-12-17 18:17",
 "stake": 10.0,
 "limit": 0.795,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797584400,
 "fill_ts": 1797546840,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.5786
 },
 {
 "strategy": "NO-maker",
@@ -1192,10 +1198,12 @@
 "placed_local": "2026-12-17 18:17",
 "stake": 10.0,
 "limit": 0.82,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797584400,
 "fill_ts": 1797548700,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.1951
 },
 {
 "strategy": "YES-maker",
@@ -1210,10 +1218,12 @@
 "placed_local": "2026-12-17 18:17",
 "stake": 10.0,
 "limit": 0.645,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797584400,
 "fill_ts": 1797543420,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 5.5039
 },
 {
 "strategy": "NO-maker",
@@ -1228,10 +1238,12 @@
 "placed_local": "2026-12-17 18:17",
 "stake": 10.0,
 "limit": 0.845,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797584400,
 "fill_ts": 1797547140,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 1.8343
 },
 {
 "strategy": "YES-maker",
@@ -1246,10 +1258,12 @@
 "placed_local": "2026-12-17 18:17",
 "stake": 10.0,
 "limit": 0.51,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797584400,
 "fill_ts": 1797550260,
-"fee": 0.0
+"fee": 0.0,
+"won": false,
+"pnl": -10.0
 },
 {
 "strategy": "YES-maker",
@@ -1264,10 +1278,12 @@
 "placed_local": "2026-12-17 18:17",
 "stake": 10.0,
 "limit": 0.63,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797584400,
 "fill_ts": 1797548280,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 5.873
 },
 {
 "strategy": "NO-maker",
@@ -1314,10 +1330,12 @@
 "placed_local": "2026-12-17 18:17",
 "stake": 10.0,
 "limit": 0.84,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797584400,
 "fill_ts": 1797553860,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 1.9048
 },
 {
 "strategy": "YES-maker",
@@ -1525,8 +1543,10 @@
 "placed_local": "2026-12-18 18:15",
 "stake": 10.0,
 "limit": 0.48,
-"status": "open",
-"cancel_ts": 1797674400
+"status": "filled",
+"cancel_ts": 1797674400,
+"fill_ts": 1797643620,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -1575,8 +1595,10 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.605,
-"status": "open",
-"cancel_ts": 1797670800
+"status": "filled",
+"cancel_ts": 1797670800,
+"fill_ts": 1797636720,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -1607,8 +1629,10 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.77,
-"status": "open",
-"cancel_ts": 1797670800
+"status": "filled",
+"cancel_ts": 1797670800,
+"fill_ts": 1797635940,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -1675,8 +1699,10 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.81,
-"status": "open",
-"cancel_ts": 1797670800
+"status": "filled",
+"cancel_ts": 1797670800,
+"fill_ts": 1797642120,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -1725,5 +1751,198 @@
 "limit": 0.76,
 "status": "open",
 "cancel_ts": 1797685200
+},
+{
+"strategy": "NO-maker",
+"city": "Austin",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-austin-on-december-19-2026",
+"bracket": "62\u00b0F to 63\u00b0F",
+"token": "1342010346446131277009223793156905861841638090132165339824182141593766069760",
+"side": "NO",
+"price_at_order": 0.835,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 19:29",
+"stake": 10.0,
+"limit": 0.785,
+"status": "open",
+"cancel_ts": 1797696000
+},
+{
+"strategy": "NO-maker",
+"city": "Austin",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-austin-on-december-19-2026",
+"bracket": "66\u00b0F to 67\u00b0F",
+"token": "1342010346446131277009223793156905861841638090132165339824182141593766070272",
+"side": "NO",
+"price_at_order": 0.8415,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 19:29",
+"stake": 10.0,
+"limit": 0.7915,
+"status": "open",
+"cancel_ts": 1797696000
+},
+{
+"strategy": "YES-maker",
+"city": "Austin",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-austin-on-december-19-2026",
+"bracket": "64\u00b0F to 65\u00b0F",
+"token": "1342010346446131277009223793156905861841638090132165339824182141593766070016",
+"side": "YES",
+"price_at_order": 0.675,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 19:29",
+"stake": 10.0,
+"limit": 0.625,
+"status": "open",
+"cancel_ts": 1797696000
+},
+{
+"strategy": "NO-maker",
+"city": "Chicago",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-chicago-on-december-19-2026",
+"bracket": "38\u00b0F to 39\u00b0F",
+"token": "1116511841491450880218687920507921506475479695167211757182389618795318609408",
+"side": "NO",
+"price_at_order": 0.875,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 19:29",
+"stake": 10.0,
+"limit": 0.825,
+"status": "open",
+"cancel_ts": 1797696000
+},
+{
+"strategy": "YES-maker",
+"city": "Chicago",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-chicago-on-december-19-2026",
+"bracket": "40\u00b0F to 41\u00b0F",
+"token": "1116511841491450880218687920507921506475479695167211757182389618795318609664",
+"side": "YES",
+"price_at_order": 0.62,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 19:29",
+"stake": 10.0,
+"limit": 0.57,
+"status": "open",
+"cancel_ts": 1797696000
+},
+{
+"strategy": "YES-maker",
+"city": "Dallas",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-dallas-on-december-19-2026",
+"bracket": "62\u00b0F to 63\u00b0F",
+"token": "924788177079504582202148692406053595367666084312101021561693918034636310528",
+"side": "YES",
+"price_at_order": 0.535,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 19:29",
+"stake": 10.0,
+"limit": 0.485,
+"status": "open",
+"cancel_ts": 1797696000
+},
+{
+"strategy": "NO-maker",
+"city": "Denver",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-denver-on-december-19-2026",
+"bracket": "58\u00b0F to 59\u00b0F",
+"token": "1115483068888885871808557595785663434542498832091701556901958699338346529792",
+"side": "NO",
+"price_at_order": 0.845,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 18:29",
+"stake": 10.0,
+"limit": 0.795,
+"status": "open",
+"cancel_ts": 1797699600
+},
+{
+"strategy": "YES-maker",
+"city": "Denver",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-denver-on-december-19-2026",
+"bracket": "60\u00b0F to 61\u00b0F",
+"token": "1115483068888885871808557595785663434542498832091701556901958699338346530048",
+"side": "YES",
+"price_at_order": 0.505,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 18:29",
+"stake": 10.0,
+"limit": 0.455,
+"status": "open",
+"cancel_ts": 1797699600
+},
+{
+"strategy": "YES-maker",
+"city": "Houston",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-houston-on-december-19-2026",
+"bracket": "62\u00b0F to 63\u00b0F",
+"token": "1342167233173913981710879742124326507525273516535247859215568511808179275264",
+"side": "YES",
+"price_at_order": 0.64,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 19:29",
+"stake": 10.0,
+"limit": 0.59,
+"status": "open",
+"cancel_ts": 1797696000
+},
+{
+"strategy": "NO-maker",
+"city": "Mexico City",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-mexico-city-on-december-19-2026",
+"bracket": "22\u00b0C",
+"token": "1080726131771531866470287055105685768616768277554475253735305248575665997568",
+"side": "NO",
+"price_at_order": 0.81,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 19:29",
+"stake": 10.0,
+"limit": 0.76,
+"status": "open",
+"cancel_ts": 1797696000
+},
+{
+"strategy": "YES-maker",
+"city": "Mexico City",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-mexico-city-on-december-19-2026",
+"bracket": "23\u00b0C",
+"token": "1080726131771531866470287055105685768616768277554475253735305248575665997824",
+"side": "YES",
+"price_at_order": 0.515,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-18 19:29",
+"stake": 10.0,
+"limit": 0.465,
+"status": "open",
+"cancel_ts": 1797696000
+},
+{
+"strategy": "YES-fav",
+"city": "Wuhan",
+"date": "2026-12-19",
+"slug": "highest-temperature-in-wuhan-on-december-19-2026",
+"bracket": "3\u00b0C",
+"token": "1100786837829448032148551268918685722782531204694986201770748721937757767168",
+"side": "YES",
+"price_at_order": 0.945,
+"placed_ts": 1797643740,
+"placed_local": "2026-12-19 09:29",
+"stake": 10.0,
+"limit": 0.955,
+"status": "filled",
+"fill_ts": 1797643740,
+"fee": 0.0225
 }
 ]
