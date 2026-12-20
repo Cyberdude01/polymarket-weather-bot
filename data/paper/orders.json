@@ -1561,10 +1561,12 @@
 "placed_local": "2026-12-18 18:15",
 "stake": 10.0,
 "limit": 0.48,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797674400,
 "fill_ts": 1797643620,
-"fee": 0.0
+"fee": 0.0,
+"won": false,
+"pnl": -10.0
 },
 {
 "strategy": "NO-maker",
@@ -1579,10 +1581,12 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.775,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797670800,
 "fill_ts": 1797629280,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.9032
 },
 {
 "strategy": "NO-maker",
@@ -1613,10 +1617,12 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.605,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797670800,
 "fill_ts": 1797636720,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 6.5289
 },
 {
 "strategy": "NO-maker",
@@ -1631,10 +1637,12 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.835,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797670800,
 "fill_ts": 1797651300,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 1.976
 },
 {
 "strategy": "NO-maker",
@@ -1649,10 +1657,12 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.77,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797670800,
 "fill_ts": 1797635940,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.987
 },
 {
 "strategy": "NO-maker",
@@ -1667,10 +1677,12 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.7845,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797670800,
 "fill_ts": 1797628080,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.747
 },
 {
 "strategy": "NO-maker",
@@ -1701,10 +1713,12 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.8,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797670800,
 "fill_ts": 1797629460,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.5
 },
 {
 "strategy": "NO-maker",
@@ -1719,10 +1733,12 @@
 "placed_local": "2026-12-18 19:15",
 "stake": 10.0,
 "limit": 0.81,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797670800,
 "fill_ts": 1797642120,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.3457
 },
 {
 "strategy": "NO-maker",
@@ -2208,8 +2224,10 @@
 "placed_local": "2026-12-19 18:26",
 "stake": 10.0,
 "limit": 0.48,
-"status": "open",
-"cancel_ts": 1797757200
+"status": "filled",
+"cancel_ts": 1797757200,
+"fill_ts": 1797726420,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -2240,8 +2258,10 @@
 "placed_local": "2026-12-19 18:15",
 "stake": 10.0,
 "limit": 0.575,
-"status": "open",
-"cancel_ts": 1797778800
+"status": "filled",
+"cancel_ts": 1797778800,
+"fill_ts": 1797729660,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -2290,5 +2310,53 @@
 "limit": 0.7955,
 "status": "open",
 "cancel_ts": 1797778800
+},
+{
+"strategy": "NO-maker",
+"city": "San Francisco",
+"date": "2026-12-20",
+"slug": "highest-temperature-in-san-francisco-on-december-20-2026",
+"bracket": "58\u00b0F to 59\u00b0F",
+"token": "1184453743800199314420177215981211857789938363154487305999585532693712995584",
+"side": "NO",
+"price_at_order": 0.8,
+"placed_ts": 1797732335,
+"placed_local": "2026-12-19 18:05",
+"stake": 10.0,
+"limit": 0.75,
+"status": "open",
+"cancel_ts": 1797789600
+},
+{
+"strategy": "YES-maker",
+"city": "San Francisco",
+"date": "2026-12-20",
+"slug": "highest-temperature-in-san-francisco-on-december-20-2026",
+"bracket": "60\u00b0F to 61\u00b0F",
+"token": "1184453743800199314420177215981211857789938363154487305999585532693712995840",
+"side": "YES",
+"price_at_order": 0.56,
+"placed_ts": 1797732335,
+"placed_local": "2026-12-19 18:05",
+"stake": 10.0,
+"limit": 0.51,
+"status": "open",
+"cancel_ts": 1797789600
+},
+{
+"strategy": "YES-maker",
+"city": "Seattle",
+"date": "2026-12-20",
+"slug": "highest-temperature-in-seattle-on-december-20-2026",
+"bracket": "38\u00b0F to 39\u00b0F",
+"token": "1129084871112633595606330075202317395050379584700212129497206530473767994368",
+"side": "YES",
+"price_at_order": 0.52,
+"placed_ts": 1797732335,
+"placed_local": "2026-12-19 18:05",
+"stake": 10.0,
+"limit": 0.47,
+"status": "open",
+"cancel_ts": 1797789600
 }
 ]
