@@ -2102,10 +2102,12 @@
 "placed_local": "2026-12-19 19:26",
 "stake": 10.0,
 "limit": 0.75,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797753600,
 "fill_ts": 1797709140,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 3.3333
 },
 {
 "strategy": "YES-maker",
@@ -2410,8 +2412,10 @@
 "placed_local": "2026-12-20 18:00",
 "stake": 10.0,
 "limit": 0.81,
-"status": "open",
-"cancel_ts": 1797836400
+"status": "filled",
+"cancel_ts": 1797836400,
+"fill_ts": 1797798060,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -2476,8 +2480,10 @@
 "placed_local": "2026-12-20 18:00",
 "stake": 10.0,
 "limit": 0.635,
-"status": "open",
-"cancel_ts": 1797836400
+"status": "filled",
+"cancel_ts": 1797836400,
+"fill_ts": 1797803520,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -2508,7 +2514,57 @@
 "placed_local": "2026-12-20 19:12",
 "stake": 10.0,
 "limit": 0.6,
+"status": "filled",
+"cancel_ts": 1797847200,
+"fill_ts": 1797796260,
+"fee": 0.0
+},
+{
+"strategy": "NO-maker",
+"city": "Buenos Aires",
+"date": "2026-12-21",
+"slug": "highest-temperature-in-buenos-aires-on-december-21-2026",
+"bracket": "29\u00b0C",
+"token": "1043633214086583466607691118184929241356997891642945426412461083148593135872",
+"side": "NO",
+"price_at_order": 0.825,
+"placed_ts": 1797806298,
+"placed_local": "2026-12-20 19:38",
+"stake": 10.0,
+"limit": 0.775,
 "status": "open",
-"cancel_ts": 1797847200
+"cancel_ts": 1797858000
+},
+{
+"strategy": "NO-maker",
+"city": "Buenos Aires",
+"date": "2026-12-21",
+"slug": "highest-temperature-in-buenos-aires-on-december-21-2026",
+"bracket": "30\u00b0C",
+"token": "1043633214086583466607691118184929241356997891642945426412461083148593136128",
+"side": "NO",
+"price_at_order": 0.865,
+"placed_ts": 1797806298,
+"placed_local": "2026-12-20 19:38",
+"stake": 10.0,
+"limit": 0.815,
+"status": "open",
+"cancel_ts": 1797858000
+},
+{
+"strategy": "NO-maker",
+"city": "Sao Paulo",
+"date": "2026-12-21",
+"slug": "highest-temperature-in-sao-paulo-on-december-21-2026",
+"bracket": "32\u00b0C",
+"token": "924619784524748705023924512452171801147981741395079169997826786947806266880",
+"side": "NO",
+"price_at_order": 0.885,
+"placed_ts": 1797806298,
+"placed_local": "2026-12-20 19:38",
+"stake": 10.0,
+"limit": 0.835,
+"status": "open",
+"cancel_ts": 1797858000
 }
 ]
