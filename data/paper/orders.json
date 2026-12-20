@@ -2064,10 +2064,12 @@
 "placed_local": "2026-12-19 18:24",
 "stake": 10.0,
 "limit": 0.755,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797741000,
 "fill_ts": 1797695520,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 3.245
 },
 {
 "strategy": "YES-maker",
@@ -2456,8 +2458,10 @@
 "placed_local": "2026-12-20 18:00",
 "stake": 10.0,
 "limit": 0.815,
-"status": "open",
-"cancel_ts": 1797836400
+"status": "filled",
+"cancel_ts": 1797836400,
+"fill_ts": 1797783780,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -2490,5 +2494,21 @@
 "limit": 0.82,
 "status": "open",
 "cancel_ts": 1797836400
+},
+{
+"strategy": "YES-maker",
+"city": "London",
+"date": "2026-12-21",
+"slug": "highest-temperature-in-london-on-december-21-2026",
+"bracket": "9\u00b0C",
+"token": "1218431923586770573508798507972421929601567680786448007114469544569362974208",
+"side": "YES",
+"price_at_order": 0.65,
+"placed_ts": 1797793935,
+"placed_local": "2026-12-20 19:12",
+"stake": 10.0,
+"limit": 0.6,
+"status": "open",
+"cancel_ts": 1797847200
 }
 ]
