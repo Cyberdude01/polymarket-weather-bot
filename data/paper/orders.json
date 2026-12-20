@@ -2044,10 +2044,12 @@
 "placed_local": "2026-12-19 19:48",
 "stake": 10.0,
 "limit": 0.7735,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797714000,
 "fill_ts": 1797667740,
-"fee": 0.0
+"fee": 0.0,
+"won": false,
+"pnl": -10.0
 },
 {
 "strategy": "NO-maker",
@@ -2116,7 +2118,7 @@
 "placed_local": "2026-12-19 18:26",
 "stake": 10.0,
 "limit": 0.565,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797757200
 },
 {
@@ -2132,7 +2134,7 @@
 "placed_local": "2026-12-19 18:26",
 "stake": 10.0,
 "limit": 0.46,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797757200
 },
 {
@@ -2166,7 +2168,7 @@
 "placed_local": "2026-12-19 18:26",
 "stake": 10.0,
 "limit": 0.805,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797757200
 },
 {
@@ -2232,7 +2234,7 @@
 "placed_local": "2026-12-19 18:26",
 "stake": 10.0,
 "limit": 0.78,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797757200
 },
 {
@@ -2266,7 +2268,7 @@
 "placed_local": "2026-12-19 18:15",
 "stake": 10.0,
 "limit": 0.52,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797778800
 },
 {
@@ -2318,7 +2320,7 @@
 "placed_local": "2026-12-19 18:15",
 "stake": 10.0,
 "limit": 0.54,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797778800
 },
 {
@@ -2352,8 +2354,10 @@
 "placed_local": "2026-12-19 18:05",
 "stake": 10.0,
 "limit": 0.75,
-"status": "open",
-"cancel_ts": 1797789600
+"status": "filled",
+"cancel_ts": 1797789600,
+"fill_ts": 1797760500,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -2368,8 +2372,10 @@
 "placed_local": "2026-12-19 18:05",
 "stake": 10.0,
 "limit": 0.51,
-"status": "open",
-"cancel_ts": 1797789600
+"status": "filled",
+"cancel_ts": 1797789600,
+"fill_ts": 1797761100,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -2388,5 +2394,101 @@
 "cancel_ts": 1797789600,
 "fill_ts": 1797736080,
 "fee": 0.0
+},
+{
+"strategy": "NO-maker",
+"city": "Ankara",
+"date": "2026-12-21",
+"slug": "highest-temperature-in-ankara-on-december-21-2026",
+"bracket": "8\u00b0C",
+"token": "1238818939983508007126225831027863885117410801746458524410340569182097114624",
+"side": "NO",
+"price_at_order": 0.86,
+"placed_ts": 1797778818,
+"placed_local": "2026-12-20 18:00",
+"stake": 10.0,
+"limit": 0.81,
+"status": "open",
+"cancel_ts": 1797836400
+},
+{
+"strategy": "NO-maker",
+"city": "Ankara",
+"date": "2026-12-21",
+"slug": "highest-temperature-in-ankara-on-december-21-2026",
+"bracket": "11\u00b0C",
+"token": "1238818939983508007126225831027863885117410801746458524410340569182097115392",
+"side": "NO",
+"price_at_order": 0.895,
+"placed_ts": 1797778818,
+"placed_local": "2026-12-20 18:00",
+"stake": 10.0,
+"limit": 0.845,
+"status": "open",
+"cancel_ts": 1797836400
+},
+{
+"strategy": "NO-maker",
+"city": "Istanbul",
+"date": "2026-12-21",
+"slug": "highest-temperature-in-istanbul-on-december-21-2026",
+"bracket": "16\u00b0C",
+"token": "1131079802026910733664293472820892895819425828740941394044952883085698926336",
+"side": "NO",
+"price_at_order": 0.85,
+"placed_ts": 1797778818,
+"placed_local": "2026-12-20 18:00",
+"stake": 10.0,
+"limit": 0.8,
+"status": "open",
+"cancel_ts": 1797836400
+},
+{
+"strategy": "NO-maker",
+"city": "Istanbul",
+"date": "2026-12-21",
+"slug": "highest-temperature-in-istanbul-on-december-21-2026",
+"bracket": "18\u00b0C",
+"token": "1131079802026910733664293472820892895819425828740941394044952883085698926848",
+"side": "NO",
+"price_at_order": 0.865,
+"placed_ts": 1797778818,
+"placed_local": "2026-12-20 18:00",
+"stake": 10.0,
+"limit": 0.815,
+"status": "open",
+"cancel_ts": 1797836400
+},
+{
+"strategy": "YES-maker",
+"city": "Istanbul",
+"date": "2026-12-21",
+"slug": "highest-temperature-in-istanbul-on-december-21-2026",
+"bracket": "17\u00b0C",
+"token": "1131079802026910733664293472820892895819425828740941394044952883085698926592",
+"side": "YES",
+"price_at_order": 0.685,
+"placed_ts": 1797778818,
+"placed_local": "2026-12-20 18:00",
+"stake": 10.0,
+"limit": 0.635,
+"status": "open",
+"cancel_ts": 1797836400
+},
+{
+"strategy": "NO-maker",
+"city": "Jeddah",
+"date": "2026-12-21",
+"slug": "highest-temperature-in-jeddah-on-december-21-2026",
+"bracket": "32\u00b0C",
+"token": "1054962057355169909310301040805715161107218181338822647156396207571199853568",
+"side": "NO",
+"price_at_order": 0.87,
+"placed_ts": 1797778818,
+"placed_local": "2026-12-20 18:00",
+"stake": 10.0,
+"limit": 0.82,
+"status": "open",
+"cancel_ts": 1797836400
 }
 ]
