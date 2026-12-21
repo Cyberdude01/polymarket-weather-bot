@@ -2296,10 +2296,12 @@
 "placed_local": "2026-12-19 18:15",
 "stake": 10.0,
 "limit": 0.575,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797778800,
 "fill_ts": 1797729660,
-"fee": 0.0
+"fee": 0.0,
+"won": false,
+"pnl": -10.0
 },
 {
 "strategy": "NO-maker",
@@ -2314,10 +2316,12 @@
 "placed_local": "2026-12-19 18:15",
 "stake": 10.0,
 "limit": 0.77,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797778800,
 "fill_ts": 1797742020,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.987
 },
 {
 "strategy": "YES-maker",
@@ -2348,10 +2352,12 @@
 "placed_local": "2026-12-19 18:15",
 "stake": 10.0,
 "limit": 0.7955,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797778800,
 "fill_ts": 1797748020,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.5707
 },
 {
 "strategy": "NO-maker",
@@ -2438,7 +2444,7 @@
 "placed_local": "2026-12-20 18:00",
 "stake": 10.0,
 "limit": 0.845,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797836400
 },
 {
@@ -2454,7 +2460,7 @@
 "placed_local": "2026-12-20 18:00",
 "stake": 10.0,
 "limit": 0.8,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797836400
 },
 {
@@ -2506,8 +2512,10 @@
 "placed_local": "2026-12-20 18:00",
 "stake": 10.0,
 "limit": 0.82,
-"status": "open",
-"cancel_ts": 1797836400
+"status": "filled",
+"cancel_ts": 1797836400,
+"fill_ts": 1797819600,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -2606,8 +2614,10 @@
 "placed_local": "2026-12-20 19:46",
 "stake": 10.0,
 "limit": 0.805,
-"status": "open",
-"cancel_ts": 1797868800
+"status": "filled",
+"cancel_ts": 1797868800,
+"fill_ts": 1797840660,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -2622,8 +2632,10 @@
 "placed_local": "2026-12-20 19:46",
 "stake": 10.0,
 "limit": 0.565,
-"status": "open",
-"cancel_ts": 1797868800
+"status": "filled",
+"cancel_ts": 1797868800,
+"fill_ts": 1797821940,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -2654,8 +2666,10 @@
 "placed_local": "2026-12-20 18:46",
 "stake": 10.0,
 "limit": 0.8,
-"status": "open",
-"cancel_ts": 1797872400
+"status": "filled",
+"cancel_ts": 1797872400,
+"fill_ts": 1797838620,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -2670,8 +2684,10 @@
 "placed_local": "2026-12-20 18:46",
 "stake": 10.0,
 "limit": 0.535,
-"status": "open",
-"cancel_ts": 1797872400
+"status": "filled",
+"cancel_ts": 1797872400,
+"fill_ts": 1797836400,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
