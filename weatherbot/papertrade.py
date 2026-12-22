@@ -25,7 +25,8 @@ STRATEGIES = {
     "YES-fav":   {"side": "YES", "lo": 0.90, "hi": 0.95, "slip": 0.01, "day": 0, "open": 8, "close": 10, "maker": False},
 }
 START_TS = 1797267600  # 2026-12-14 17:00 UTC: paper trading began; no earlier entries
-CANCEL_HOUR = 10  # maker orders are cancelled at 10:00 local on the market day
+CANCEL_HOUR = 10
+PLACE_BUDGET_S = 10 * 60  # keep each run well inside the job time limit; later runs pick up the rest  # maker orders are cancelled at 10:00 local on the market day
 S = requests.Session(); S.headers["User-Agent"] = "weatherbot-research/0.1"
 
 def history(token, start, end=None):
@@ -64,7 +65,10 @@ def place(orders, evaluated, now):
     10 days (never before START_TS). The decision only uses the price at entry and fills only count price moves after entry, so a
     late run makes the same decision a run on time would have."""
     W = json.load(open("data/weather.json"))
+    t0 = time.time()
     for city, w in sorted(W.items()):
+        if time.time() - t0 > PLACE_BUDGET_S:
+            print("placement time budget used; the next run continues", file=sys.stderr); return
         tz = ZoneInfo(w["tz"]); today = dt.datetime.fromtimestamp(now, tz).date()
         for name, s in STRATEGIES.items():
             for k in range(-11, 3):
