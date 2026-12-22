@@ -25,8 +25,8 @@ STRATEGIES = {
     "YES-fav":   {"side": "YES", "lo": 0.90, "hi": 0.95, "slip": 0.01, "day": 0, "open": 8, "close": 10, "maker": False},
 }
 START_TS = 1797267600  # 2026-12-14 17:00 UTC: paper trading began; no earlier entries
-CANCEL_HOUR = 10
-PLACE_BUDGET_S = 10 * 60  # keep each run well inside the job time limit; later runs pick up the rest  # maker orders are cancelled at 10:00 local on the market day
+CANCEL_HOUR = 10  # maker orders are cancelled at 10:00 local on the market day
+PLACE_BUDGET_S = 10 * 60  # keep each run well inside the job time limit; later runs pick up the rest
 S = requests.Session(); S.headers["User-Agent"] = "weatherbot-research/0.1"
 
 def history(token, start, end=None):
@@ -186,6 +186,8 @@ def main():
     evaluated |= {f"{o['strategy']}|{o['city']}|{o['date']}" for o in orders}
     now = time.time()
     place(orders, evaluated, now)
+    # save new orders before marking their city-days done, so a later crash can't lose them
+    json.dump(orders, open(STATE, "w"), indent=0)
     json.dump(sorted(evaluated), open(EV, "w"), indent=0)
     check_fills(orders, now)
     settle(orders)
