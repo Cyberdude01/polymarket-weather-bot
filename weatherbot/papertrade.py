@@ -61,16 +61,16 @@ def price_at(token, ts):
 def place(orders, evaluated, now):
     """Orders are placed as of each rule's entry time (18:00 or 08:00 local) using the price at that time.
     GitHub's scheduler often skips runs, so a run also places orders whose entry time passed in the last
-    48 hours. The decision only uses the price at entry and fills only count price moves after entry, so a
+    10 days (never before START_TS). The decision only uses the price at entry and fills only count price moves after entry, so a
     late run makes the same decision a run on time would have."""
     W = json.load(open("data/weather.json"))
     for city, w in sorted(W.items()):
         tz = ZoneInfo(w["tz"]); today = dt.datetime.fromtimestamp(now, tz).date()
         for name, s in STRATEGIES.items():
-            for k in (-2, -1, 0, 1, 2):
+            for k in range(-11, 3):
                 day = today + dt.timedelta(days=k)
                 entry = dt.datetime.combine(day + dt.timedelta(days=s["day"]), dt.time(s["open"]), tz).timestamp()
-                if not max(START_TS, now - 48 * 3600) <= entry <= now: continue
+                if not max(START_TS, now - 10 * 86400) <= entry <= now: continue
                 key = f"{name}|{city}|{day.isoformat()}"
                 if key in evaluated: continue
                 try: ev = fetch_event(city, day)
