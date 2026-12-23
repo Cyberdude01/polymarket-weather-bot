@@ -2952,10 +2952,12 @@
 "placed_local": "2026-12-21 19:55",
 "stake": 10.0,
 "limit": 0.765,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797951600,
 "fill_ts": 1797903900,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 3.0719
 },
 {
 "strategy": "YES-maker",
@@ -3056,10 +3058,12 @@
 "placed_local": "2026-12-21 19:55",
 "stake": 10.0,
 "limit": 0.57,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797951600,
 "fill_ts": 1797933300,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 7.5439
 },
 {
 "strategy": "NO-maker",
@@ -4557,8 +4561,10 @@
 "recorded_ts": 1797953123,
 "stake": 10.0,
 "limit": 0.835,
-"status": "open",
-"cancel_ts": 1797991200
+"status": "filled",
+"cancel_ts": 1797991200,
+"fill_ts": 1797987000,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -4574,8 +4580,10 @@
 "recorded_ts": 1797953123,
 "stake": 10.0,
 "limit": 0.785,
-"status": "open",
-"cancel_ts": 1797991200
+"status": "filled",
+"cancel_ts": 1797991200,
+"fill_ts": 1797987600,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -4591,7 +4599,7 @@
 "recorded_ts": 1797953123,
 "stake": 10.0,
 "limit": 0.75,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797991200
 },
 {
@@ -4669,10 +4677,12 @@
 "recorded_ts": 1797953123,
 "stake": 10.0,
 "limit": 0.485,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797904800,
 "fill_ts": 1797898500,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 10.6186
 },
 {
 "strategy": "NO-maker",
@@ -4709,7 +4719,7 @@
 "recorded_ts": 1797953123,
 "stake": 10.0,
 "limit": 0.835,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1798009200
 },
 {
@@ -4893,8 +4903,10 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.55,
-"status": "open",
-"cancel_ts": 1798002000
+"status": "filled",
+"cancel_ts": 1798002000,
+"fill_ts": 1798000500,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -4963,7 +4975,7 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.845,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1798000200
 },
 {
@@ -4980,8 +4992,10 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.83,
-"status": "open",
-"cancel_ts": 1798016400
+"status": "filled",
+"cancel_ts": 1798016400,
+"fill_ts": 1798008600,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -5016,7 +5030,7 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.842,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797991200
 },
 {
@@ -5185,10 +5199,12 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.77,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797951600,
 "fill_ts": 1797901200,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.987
 },
 {
 "strategy": "NO-maker",
@@ -5238,10 +5254,12 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.845,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797951600,
 "fill_ts": 1797949200,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 1.8343
 },
 {
 "strategy": "NO-maker",
@@ -5329,7 +5347,7 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.79,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797991200
 },
 {
@@ -5365,10 +5383,12 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.815,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797944400,
 "fill_ts": 1797888600,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.2699
 },
 {
 "strategy": "NO-maker",
@@ -5401,8 +5421,10 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.785,
-"status": "open",
-"cancel_ts": 1798041600
+"status": "filled",
+"cancel_ts": 1798041600,
+"fill_ts": 1798002300,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -5452,8 +5474,10 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.79,
-"status": "open",
-"cancel_ts": 1798041600
+"status": "filled",
+"cancel_ts": 1798041600,
+"fill_ts": 1797991740,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -5486,8 +5510,10 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.825,
-"status": "open",
-"cancel_ts": 1798041600
+"status": "filled",
+"cancel_ts": 1798041600,
+"fill_ts": 1798000800,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -5520,8 +5546,10 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.51,
-"status": "open",
-"cancel_ts": 1798038000
+"status": "filled",
+"cancel_ts": 1798038000,
+"fill_ts": 1797987780,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -5537,8 +5565,10 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.55,
-"status": "open",
-"cancel_ts": 1798038000
+"status": "filled",
+"cancel_ts": 1798038000,
+"fill_ts": 1797993780,
+"fee": 0.0
 },
 {
 "strategy": "NO-maker",
@@ -5709,7 +5739,7 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.805,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1797991200
 },
 {
@@ -5781,8 +5811,10 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.815,
-"status": "open",
-"cancel_ts": 1798038000
+"status": "filled",
+"cancel_ts": 1798038000,
+"fill_ts": 1797988680,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -5798,9 +5830,116 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.505,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797951600,
 "fill_ts": 1797896100,
+"fee": 0.0,
+"won": false,
+"pnl": -10.0
+},
+{
+"strategy": "NO-maker",
+"city": "Denver",
+"date": "2026-12-23",
+"slug": "highest-temperature-in-denver-on-december-23-2026",
+"bracket": "24\u00b0F to 25\u00b0F",
+"token": "1193532229944219537206622859120648289643678181098972537543441960263407895808",
+"side": "NO",
+"price_at_order": 0.82,
+"placed_ts": 1797987600,
+"placed_local": "2026-12-22 18:00",
+"recorded_ts": 1798009566,
+"stake": 10.0,
+"limit": 0.77,
+"status": "open",
+"cancel_ts": 1798045200
+},
+{
+"strategy": "YES-maker",
+"city": "Denver",
+"date": "2026-12-23",
+"slug": "highest-temperature-in-denver-on-december-23-2026",
+"bracket": "22\u00b0F to 23\u00b0F",
+"token": "1193532229944219537206622859120648289643678181098972537543441960263407895552",
+"side": "YES",
+"price_at_order": 0.515,
+"placed_ts": 1797987600,
+"placed_local": "2026-12-22 18:00",
+"recorded_ts": 1798009566,
+"stake": 10.0,
+"limit": 0.465,
+"status": "open",
+"cancel_ts": 1798045200
+},
+{
+"strategy": "YES-maker",
+"city": "San Francisco",
+"date": "2026-12-23",
+"slug": "highest-temperature-in-san-francisco-on-december-23-2026",
+"bracket": "52\u00b0F to 53\u00b0F",
+"token": "1227455869040868709862104196960203470826304231230550266433535451616293946624",
+"side": "YES",
+"price_at_order": 0.585,
+"placed_ts": 1797991200,
+"placed_local": "2026-12-22 18:00",
+"recorded_ts": 1798009566,
+"stake": 10.0,
+"limit": 0.535,
+"status": "filled",
+"cancel_ts": 1798048800,
+"fill_ts": 1797995280,
 "fee": 0.0
+},
+{
+"strategy": "NO-maker",
+"city": "Seattle",
+"date": "2026-12-23",
+"slug": "highest-temperature-in-seattle-on-december-23-2026",
+"bracket": "46\u00b0F to 47\u00b0F",
+"token": "1105469637473083955858962552472070055295323466730032451168303852421010950144",
+"side": "NO",
+"price_at_order": 0.835,
+"placed_ts": 1797991200,
+"placed_local": "2026-12-22 18:00",
+"recorded_ts": 1798009566,
+"stake": 10.0,
+"limit": 0.785,
+"status": "open",
+"cancel_ts": 1798048800
+},
+{
+"strategy": "YES-fav",
+"city": "Warsaw",
+"date": "2026-12-23",
+"slug": "highest-temperature-in-warsaw-on-december-23-2026",
+"bracket": "6\u00b0C",
+"token": "944815947418698007753652100192147583724804551538625587994921993539311109376",
+"side": "YES",
+"price_at_order": 0.9375,
+"placed_ts": 1798009200,
+"placed_local": "2026-12-23 08:00",
+"recorded_ts": 1798009566,
+"stake": 10.0,
+"limit": 0.9475,
+"status": "filled",
+"fill_ts": 1798009200,
+"fee": 0.0262
+},
+{
+"strategy": "YES-maker",
+"city": "Wellington",
+"date": "2026-12-24",
+"slug": "highest-temperature-in-wellington-on-december-24-2026",
+"bracket": "20\u00b0C",
+"token": "950355090549309209066333464411360962293506254718191112522925283556288628224",
+"side": "YES",
+"price_at_order": 0.5,
+"placed_ts": 1798002000,
+"placed_local": "2026-12-23 18:00",
+"recorded_ts": 1798009566,
+"stake": 10.0,
+"limit": 0.45,
+"status": "open",
+"cancel_ts": 1798059600
 }
 ]
