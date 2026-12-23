@@ -33,7 +33,8 @@
 "fill_ts": 1797309000,
 "fee": 0.0,
 "won": true,
-"pnl": 2.0482
+"pnl": 2.0482,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -53,7 +54,8 @@
 "fill_ts": 1797267788,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5
+"pnl": 2.5,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -73,7 +75,8 @@
 "fill_ts": 1797267812,
 "fee": 0.0,
 "won": true,
-"pnl": 2.7389
+"pnl": 2.7389,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -93,7 +96,8 @@
 "fill_ts": 1797267821,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5786
+"pnl": 2.5786,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -113,7 +117,8 @@
 "fill_ts": 1797271500,
 "fee": 0.0,
 "won": true,
-"pnl": 2.4224
+"pnl": 2.4224,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -133,7 +138,8 @@
 "fill_ts": 1797267781,
 "fee": 0.0,
 "won": true,
-"pnl": 2.8205
+"pnl": 2.8205,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -185,7 +191,8 @@
 "fill_ts": 1797315300,
 "fee": 0.0,
 "won": true,
-"pnl": 2.2699
+"pnl": 2.2699,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -205,7 +212,8 @@
 "fill_ts": 1797317100,
 "fee": 0.0,
 "won": true,
-"pnl": 8.018
+"pnl": 8.018,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -241,7 +249,8 @@
 "fill_ts": 1797269700,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5786
+"pnl": 2.5786,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -325,7 +334,8 @@
 "fill_ts": 1797309000,
 "fee": 0.0,
 "won": true,
-"pnl": 3.1579
+"pnl": 3.1579,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -361,7 +371,8 @@
 "fill_ts": 1797325183,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5
+"pnl": 2.5,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -381,7 +392,8 @@
 "fill_ts": 1797306300,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -436,7 +448,8 @@
 "fill_ts": 1797364500,
 "fee": 0.0,
 "won": true,
-"pnl": 1.976
+"pnl": 1.976,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -456,7 +469,8 @@
 "fill_ts": 1797386700,
 "fee": 0.0,
 "won": true,
-"pnl": 10.202
+"pnl": 10.202,
+"strict_fill": false
 },
 {
 "strategy": "YES-fav",
@@ -511,7 +525,8 @@
 "fill_ts": 1797408300,
 "fee": 0.0,
 "won": true,
-"pnl": 11.7391
+"pnl": 11.7391,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -547,7 +562,8 @@
 "fill_ts": 1797494400,
 "fee": 0.0,
 "won": true,
-"pnl": 2.6582
+"pnl": 2.6582,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -567,7 +583,8 @@
 "fill_ts": 1797445200,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -587,7 +604,8 @@
 "fill_ts": 1797463020,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -607,7 +625,8 @@
 "fill_ts": 1797457200,
 "fee": 0.0,
 "won": true,
-"pnl": 1.8343
+"pnl": 1.8343,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -627,7 +646,8 @@
 "fill_ts": 1797465780,
 "fee": 0.0,
 "won": true,
-"pnl": 2.0482
+"pnl": 2.0482,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -679,7 +699,8 @@
 "fill_ts": 1797466620,
 "fee": 0.0,
 "won": true,
-"pnl": 2.0482
+"pnl": 2.0482,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -715,7 +736,8 @@
 "fill_ts": 1797448860,
 "fee": 0.0,
 "won": true,
-"pnl": 2.4224
+"pnl": 2.4224,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -751,7 +773,8 @@
 "fill_ts": 1797487500,
 "fee": 0.0,
 "won": true,
-"pnl": 9.2308
+"pnl": 9.2308,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -771,7 +794,8 @@
 "fill_ts": 1797487320,
 "fee": 0.0,
 "won": true,
-"pnl": 3.1579
+"pnl": 3.1579,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -807,7 +831,8 @@
 "fill_ts": 1797519600,
 "fee": 0.0,
 "won": true,
-"pnl": 1.9048
+"pnl": 1.9048,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -827,7 +852,8 @@
 "fill_ts": 1797476580,
 "fee": 0.0,
 "won": true,
-"pnl": 1.8343
+"pnl": 1.8343,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -863,7 +889,8 @@
 "fill_ts": 1797513300,
 "fee": 0.0,
 "won": true,
-"pnl": 2.6582
+"pnl": 2.6582,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -899,7 +926,8 @@
 "fill_ts": 1797527220,
 "fee": 0.0,
 "won": true,
-"pnl": 2.1951
+"pnl": 2.1951,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -919,7 +947,8 @@
 "fill_ts": 1797527816,
 "fee": 0.0,
 "won": true,
-"pnl": 9.4175
+"pnl": 9.4175,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -939,7 +968,8 @@
 "fill_ts": 1797521940,
 "fee": 0.0,
 "won": true,
-"pnl": 1.976
+"pnl": 1.976,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -991,7 +1021,8 @@
 "fill_ts": 1797537960,
 "fee": 0.0,
 "won": true,
-"pnl": 8.5185
+"pnl": 8.5185,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1011,7 +1042,8 @@
 "fill_ts": 1797534240,
 "fee": 0.0,
 "won": true,
-"pnl": 2.2699
+"pnl": 2.2699,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1047,7 +1079,8 @@
 "fill_ts": 1797558600,
 "fee": 0.0,
 "won": true,
-"pnl": 2.6582
+"pnl": 2.6582,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -1067,7 +1100,8 @@
 "fill_ts": 1797540180,
 "fee": 0.0,
 "won": true,
-"pnl": 9.6078
+"pnl": 9.6078,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1103,7 +1137,8 @@
 "fill_ts": 1797521940,
 "fee": 0.0,
 "won": true,
-"pnl": 2.1951
+"pnl": 2.1951,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1123,7 +1158,8 @@
 "fill_ts": 1797552300,
 "fee": 0.0,
 "won": true,
-"pnl": 7.2414
+"pnl": 7.2414,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1143,7 +1179,8 @@
 "fill_ts": 1797537120,
 "fee": 0.0,
 "won": true,
-"pnl": 2.7389
+"pnl": 2.7389,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1163,7 +1200,8 @@
 "fill_ts": 1797536040,
 "fee": 0.0,
 "won": true,
-"pnl": 2.4224
+"pnl": 2.4224,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1183,7 +1221,8 @@
 "fill_ts": 1797546840,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5786
+"pnl": 2.5786,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -1203,7 +1242,8 @@
 "fill_ts": 1797548700,
 "fee": 0.0,
 "won": true,
-"pnl": 2.1951
+"pnl": 2.1951,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1223,7 +1263,8 @@
 "fill_ts": 1797543420,
 "fee": 0.0,
 "won": true,
-"pnl": 5.5039
+"pnl": 5.5039,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1243,7 +1284,8 @@
 "fill_ts": 1797547140,
 "fee": 0.0,
 "won": true,
-"pnl": 1.8343
+"pnl": 1.8343,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1263,7 +1305,8 @@
 "fill_ts": 1797550260,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1283,7 +1326,8 @@
 "fill_ts": 1797548280,
 "fee": 0.0,
 "won": true,
-"pnl": 5.873
+"pnl": 5.873,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1335,7 +1379,8 @@
 "fill_ts": 1797553860,
 "fee": 0.0,
 "won": true,
-"pnl": 1.9048
+"pnl": 1.9048,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -1355,7 +1400,8 @@
 "fill_ts": 1797555540,
 "fee": 0.0,
 "won": true,
-"pnl": 10.4082
+"pnl": 10.4082,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1375,7 +1421,8 @@
 "fill_ts": 1797573120,
 "fee": 0.0,
 "won": true,
-"pnl": 2.1212
+"pnl": 2.1212,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1395,7 +1442,8 @@
 "fill_ts": 1797595800,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1431,7 +1479,8 @@
 "fill_ts": 1797573720,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1451,7 +1500,8 @@
 "fill_ts": 1797609000,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1471,7 +1521,8 @@
 "fill_ts": 1797573240,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1507,7 +1558,8 @@
 "fill_ts": 1797570420,
 "fee": 0.0,
 "won": true,
-"pnl": 9.6078
+"pnl": 9.6078,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1527,7 +1579,8 @@
 "fill_ts": 1797617735,
 "fee": 0.0,
 "won": true,
-"pnl": 3.1579
+"pnl": 3.1579,
+"strict_fill": true
 },
 {
 "strategy": "YES-fav",
@@ -1566,7 +1619,8 @@
 "fill_ts": 1797643620,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1586,7 +1640,8 @@
 "fill_ts": 1797629280,
 "fee": 0.0,
 "won": true,
-"pnl": 2.9032
+"pnl": 2.9032,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1622,7 +1677,8 @@
 "fill_ts": 1797636720,
 "fee": 0.0,
 "won": true,
-"pnl": 6.5289
+"pnl": 6.5289,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1642,7 +1698,8 @@
 "fill_ts": 1797651300,
 "fee": 0.0,
 "won": true,
-"pnl": 1.976
+"pnl": 1.976,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1662,7 +1719,8 @@
 "fill_ts": 1797635940,
 "fee": 0.0,
 "won": true,
-"pnl": 2.987
+"pnl": 2.987,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -1682,7 +1740,8 @@
 "fill_ts": 1797628080,
 "fee": 0.0,
 "won": true,
-"pnl": 2.747
+"pnl": 2.747,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1718,7 +1777,8 @@
 "fill_ts": 1797629460,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5
+"pnl": 2.5,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1738,7 +1798,8 @@
 "fill_ts": 1797642120,
 "fee": 0.0,
 "won": true,
-"pnl": 2.3457
+"pnl": 2.3457,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1758,7 +1819,8 @@
 "fill_ts": 1797664800,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1778,7 +1840,8 @@
 "fill_ts": 1797645720,
 "fee": 0.0,
 "won": true,
-"pnl": 2.0482
+"pnl": 2.0482,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1798,7 +1861,8 @@
 "fill_ts": 1797685200,
 "fee": 0.0,
 "won": true,
-"pnl": 3.1579
+"pnl": 3.1579,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1834,7 +1898,8 @@
 "fill_ts": 1797651000,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1854,7 +1919,8 @@
 "fill_ts": 1797654420,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1874,7 +1940,8 @@
 "fill_ts": 1797676320,
 "fee": 0.0,
 "won": true,
-"pnl": 2.1212
+"pnl": 2.1212,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1894,7 +1961,8 @@
 "fill_ts": 1797682020,
 "fee": 0.0,
 "won": true,
-"pnl": 7.5439
+"pnl": 7.5439,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1930,7 +1998,8 @@
 "fill_ts": 1797671940,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5786
+"pnl": 2.5786,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -1950,7 +2019,8 @@
 "fill_ts": 1797649500,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -1970,7 +2040,8 @@
 "fill_ts": 1797652320,
 "fee": 0.0,
 "won": true,
-"pnl": 6.9492
+"pnl": 6.9492,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -1990,7 +2061,8 @@
 "fill_ts": 1797648360,
 "fee": 0.0,
 "won": true,
-"pnl": 3.1579
+"pnl": 3.1579,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -2010,7 +2082,8 @@
 "fill_ts": 1797661080,
 "fee": 0.0,
 "won": true,
-"pnl": 11.5054
+"pnl": 11.5054,
+"strict_fill": true
 },
 {
 "strategy": "YES-fav",
@@ -2049,7 +2122,8 @@
 "fill_ts": 1797667740,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2069,7 +2143,8 @@
 "fill_ts": 1797695520,
 "fee": 0.0,
 "won": true,
-"pnl": 3.245
+"pnl": 3.245,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -2089,7 +2164,8 @@
 "fill_ts": 1797703440,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2109,7 +2185,8 @@
 "fill_ts": 1797709140,
 "fee": 0.0,
 "won": true,
-"pnl": 3.3333
+"pnl": 3.3333,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -2161,7 +2238,8 @@
 "fill_ts": 1797721080,
 "fee": 0.0,
 "won": true,
-"pnl": 2.2324
+"pnl": 2.2324,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2197,7 +2275,8 @@
 "fill_ts": 1797720720,
 "fee": 0.0,
 "won": true,
-"pnl": 2.7389
+"pnl": 2.7389,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -2265,7 +2344,8 @@
 "fill_ts": 1797726420,
 "fee": 0.0,
 "won": true,
-"pnl": 10.8333
+"pnl": 10.8333,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -2301,7 +2381,8 @@
 "fill_ts": 1797729660,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2321,7 +2402,8 @@
 "fill_ts": 1797742020,
 "fee": 0.0,
 "won": true,
-"pnl": 2.987
+"pnl": 2.987,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -2357,7 +2439,8 @@
 "fill_ts": 1797748020,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5707
+"pnl": 2.5707,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2377,7 +2460,8 @@
 "fill_ts": 1797760500,
 "fee": 0.0,
 "won": true,
-"pnl": 3.3333
+"pnl": 3.3333,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -2397,7 +2481,8 @@
 "fill_ts": 1797761100,
 "fee": 0.0,
 "won": true,
-"pnl": 9.6078
+"pnl": 9.6078,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -2417,7 +2502,8 @@
 "fill_ts": 1797736080,
 "fee": 0.0,
 "won": true,
-"pnl": 11.2766
+"pnl": 11.2766,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2437,7 +2523,8 @@
 "fill_ts": 1797798060,
 "fee": 0.0,
 "won": true,
-"pnl": 2.3457
+"pnl": 2.3457,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2489,7 +2576,8 @@
 "fill_ts": 1797783780,
 "fee": 0.0,
 "won": true,
-"pnl": 2.2699
+"pnl": 2.2699,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -2509,7 +2597,8 @@
 "fill_ts": 1797803520,
 "fee": 0.0,
 "won": true,
-"pnl": 5.748
+"pnl": 5.748,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -2529,7 +2618,8 @@
 "fill_ts": 1797819600,
 "fee": 0.0,
 "won": true,
-"pnl": 2.1951
+"pnl": 2.1951,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -2549,7 +2639,8 @@
 "fill_ts": 1797796260,
 "fee": 0.0,
 "won": true,
-"pnl": 6.6667
+"pnl": 6.6667,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2585,7 +2676,8 @@
 "fill_ts": 1797816840,
 "fee": 0.0,
 "won": true,
-"pnl": 2.2699
+"pnl": 2.2699,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -2637,7 +2729,8 @@
 "fill_ts": 1797840660,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -2657,7 +2750,8 @@
 "fill_ts": 1797821940,
 "fee": 0.0,
 "won": true,
-"pnl": 7.6991
+"pnl": 7.6991,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2693,7 +2787,8 @@
 "fill_ts": 1797838620,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -2713,7 +2808,8 @@
 "fill_ts": 1797836400,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2733,7 +2829,8 @@
 "fill_ts": 1797861600,
 "fee": 0.0,
 "won": true,
-"pnl": 1.8554
+"pnl": 1.8554,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2801,7 +2898,8 @@
 "fill_ts": 1797925200,
 "fee": 0.0,
 "won": true,
-"pnl": 7.094
+"pnl": 7.094,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2821,7 +2919,8 @@
 "fill_ts": 1797903300,
 "fee": 0.0,
 "won": true,
-"pnl": 2.1951
+"pnl": 2.1951,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -2841,7 +2940,8 @@
 "fill_ts": 1797892680,
 "fee": 0.0,
 "won": true,
-"pnl": 9.6078
+"pnl": 9.6078,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -2861,7 +2961,8 @@
 "fill_ts": 1797927000,
 "fee": 0.0,
 "won": true,
-"pnl": 3.3333
+"pnl": 3.3333,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2881,7 +2982,8 @@
 "fill_ts": 1797895260,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2901,7 +3003,8 @@
 "fill_ts": 1797909300,
 "fee": 0.0,
 "won": true,
-"pnl": 1.9048
+"pnl": 1.9048,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2937,7 +3040,8 @@
 "fill_ts": 1797888840,
 "fee": 0.0,
 "won": true,
-"pnl": 8.6916
+"pnl": 8.6916,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -2957,7 +3061,8 @@
 "fill_ts": 1797903900,
 "fee": 0.0,
 "won": true,
-"pnl": 3.0719
+"pnl": 3.0719,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -2988,10 +3093,13 @@
 "placed_local": "2026-12-21 18:55",
 "stake": 10.0,
 "limit": 0.8,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797955200,
 "fill_ts": 1797936600,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.5,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -3006,10 +3114,13 @@
 "placed_local": "2026-12-21 18:55",
 "stake": 10.0,
 "limit": 0.505,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797955200,
 "fill_ts": 1797901800,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 9.802,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -3024,10 +3135,13 @@
 "placed_local": "2026-12-21 18:55",
 "stake": 10.0,
 "limit": 0.465,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797955200,
 "fill_ts": 1797933600,
-"fee": 0.0
+"fee": 0.0,
+"won": false,
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3063,7 +3177,8 @@
 "fill_ts": 1797933300,
 "fee": 0.0,
 "won": true,
-"pnl": 7.5439
+"pnl": 7.5439,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3117,7 +3232,8 @@
 "fill_ts": 1797408300,
 "fee": 0.0,
 "won": true,
-"pnl": 1.9617
+"pnl": 1.9617,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -3172,7 +3288,8 @@
 "fill_ts": 1797385560,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3193,7 +3310,8 @@
 "fill_ts": 1797383400,
 "fee": 0.0,
 "won": true,
-"pnl": 1.976
+"pnl": 1.976,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3248,7 +3366,8 @@
 "fill_ts": 1797374400,
 "fee": 0.0,
 "won": true,
-"pnl": 1.976
+"pnl": 1.976,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -3269,7 +3388,8 @@
 "fill_ts": 1797347100,
 "fee": 0.0,
 "won": true,
-"pnl": 3.1579
+"pnl": 3.1579,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -3307,7 +3427,8 @@
 "fill_ts": 1797436780,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3328,7 +3449,8 @@
 "fill_ts": 1797361500,
 "fee": 0.0,
 "won": true,
-"pnl": 3.0719
+"pnl": 3.0719,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -3366,7 +3488,8 @@
 "fill_ts": 1797385920,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3387,7 +3510,8 @@
 "fill_ts": 1797314700,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -3408,7 +3532,8 @@
 "fill_ts": 1797420000,
 "fee": 0.0,
 "won": true,
-"pnl": 10.0
+"pnl": 10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3446,7 +3571,8 @@
 "fill_ts": 1797355800,
 "fee": 0.0,
 "won": true,
-"pnl": 2.1212
+"pnl": 2.1212,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -3484,7 +3610,8 @@
 "fill_ts": 1797387000,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5
+"pnl": 2.5,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -3505,7 +3632,8 @@
 "fill_ts": 1797296700,
 "fee": 0.0,
 "won": true,
-"pnl": 7.5439
+"pnl": 7.5439,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -3543,7 +3671,8 @@
 "fill_ts": 1797347100,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5786
+"pnl": 2.5786,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3615,7 +3744,8 @@
 "fill_ts": 1797354300,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3636,7 +3766,8 @@
 "fill_ts": 1797373800,
 "fee": 0.0,
 "won": true,
-"pnl": 3.3333
+"pnl": 3.3333,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -3657,7 +3788,8 @@
 "fill_ts": 1797383100,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3678,7 +3810,8 @@
 "fill_ts": 1797326700,
 "fee": 0.0,
 "won": true,
-"pnl": 3.245
+"pnl": 3.245,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3716,7 +3849,8 @@
 "fill_ts": 1797395040,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3737,7 +3871,8 @@
 "fill_ts": 1797378900,
 "fee": 0.0,
 "won": true,
-"pnl": 1.976
+"pnl": 1.976,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3758,7 +3893,8 @@
 "fill_ts": 1797360300,
 "fee": 0.0,
 "won": true,
-"pnl": 1.9048
+"pnl": 1.9048,
+"strict_fill": true
 },
 {
 "strategy": "YES-fav",
@@ -3799,7 +3935,8 @@
 "fill_ts": 1797377100,
 "fee": 0.0,
 "won": true,
-"pnl": 3.0719
+"pnl": 3.0719,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -3820,7 +3957,8 @@
 "fill_ts": 1797355800,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -3841,7 +3979,8 @@
 "fill_ts": 1797397440,
 "fee": 0.0,
 "won": true,
-"pnl": 9.802
+"pnl": 9.802,
+"strict_fill": true
 },
 {
 "strategy": "YES-fav",
@@ -3916,7 +4055,8 @@
 "fill_ts": 1797419700,
 "fee": 0.0,
 "won": true,
-"pnl": 2.1212
+"pnl": 2.1212,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -3954,7 +4094,8 @@
 "fill_ts": 1797414000,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4009,7 +4150,8 @@
 "fill_ts": 1797325500,
 "fee": 0.0,
 "won": true,
-"pnl": 2.5786
+"pnl": 2.5786,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4047,7 +4189,8 @@
 "fill_ts": 1797325500,
 "fee": 0.0,
 "won": true,
-"pnl": 5.5039
+"pnl": 5.5039,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -4068,7 +4211,8 @@
 "fill_ts": 1797409200,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -4089,7 +4233,8 @@
 "fill_ts": 1797336900,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -4110,7 +4255,8 @@
 "fill_ts": 1797342300,
 "fee": 0.0,
 "won": true,
-"pnl": 7.8571
+"pnl": 7.8571,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4199,7 +4345,8 @@
 "fill_ts": 1797354000,
 "fee": 0.0,
 "won": true,
-"pnl": 2.9032
+"pnl": 2.9032,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4220,7 +4367,8 @@
 "fill_ts": 1797387900,
 "fee": 0.0,
 "won": true,
-"pnl": 2.2775
+"pnl": 2.2775,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4241,7 +4389,8 @@
 "fill_ts": 1797368100,
 "fee": 0.0,
 "won": true,
-"pnl": 1.8343
+"pnl": 1.8343,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -4313,7 +4462,8 @@
 "fill_ts": 1797866700,
 "fee": 0.0,
 "won": true,
-"pnl": 2.6582
+"pnl": 2.6582,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -4334,7 +4484,8 @@
 "fill_ts": 1797882900,
 "fee": 0.0,
 "won": true,
-"pnl": 2.2699
+"pnl": 2.2699,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4350,10 +4501,13 @@
 "recorded_ts": 1797953123,
 "stake": 10.0,
 "limit": 0.75,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797955200,
 "fill_ts": 1797929700,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 3.3333,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4374,7 +4528,8 @@
 "fill_ts": 1797866700,
 "fee": 0.0,
 "won": true,
-"pnl": 2.3457
+"pnl": 2.3457,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4393,7 +4548,8 @@
 "status": "filled",
 "cancel_ts": 1797991200,
 "fill_ts": 1797938340,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4412,7 +4568,8 @@
 "status": "filled",
 "cancel_ts": 1797991200,
 "fill_ts": 1797983700,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -4448,7 +4605,8 @@
 "status": "filled",
 "cancel_ts": 1797991200,
 "fill_ts": 1797984600,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -4469,7 +4627,8 @@
 "fill_ts": 1797884100,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -4490,7 +4649,8 @@
 "fill_ts": 1797470400,
 "fee": 0.0,
 "won": true,
-"pnl": 8.018
+"pnl": 8.018,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4528,7 +4688,8 @@
 "fill_ts": 1797856500,
 "fee": 0.0,
 "won": true,
-"pnl": 2.6582
+"pnl": 2.6582,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4564,7 +4725,8 @@
 "status": "filled",
 "cancel_ts": 1797991200,
 "fill_ts": 1797987000,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -4583,7 +4745,8 @@
 "status": "filled",
 "cancel_ts": 1797991200,
 "fill_ts": 1797987600,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -4619,7 +4782,8 @@
 "status": "filled",
 "cancel_ts": 1797991200,
 "fill_ts": 1797944160,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -4640,7 +4804,8 @@
 "fill_ts": 1797740400,
 "fee": 0.0,
 "won": true,
-"pnl": 5.5039
+"pnl": 5.5039,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -4661,7 +4826,8 @@
 "fill_ts": 1797881700,
 "fee": 0.0,
 "won": true,
-"pnl": 11.2766
+"pnl": 11.2766,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -4682,7 +4848,8 @@
 "fill_ts": 1797898500,
 "fee": 0.0,
 "won": true,
-"pnl": 10.6186
+"pnl": 10.6186,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4703,7 +4870,8 @@
 "fill_ts": 1797880800,
 "fee": 0.0,
 "won": true,
-"pnl": 3.0719
+"pnl": 3.0719,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4741,7 +4909,8 @@
 "fill_ts": 1797467700,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4794,7 +4963,8 @@
 "status": "filled",
 "cancel_ts": 1798016400,
 "fill_ts": 1797964320,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4813,7 +4983,8 @@
 "status": "filled",
 "cancel_ts": 1798012800,
 "fill_ts": 1797961560,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -4829,7 +5000,7 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.795,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1798012800
 },
 {
@@ -4849,7 +5020,8 @@
 "status": "filled",
 "cancel_ts": 1798012800,
 "fill_ts": 1797978240,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -4887,7 +5059,8 @@
 "fill_ts": 1797890100,
 "fee": 0.0,
 "won": true,
-"pnl": 9.802
+"pnl": 9.802,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -4906,7 +5079,8 @@
 "status": "filled",
 "cancel_ts": 1798002000,
 "fill_ts": 1798000500,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4956,10 +5130,13 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.52,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797962400,
 "fill_ts": 1797905100,
-"fee": 0.0
+"fee": 0.0,
+"won": false,
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -4995,7 +5172,8 @@
 "status": "filled",
 "cancel_ts": 1798016400,
 "fill_ts": 1798008600,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": false
 },
 {
 "strategy": "YES-maker",
@@ -5014,7 +5192,8 @@
 "status": "filled",
 "cancel_ts": 1798016400,
 "fill_ts": 1797965040,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -5050,7 +5229,8 @@
 "status": "filled",
 "cancel_ts": 1797991200,
 "fill_ts": 1797957300,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5086,7 +5266,8 @@
 "status": "filled",
 "cancel_ts": 1798016400,
 "fill_ts": 1797967440,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5102,7 +5283,7 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.805,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1798016400
 },
 {
@@ -5124,7 +5305,8 @@
 "fill_ts": 1797706800,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -5145,7 +5327,8 @@
 "fill_ts": 1797887100,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -5164,7 +5347,8 @@
 "status": "filled",
 "cancel_ts": 1798009200,
 "fill_ts": 1797961860,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -5183,7 +5367,8 @@
 "status": "filled",
 "cancel_ts": 1798016400,
 "fill_ts": 1797968460,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5204,7 +5389,8 @@
 "fill_ts": 1797901200,
 "fee": 0.0,
 "won": true,
-"pnl": 2.987
+"pnl": 2.987,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5259,7 +5445,8 @@
 "fill_ts": 1797949200,
 "fee": 0.0,
 "won": true,
-"pnl": 1.8343
+"pnl": 1.8343,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5280,7 +5467,8 @@
 "fill_ts": 1797548400,
 "fee": 0.0,
 "won": true,
-"pnl": 1.7716
+"pnl": 1.7716,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -5296,7 +5484,7 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.805,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1798016400
 },
 {
@@ -5313,7 +5501,7 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.81,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1798016400
 },
 {
@@ -5330,7 +5518,7 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.64,
-"status": "open",
+"status": "cancelled",
 "cancel_ts": 1798016400
 },
 {
@@ -5364,10 +5552,13 @@
 "recorded_ts": 1797970863,
 "stake": 10.0,
 "limit": 0.775,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797962400,
 "fill_ts": 1797915300,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 2.9032,
+"strict_fill": false
 },
 {
 "strategy": "NO-maker",
@@ -5388,7 +5579,8 @@
 "fill_ts": 1797888600,
 "fee": 0.0,
 "won": true,
-"pnl": 2.2699
+"pnl": 2.2699,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5424,7 +5616,8 @@
 "status": "filled",
 "cancel_ts": 1798041600,
 "fill_ts": 1798002300,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5440,8 +5633,11 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.8335,
-"status": "open",
-"cancel_ts": 1798030800
+"status": "filled",
+"cancel_ts": 1798030800,
+"fill_ts": 1798013400,
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -5457,8 +5653,11 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.51,
-"status": "open",
-"cancel_ts": 1798030800
+"status": "filled",
+"cancel_ts": 1798030800,
+"fill_ts": 1798010700,
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5477,7 +5676,8 @@
 "status": "filled",
 "cancel_ts": 1798041600,
 "fill_ts": 1797991740,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -5513,7 +5713,8 @@
 "status": "filled",
 "cancel_ts": 1798041600,
 "fill_ts": 1798000800,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5529,8 +5730,10 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.8,
-"status": "open",
-"cancel_ts": 1798038000
+"status": "filled",
+"cancel_ts": 1798038000,
+"fill_ts": 1798015200,
+"fee": 0.0
 },
 {
 "strategy": "YES-maker",
@@ -5549,7 +5752,8 @@
 "status": "filled",
 "cancel_ts": 1798038000,
 "fill_ts": 1797987780,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -5568,7 +5772,8 @@
 "status": "filled",
 "cancel_ts": 1798038000,
 "fill_ts": 1797993780,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5587,7 +5792,8 @@
 "status": "filled",
 "cancel_ts": 1798030800,
 "fill_ts": 1797973320,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5603,10 +5809,13 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.76,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797962400,
 "fill_ts": 1797939300,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 3.1579,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -5622,10 +5831,13 @@
 "recorded_ts": 1797986537,
 "stake": 10.0,
 "limit": 0.46,
-"status": "filled",
+"status": "settled",
 "cancel_ts": 1797962400,
 "fill_ts": 1797951300,
-"fee": 0.0
+"fee": 0.0,
+"won": true,
+"pnl": 11.7391,
+"strict_fill": true
 },
 {
 "strategy": "YES-fav",
@@ -5666,7 +5878,8 @@
 "fill_ts": 1797633000,
 "fee": 0.0,
 "won": true,
-"pnl": 1.8343
+"pnl": 1.8343,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5685,7 +5898,8 @@
 "status": "filled",
 "cancel_ts": 1797991200,
 "fill_ts": 1797936000,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -5704,7 +5918,8 @@
 "status": "filled",
 "cancel_ts": 1797991200,
 "fill_ts": 1797969300,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5723,7 +5938,8 @@
 "status": "filled",
 "cancel_ts": 1797991200,
 "fill_ts": 1797966900,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5759,7 +5975,8 @@
 "status": "filled",
 "cancel_ts": 1797987600,
 "fill_ts": 1797933600,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -5778,7 +5995,8 @@
 "status": "filled",
 "cancel_ts": 1797987600,
 "fill_ts": 1797984600,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5814,7 +6032,8 @@
 "status": "filled",
 "cancel_ts": 1798038000,
 "fill_ts": 1797988680,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "YES-maker",
@@ -5835,7 +6054,8 @@
 "fill_ts": 1797896100,
 "fee": 0.0,
 "won": false,
-"pnl": -10.0
+"pnl": -10.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5888,7 +6108,8 @@
 "status": "filled",
 "cancel_ts": 1798048800,
 "fill_ts": 1797995280,
-"fee": 0.0
+"fee": 0.0,
+"strict_fill": true
 },
 {
 "strategy": "NO-maker",
@@ -5941,5 +6162,58 @@
 "limit": 0.45,
 "status": "open",
 "cancel_ts": 1798059600
+},
+{
+"strategy": "NO-maker",
+"city": "Busan",
+"date": "2026-12-24",
+"slug": "highest-temperature-in-busan-on-december-24-2026",
+"bracket": "11\u00b0C",
+"token": "1244739914554238510970534297486276627000548320177038010378122909894450349056",
+"side": "NO",
+"price_at_order": 0.855,
+"placed_ts": 1798016400,
+"placed_local": "2026-12-23 18:00",
+"recorded_ts": 1798019343,
+"stake": 10.0,
+"limit": 0.805,
+"status": "open",
+"cancel_ts": 1798074000
+},
+{
+"strategy": "NO-maker",
+"city": "Seoul",
+"date": "2026-12-24",
+"slug": "highest-temperature-in-seoul-on-december-24-2026",
+"bracket": "7\u00b0C",
+"token": "1234262349013433957127202449050621437068601129326474473600159632078369982208",
+"side": "NO",
+"price_at_order": 0.805,
+"placed_ts": 1798016400,
+"placed_local": "2026-12-23 18:00",
+"recorded_ts": 1798019343,
+"stake": 10.0,
+"limit": 0.755,
+"status": "filled",
+"cancel_ts": 1798074000,
+"fill_ts": 1798018920,
+"fee": 0.0
+},
+{
+"strategy": "YES-maker",
+"city": "Seoul",
+"date": "2026-12-24",
+"slug": "highest-temperature-in-seoul-on-december-24-2026",
+"bracket": "6\u00b0C",
+"token": "1234262349013433957127202449050621437068601129326474473600159632078369981952",
+"side": "YES",
+"price_at_order": 0.515,
+"placed_ts": 1798016400,
+"placed_local": "2026-12-23 18:00",
+"recorded_ts": 1798019343,
+"stake": 10.0,
+"limit": 0.465,
+"status": "open",
+"cancel_ts": 1798074000
 }
 ]
