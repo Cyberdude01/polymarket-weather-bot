@@ -1,12 +1,12 @@
 # Paper trading scoreboard
 
-Updated 2026-12-23 14:50 UTC. Stake $10 per order, no real money. Ranked by net profit after fees.
+Updated 2026-12-23 20:35 UTC. Stake $10 per order, no real money. Ranked by net profit after fees.
 
 | Rank | Strategy | Settled trades | Win rate | Net profit | Return per $ | 90% range | Max drawdown | Awaiting result |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | NO-maker | 105 | 87.6% | $98.99 | 9.43% | [4.72, 13.67] | $21.14 | 27 |
-| 2 | YES-maker | 63 | 60.3% | $80.13 | 12.72% | [-0.63, 23.28] | $40.40 | 17 |
-| 3 | YES-fav | 7 | 100.0% | $3.96 | 5.65% | [4.65, 6.65] | $0.00 | 1 |
+| 1 | NO-maker | 115 | 87.8% | $110.71 | 9.63% | [5.48, 13.49] | $21.14 | 20 |
+| 2 | YES-maker | 66 | 60.6% | $90.05 | 13.64% | [0.77, 23.94] | $40.40 | 17 |
+| 3 | YES-fav | 7 | 100.0% | $3.96 | 5.65% | [4.64, 6.64] | $0.00 | 1 |
 
 ## Strict fills
 
@@ -14,6 +14,6 @@ The same trades, counting a maker order only if the mid price went more than 2c 
 
 | Strategy | Settled trades | Win rate | Net profit | Return per $ | 90% range | Max drawdown | Not yet checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| NO-maker | 81 | 84.0% | $39.05 | 4.82% | [-0.94, 9.92] | $23.26 | 0 |
-| YES-maker | 59 | 57.6% | $46.56 | 7.89% | [-7.85, 20.84] | $55.10 | 0 |
-| YES-fav | 7 | 100.0% | $3.96 | 5.65% | [4.65, 6.64] | $0.00 | 0 |
+| NO-maker | 88 | 84.1% | $43.63 | 4.96% | [-0.08, 9.35] | $23.26 | 0 |
+| YES-maker | 62 | 58.1% | $56.48 | 9.11% | [-5.9, 21.41] | $55.10 | 0 |
+| YES-fav | 7 | 100.0% | $3.96 | 5.65% | [4.65, 6.65] | $0.00 | 0 |
