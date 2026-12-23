@@ -8,7 +8,10 @@
              plus the weather taker fee 0.05 x p x (1 - p) per share.
 
 Every order stakes STAKE dollars. Prices are Polymarket's data-api v2 price history (the same source as
-the backtest). State lives in data/paper/orders.json; the scoreboard in data/paper/summary.{json,md}.
+the backtest). Those prices are midpoints, so a mid just past our limit may not be a real fill. The strict
+score therefore counts a maker order only if the mid goes STRICT_EXTRA further past the limit before the
+cancel time (about half the usual 4c book width). It only adds a second scoreboard: orders, fills and the
+main score do not depend on it. State lives in data/paper/orders.json; the scoreboard in data/paper/summary.{json,md}.
 """
 import datetime as dt, json, os, random, sys, time
 from zoneinfo import ZoneInfo
@@ -26,6 +29,7 @@ STRATEGIES = {
 }
 START_TS = 1797267600  # 2026-12-14 17:00 UTC: paper trading began; no earlier entries
 CANCEL_HOUR = 10  # maker orders are cancelled at 10:00 local on the market day
+STRICT_EXTRA = 0.02  # strict score: the mid must pass the limit by this much more
 PLACE_BUDGET_S = 10 * 60  # keep each run well inside the job time limit; later runs pick up the rest
 S = requests.Session(); S.headers["User-Agent"] = "weatherbot-research/0.1"
 
@@ -112,6 +116,18 @@ def check_fills(orders, now):
         else:
             if now >= o["cancel_ts"]: o["status"] = "cancelled"
 
+def check_strict(orders, now):
+    """Set o["strict_fill"] on filled maker orders: True once the mid passes the limit by STRICT_EXTRA before
+    the cancel time, False if it had not by then. Undecided orders (or ones with no price data) are retried."""
+    for o in orders:
+        if o["status"] not in ("filled", "settled") or "strict_fill" in o or "cancel_ts" not in o: continue
+        h = [(t, y if o["side"] == "YES" else 1 - y)
+             for t, y in history(o["token"], o["placed_ts"] + 1, min(now, o["cancel_ts"]) + 1)]
+        if any(o["placed_ts"] < t <= o["cancel_ts"] and px < o["limit"] - STRICT_EXTRA for t, px in h):
+            o["strict_fill"] = True
+        elif h and now >= o["cancel_ts"]:
+            o["strict_fill"] = False
+
 def settle(orders):
     cache = {}
     for o in orders:
@@ -163,7 +179,15 @@ def scoreboard(orders):
                      "fees": round(sum(o.get("fee", 0) for o in done), 2)}
     return out
 
-def write_summary(board, now):
+def strict_scoreboard(orders):
+    """The same scoreboard over orders that also pass the strict fill test (taker orders always count)."""
+    board = scoreboard([o for o in orders if o.get("strict_fill", "cancel_ts" not in o)])
+    for name, b in board.items():
+        b["unchecked"] = sum(o["strategy"] == name and o["status"] == "settled" and "cancel_ts" in o
+                             and "strict_fill" not in o for o in orders)
+    return board
+
+def write_summary(board, strict, now):
     rank = sorted(board, key=lambda k: -board[k]["net_profit"])
     lines = [f"# Paper trading scoreboard", "", f"Updated {dt.datetime.fromtimestamp(now, dt.timezone.utc):%Y-%m-%d %H:%M} UTC. "
              f"Stake ${STAKE:.0f} per order, no real money. Ranked by net profit after fees.", "",
@@ -174,8 +198,18 @@ def write_summary(board, now):
         lines.append(f"| {i} | {k} | {b['trades_settled']} | {b['win_rate_pct'] if b['win_rate_pct'] is not None else '-'}% | "
                      f"${b['net_profit']:.2f} | {b['return_per_dollar_pct'] if b['return_per_dollar_pct'] is not None else '-'}% | "
                      f"{b['return_90pct_range'] or '-'} | ${b['max_drawdown']:.2f} | {b['awaiting_result']} |")
+    lines += ["", "## Strict fills", "", f"The same trades, counting a maker order only if the mid price went more than "
+              f"{100 * STRICT_EXTRA:.0f}c past its limit before the cancel time. YES-fav buys at the market, so it is unchanged.", "",
+              "| Strategy | Settled trades | Win rate | Net profit | Return per $ | 90% range | Max drawdown | Not yet checked |",
+              "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for k in rank:
+        b = strict[k]
+        lines.append(f"| {k} | {b['trades_settled']} | {b['win_rate_pct'] if b['win_rate_pct'] is not None else '-'}% | "
+                     f"${b['net_profit']:.2f} | {b['return_per_dollar_pct'] if b['return_per_dollar_pct'] is not None else '-'}% | "
+                     f"{b['return_90pct_range'] or '-'} | ${b['max_drawdown']:.2f} | {b['unchecked']} |")
     open(SUMMARY + ".md", "w").write("\n".join(lines) + "\n")
-    json.dump({"updated": now, "stake": STAKE, "strategies": board, "rank": rank}, open(SUMMARY + ".json", "w"), indent=1)
+    out = {k: {**board[k], "strict": strict[k]} for k in board}
+    json.dump({"updated": now, "stake": STAKE, "strategies": out, "rank": rank}, open(SUMMARY + ".json", "w"), indent=1)
 
 def main():
     os.makedirs("data/paper", exist_ok=True)
@@ -191,9 +225,11 @@ def main():
     json.dump(sorted(evaluated), open(EV, "w"), indent=0)
     check_fills(orders, now)
     settle(orders)
+    json.dump(orders, open(STATE, "w"), indent=0)  # keep the main results even if the strict check fails
+    check_strict(orders, now)
     json.dump(orders, open(STATE, "w"), indent=0)
     board = scoreboard(orders)
-    write_summary(board, now)
+    write_summary(board, strict_scoreboard(orders), now)
     print(open(SUMMARY + ".md").read())
 
 if __name__ == "__main__":
