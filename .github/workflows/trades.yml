@@ -1,0 +1,20 @@
+name: Pull weather trades
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-ubwtqp]
+    paths: [weatherbot/trades.py, .github/workflows/trades.yml]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt pandas pyarrow
+      - run: python -m weatherbot.trades 42
+      - uses: actions/upload-artifact@v4
+        with: { name: weather-trades, path: out/, retention-days: 30 }
