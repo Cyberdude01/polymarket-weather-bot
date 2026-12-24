@@ -13,376 +13,1248 @@
   "profitable_share": 0.469,
   "active": 1796,
   "active_profitable": 0.425,
-  "active_t_over_3": 132,
-  "median_days_won_active": 0.542
+  "active_won_90pct_of_city_days": 391,
+  "of_those_roi_under_half_pct": 273,
+  "real": 1086,
+  "real_profitable": 0.417
  },
  "recent": {
   "wallets": 8056,
   "profitable_share": 0.467,
   "active": 1617,
   "active_profitable": 0.413,
-  "active_t_over_3": 97,
-  "median_days_won_active": 0.533
+  "active_won_90pct_of_city_days": 330,
+  "of_those_roi_under_half_pct": 223,
+  "real": 1031,
+  "real_profitable": 0.394
  },
  "carry_over": {
-  "wallets_active_in_both": 1036,
+  "active_in_both": 1036,
   "rank_corr_t": 0.344,
-  "rank_corr_roi": 0.217
+  "rank_corr_roi": 0.217,
+  "profitable_a": 0.518,
+  "profitable_b": 0.429,
+  "profitable_in_both": 276
+ },
+ "copy_carry_over": {
+  "wallets": 674,
+  "rank_corr": 0.068
+ },
+ "copy_everyone": {
+  "prior_30s": {
+   "signals": 658601,
+   "copied": 198556,
+   "win_rate": 54.4,
+   "leader_price": 0.551,
+   "copy_price": 0.531,
+   "staked": 1612020,
+   "profit": -109.09,
+   "return_pct": -0.01,
+   "range90": [
+    -1.69,
+    1.66
+   ],
+   "days_up": 7,
+   "days": 21,
+   "exit_return_pct": 0.19,
+   "exit_range90": [
+    -1.14,
+    1.56
+   ]
+  },
+  "prior_120s": {
+   "signals": 658601,
+   "copied": 190955,
+   "win_rate": 54.0,
+   "leader_price": 0.55,
+   "copy_price": 0.528,
+   "staked": 1547530,
+   "profit": -187.23,
+   "return_pct": -0.01,
+   "range90": [
+    -1.59,
+    1.72
+   ],
+   "days_up": 8,
+   "days": 21,
+   "exit_return_pct": 0.15,
+   "exit_range90": [
+    -1.23,
+    1.6
+   ]
+  },
+  "prior_600s": {
+   "signals": 658601,
+   "copied": 176093,
+   "win_rate": 53.4,
+   "leader_price": 0.55,
+   "copy_price": 0.521,
+   "staked": 1419657,
+   "profit": -6421.03,
+   "return_pct": -0.45,
+   "range90": [
+    -2.04,
+    1.24
+   ],
+   "days_up": 8,
+   "days": 21,
+   "exit_return_pct": -0.11,
+   "exit_range90": [
+    -1.57,
+    1.41
+   ]
+  },
+  "recent_30s": {
+   "signals": 619738,
+   "copied": 197404,
+   "win_rate": 53.1,
+   "leader_price": 0.536,
+   "copy_price": 0.52,
+   "staked": 1597266,
+   "profit": 8260.0,
+   "return_pct": 0.52,
+   "range90": [
+    -0.48,
+    1.43
+   ],
+   "days_up": 12,
+   "days": 21,
+   "exit_return_pct": 0.37,
+   "exit_range90": [
+    -0.49,
+    1.24
+   ]
+  },
+  "recent_120s": {
+   "signals": 619738,
+   "copied": 189041,
+   "win_rate": 52.7,
+   "leader_price": 0.535,
+   "copy_price": 0.517,
+   "staked": 1523794,
+   "profit": 2669.35,
+   "return_pct": 0.18,
+   "range90": [
+    -0.84,
+    1.2
+   ],
+   "days_up": 12,
+   "days": 21,
+   "exit_return_pct": 0.07,
+   "exit_range90": [
+    -0.88,
+    1.01
+   ]
+  },
+  "recent_600s": {
+   "signals": 619738,
+   "copied": 171899,
+   "win_rate": 52.1,
+   "leader_price": 0.535,
+   "copy_price": 0.512,
+   "staked": 1374703,
+   "profit": -3189.18,
+   "return_pct": -0.23,
+   "range90": [
+    -1.25,
+    0.79
+   ],
+   "days_up": 10,
+   "days": 21,
+   "exit_return_pct": -0.34,
+   "exit_range90": [
+    -1.31,
+    0.52
+   ]
+  }
  },
  "copy_test": {
-  "prior->recent top 20 by t": {
-   "chosen": 20,
-   "still_trading": 19,
-   "still_profitable": 16,
-   "profit_after": 6028,
-   "roi_after_pct": 0.52,
-   "copy_30s": {
-    "signals": 6406,
-    "copied": 2555,
-    "win_rate": 43.6,
-    "leader_price": 0.393,
-    "copy_price": 0.422,
-    "profit": 9485.32,
-    "return_pct": 37.12,
-    "range90": [
-     11.99,
-     74.24
-    ]
-   },
-   "copy_120s": {
-    "signals": 6406,
-    "copied": 2481,
-    "win_rate": 43.0,
-    "leader_price": 0.387,
-    "copy_price": 0.415,
-    "profit": 9168.72,
-    "return_pct": 36.96,
-    "range90": [
-     10.73,
-     75.95
-    ]
-   },
-   "copy_600s": {
-    "signals": 6406,
-    "copied": 2309,
-    "win_rate": 42.7,
-    "leader_price": 0.386,
-    "copy_price": 0.414,
-    "profit": 2035.68,
-    "return_pct": 8.82,
-    "range90": [
-     -2.49,
-     20.46
-    ]
-   },
-   "copy_120s_before_day": {
-    "signals": 916,
-    "copied": 488,
-    "win_rate": 33.2,
-    "leader_price": 0.273,
-    "copy_price": 0.293,
-    "profit": 1642.23,
-    "return_pct": 33.65,
-    "range90": [
-     -1.43,
-     75.56
-    ]
-   }
-  },
-  "prior->recent top 20 by profit": {
+  "prior->recent by consistency": {
    "chosen": 20,
    "still_trading": 18,
    "still_profitable": 13,
-   "profit_after": 24529,
-   "roi_after_pct": 1.11,
+   "own_roi_after_pct": 2.19,
    "copy_30s": {
-    "signals": 34713,
-    "copied": 16185,
-    "win_rate": 53.3,
-    "leader_price": 0.499,
-    "copy_price": 0.524,
-    "profit": 5895.29,
-    "return_pct": 3.64,
+    "signals": 4245,
+    "copied": 542,
+    "win_rate": 52.6,
+    "leader_price": 0.481,
+    "copy_price": 0.462,
+    "staked": 4391,
+    "profit": 1046.3,
+    "return_pct": 23.83,
     "range90": [
-     0.61,
-     7.09
+     12.83,
+     36.2
+    ],
+    "days_up": 18,
+    "days": 21,
+    "exit_return_pct": 15.2,
+    "exit_range90": [
+     4.72,
+     26.73
     ]
    },
    "copy_120s": {
-    "signals": 34713,
-    "copied": 15661,
-    "win_rate": 53.2,
-    "leader_price": 0.498,
-    "copy_price": 0.523,
-    "profit": 12728.59,
-    "return_pct": 8.13,
+    "signals": 4245,
+    "copied": 524,
+    "win_rate": 51.7,
+    "leader_price": 0.478,
+    "copy_price": 0.455,
+    "staked": 4211,
+    "profit": 934.57,
+    "return_pct": 22.19,
     "range90": [
-     0.14,
-     20.08
+     10.32,
+     33.9
+    ],
+    "days_up": 17,
+    "days": 21,
+    "exit_return_pct": 14.87,
+    "exit_range90": [
+     3.97,
+     27.27
     ]
    },
    "copy_600s": {
-    "signals": 34713,
-    "copied": 14694,
-    "win_rate": 53.5,
-    "leader_price": 0.5,
-    "copy_price": 0.526,
-    "profit": 8669.45,
-    "return_pct": 5.9,
+    "signals": 4245,
+    "copied": 473,
+    "win_rate": 49.3,
+    "leader_price": 0.459,
+    "copy_price": 0.426,
+    "staked": 3744,
+    "profit": 1075.3,
+    "return_pct": 28.72,
     "range90": [
-     0.5,
-     12.5
+     17.18,
+     39.88
+    ],
+    "days_up": 17,
+    "days": 21,
+    "exit_return_pct": 22.27,
+    "exit_range90": [
+     11.01,
+     34.31
     ]
    },
-   "copy_120s_before_day": {
-    "signals": 26362,
-    "copied": 9706,
-    "win_rate": 53.9,
-    "leader_price": 0.508,
-    "copy_price": 0.53,
-    "profit": -83.06,
-    "return_pct": -0.09,
+   "copy_120s_one_bet_per_side": {
+    "signals": 503,
+    "copied": 503,
+    "win_rate": 50.3,
+    "leader_price": 0.47,
+    "copy_price": 0.446,
+    "staked": 4027,
+    "profit": 756.56,
+    "return_pct": 18.79,
     "range90": [
-     -2.33,
-     2.15
+     7.16,
+     30.96
+    ],
+    "days_up": 15,
+    "days": 21,
+    "exit_return_pct": 11.28,
+    "exit_range90": [
+     -0.05,
+     23.5
     ]
    }
   },
-  "prior->recent top 20 by win_rate": {
+  "prior->recent by profit": {
+   "chosen": 20,
+   "still_trading": 18,
+   "still_profitable": 13,
+   "own_roi_after_pct": 1.11,
+   "copy_30s": {
+    "signals": 27426,
+    "copied": 7159,
+    "win_rate": 49.0,
+    "leader_price": 0.483,
+    "copy_price": 0.474,
+    "staked": 55187,
+    "profit": -274.07,
+    "return_pct": -0.5,
+    "range90": [
+     -3.7,
+     2.55
+    ],
+    "days_up": 9,
+    "days": 21,
+    "exit_return_pct": -1.19,
+    "exit_range90": [
+     -3.77,
+     1.49
+    ]
+   },
+   "copy_120s": {
+    "signals": 27426,
+    "copied": 6750,
+    "win_rate": 48.5,
+    "leader_price": 0.481,
+    "copy_price": 0.47,
+    "staked": 51989,
+    "profit": -463.86,
+    "return_pct": -0.89,
+    "range90": [
+     -4.17,
+     2.32
+    ],
+    "days_up": 9,
+    "days": 21,
+    "exit_return_pct": -1.44,
+    "exit_range90": [
+     -4.19,
+     1.58
+    ]
+   },
+   "copy_600s": {
+    "signals": 27426,
+    "copied": 6091,
+    "win_rate": 48.2,
+    "leader_price": 0.479,
+    "copy_price": 0.464,
+    "staked": 46638,
+    "profit": -219.98,
+    "return_pct": -0.47,
+    "range90": [
+     -3.61,
+     2.86
+    ],
+    "days_up": 10,
+    "days": 21,
+    "exit_return_pct": -0.61,
+    "exit_range90": [
+     -3.52,
+     2.3
+    ]
+   },
+   "copy_120s_one_bet_per_side": {
+    "signals": 4313,
+    "copied": 4313,
+    "win_rate": 49.6,
+    "leader_price": 0.492,
+    "copy_price": 0.483,
+    "staked": 32934,
+    "profit": -288.2,
+    "return_pct": -0.88,
+    "range90": [
+     -3.46,
+     1.68
+    ],
+    "days_up": 9,
+    "days": 21,
+    "exit_return_pct": -1.43,
+    "exit_range90": [
+     -3.51,
+     0.85
+    ]
+   }
+  },
+  "prior->recent by win rate": {
+   "chosen": 20,
+   "still_trading": 19,
+   "still_profitable": 14,
+   "own_roi_after_pct": 4.35,
+   "copy_30s": {
+    "signals": 1205,
+    "copied": 52,
+    "win_rate": 84.6,
+    "leader_price": 0.859,
+    "copy_price": 0.819,
+    "staked": 495,
+    "profit": 28.22,
+    "return_pct": 5.7,
+    "range90": [
+     -7.17,
+     22.25
+    ],
+    "days_up": 14,
+    "days": 19,
+    "exit_return_pct": 7.3,
+    "exit_range90": [
+     -5.52,
+     22.33
+    ]
+   },
+   "copy_120s": {
+    "signals": 1205,
+    "copied": 43,
+    "win_rate": 81.4,
+    "leader_price": 0.855,
+    "copy_price": 0.804,
+    "staked": 423,
+    "profit": 24.88,
+    "return_pct": 5.88,
+    "range90": [
+     -10.64,
+     27.44
+    ],
+    "days_up": 14,
+    "days": 19,
+    "exit_return_pct": 8.13,
+    "exit_range90": [
+     -8.44,
+     28.44
+    ]
+   },
+   "copy_600s": {
+    "signals": 1205,
+    "copied": 32,
+    "win_rate": 78.1,
+    "leader_price": 0.845,
+    "copy_price": 0.772,
+    "staked": 316,
+    "profit": 25.91,
+    "return_pct": 8.2,
+    "range90": [
+     -13.83,
+     36.54
+    ],
+    "days_up": 12,
+    "days": 16,
+    "exit_return_pct": 9.98,
+    "exit_range90": [
+     -9.57,
+     35.73
+    ]
+   },
+   "copy_120s_one_bet_per_side": {
+    "signals": 42,
+    "copied": 42,
+    "win_rate": 83.3,
+    "leader_price": 0.854,
+    "copy_price": 0.804,
+    "staked": 413,
+    "profit": 34.99,
+    "return_pct": 8.47,
+    "range90": [
+     -6.54,
+     27.73
+    ],
+    "days_up": 14,
+    "days": 19,
+    "exit_return_pct": 10.78,
+    "exit_range90": [
+     -3.44,
+     28.45
+    ]
+   }
+  },
+  "prior->recent by copied profit": {
+   "chosen": 20,
+   "still_trading": 18,
+   "still_profitable": 7,
+   "own_roi_after_pct": 0.14,
+   "copy_30s": {
+    "signals": 14808,
+    "copied": 6148,
+    "win_rate": 47.1,
+    "leader_price": 0.458,
+    "copy_price": 0.445,
+    "staked": 47237,
+    "profit": 3157.96,
+    "return_pct": 6.69,
+    "range90": [
+     2.2,
+     10.85
+    ],
+    "days_up": 14,
+    "days": 21,
+    "exit_return_pct": 5.69,
+    "exit_range90": [
+     1.29,
+     9.82
+    ]
+   },
+   "copy_120s": {
+    "signals": 14808,
+    "copied": 5882,
+    "win_rate": 46.5,
+    "leader_price": 0.456,
+    "copy_price": 0.441,
+    "staked": 44960,
+    "profit": 2872.14,
+    "return_pct": 6.39,
+    "range90": [
+     1.78,
+     10.63
+    ],
+    "days_up": 14,
+    "days": 21,
+    "exit_return_pct": 5.45,
+    "exit_range90": [
+     0.93,
+     9.76
+    ]
+   },
+   "copy_600s": {
+    "signals": 14808,
+    "copied": 5309,
+    "win_rate": 45.8,
+    "leader_price": 0.454,
+    "copy_price": 0.435,
+    "staked": 40352,
+    "profit": 2624.0,
+    "return_pct": 6.5,
+    "range90": [
+     1.81,
+     10.97
+    ],
+    "days_up": 15,
+    "days": 21,
+    "exit_return_pct": 5.69,
+    "exit_range90": [
+     1.17,
+     9.97
+    ]
+   },
+   "copy_120s_one_bet_per_side": {
+    "signals": 3786,
+    "copied": 3786,
+    "win_rate": 47.6,
+    "leader_price": 0.471,
+    "copy_price": 0.46,
+    "staked": 28687,
+    "profit": 1336.07,
+    "return_pct": 4.66,
+    "range90": [
+     1.35,
+     8.13
+    ],
+    "days_up": 15,
+    "days": 21,
+    "exit_return_pct": 3.63,
+    "exit_range90": [
+     0.07,
+     6.98
+    ]
+   }
+  },
+  "prior->recent by copied return": {
    "chosen": 20,
    "still_trading": 20,
-   "still_profitable": 16,
-   "profit_after": 8073,
-   "roi_after_pct": 0.76,
+   "still_profitable": 7,
+   "own_roi_after_pct": -5.98,
    "copy_30s": {
-    "signals": 4612,
-    "copied": 411,
-    "win_rate": 94.4,
-    "leader_price": 0.921,
-    "copy_price": 0.948,
-    "profit": 2035.12,
-    "return_pct": 49.52,
+    "signals": 3159,
+    "copied": 928,
+    "win_rate": 39.7,
+    "leader_price": 0.403,
+    "copy_price": 0.377,
+    "staked": 7394,
+    "profit": 555.54,
+    "return_pct": 7.51,
     "range90": [
-     -2.54,
-     141.21
+     -5.91,
+     22.71
+    ],
+    "days_up": 13,
+    "days": 21,
+    "exit_return_pct": 6.24,
+    "exit_range90": [
+     -4.8,
+     19.27
     ]
    },
    "copy_120s": {
-    "signals": 4612,
-    "copied": 335,
-    "win_rate": 92.8,
-    "leader_price": 0.913,
-    "copy_price": 0.937,
-    "profit": 2014.04,
-    "return_pct": 60.12,
+    "signals": 3159,
+    "copied": 913,
+    "win_rate": 39.3,
+    "leader_price": 0.401,
+    "copy_price": 0.372,
+    "staked": 7253,
+    "profit": 474.71,
+    "return_pct": 6.55,
     "range90": [
-     -4.73,
-     177.41
+     -6.27,
+     21.74
+    ],
+    "days_up": 12,
+    "days": 21,
+    "exit_return_pct": 5.49,
+    "exit_range90": [
+     -6.12,
+     18.93
     ]
    },
    "copy_600s": {
-    "signals": 4612,
-    "copied": 286,
-    "win_rate": 90.6,
-    "leader_price": 0.91,
-    "copy_price": 0.911,
-    "profit": 684.98,
-    "return_pct": 23.95,
+    "signals": 3159,
+    "copied": 838,
+    "win_rate": 38.4,
+    "leader_price": 0.401,
+    "copy_price": 0.364,
+    "staked": 6516,
+    "profit": 508.32,
+    "return_pct": 7.8,
     "range90": [
-     -7.03,
-     78.79
+     -6.79,
+     24.27
+    ],
+    "days_up": 8,
+    "days": 21,
+    "exit_return_pct": 6.77,
+    "exit_range90": [
+     -6.13,
+     21.69
     ]
    },
-   "copy_120s_before_day": {
-    "signals": 593,
-    "copied": 63,
-    "win_rate": 96.8,
-    "leader_price": 0.966,
-    "copy_price": 0.963,
-    "profit": -4.1,
-    "return_pct": -0.65,
+   "copy_120s_one_bet_per_side": {
+    "signals": 783,
+    "copied": 783,
+    "win_rate": 39.7,
+    "leader_price": 0.401,
+    "copy_price": 0.376,
+    "staked": 6139,
+    "profit": 348.21,
+    "return_pct": 5.67,
     "range90": [
-     -4.4,
-     3.01
+     -7.55,
+     19.74
+    ],
+    "days_up": 10,
+    "days": 21,
+    "exit_return_pct": 6.11,
+    "exit_range90": [
+     -6.3,
+     19.23
     ]
    }
   },
-  "recent->prior top 20 by t": {
+  "prior->recent by consistency and copied well": {
    "chosen": 20,
-   "still_trading": 19,
-   "still_profitable": 18,
-   "profit_after": 17585,
-   "roi_after_pct": 1.14,
+   "still_trading": 17,
+   "still_profitable": 11,
+   "own_roi_after_pct": 0.68,
    "copy_30s": {
-    "signals": 28639,
-    "copied": 12438,
-    "win_rate": 50.1,
-    "leader_price": 0.474,
-    "copy_price": 0.502,
-    "profit": -5072.22,
-    "return_pct": -4.08,
-    "range90": [
-     -9.63,
-     1.48
-    ]
-   },
-   "copy_120s": {
-    "signals": 28639,
-    "copied": 12198,
-    "win_rate": 50.3,
-    "leader_price": 0.475,
-    "copy_price": 0.504,
-    "profit": -4480.99,
-    "return_pct": -3.67,
-    "range90": [
-     -9.2,
-     1.81
-    ]
-   },
-   "copy_600s": {
-    "signals": 28639,
-    "copied": 11690,
-    "win_rate": 50.1,
-    "leader_price": 0.474,
-    "copy_price": 0.505,
-    "profit": -5731.42,
-    "return_pct": -4.9,
-    "range90": [
-     -9.95,
-     0.35
-    ]
-   },
-   "copy_120s_before_day": {
-    "signals": 16697,
-    "copied": 4504,
-    "win_rate": 48.1,
-    "leader_price": 0.459,
-    "copy_price": 0.479,
-    "profit": -3293.14,
-    "return_pct": -7.31,
-    "range90": [
-     -12.4,
-     -1.18
-    ]
-   }
-  },
-  "recent->prior top 20 by profit": {
-   "chosen": 20,
-   "still_trading": 19,
-   "still_profitable": 16,
-   "profit_after": 27533,
-   "roi_after_pct": 1.55,
-   "copy_30s": {
-    "signals": 42331,
-    "copied": 19827,
-    "win_rate": 49.4,
-    "leader_price": 0.472,
-    "copy_price": 0.492,
-    "profit": -3665.22,
-    "return_pct": -1.85,
-    "range90": [
-     -6.18,
-     2.9
-    ]
-   },
-   "copy_120s": {
-    "signals": 42331,
-    "copied": 19295,
-    "win_rate": 49.4,
-    "leader_price": 0.472,
-    "copy_price": 0.493,
-    "profit": -6795.81,
-    "return_pct": -3.52,
-    "range90": [
-     -7.3,
-     0.34
-    ]
-   },
-   "copy_600s": {
-    "signals": 42331,
-    "copied": 18315,
-    "win_rate": 49.8,
-    "leader_price": 0.474,
-    "copy_price": 0.498,
-    "profit": -7249.46,
-    "return_pct": -3.96,
-    "range90": [
-     -7.88,
-     0.16
-    ]
-   },
-   "copy_120s_before_day": {
-    "signals": 29848,
-    "copied": 11104,
-    "win_rate": 51.3,
-    "leader_price": 0.496,
+    "signals": 11798,
+    "copied": 3906,
+    "win_rate": 53.3,
+    "leader_price": 0.523,
     "copy_price": 0.513,
-    "profit": -5058.13,
-    "return_pct": -4.56,
+    "staked": 30598,
+    "profit": 204.63,
+    "return_pct": 0.67,
     "range90": [
-     -7.4,
-     -1.64
+     -3.92,
+     5.16
+    ],
+    "days_up": 12,
+    "days": 21,
+    "exit_return_pct": -0.11,
+    "exit_range90": [
+     -4.44,
+     4.48
+    ]
+   },
+   "copy_120s": {
+    "signals": 11798,
+    "copied": 3781,
+    "win_rate": 52.8,
+    "leader_price": 0.521,
+    "copy_price": 0.509,
+    "staked": 29464,
+    "profit": 6.48,
+    "return_pct": 0.02,
+    "range90": [
+     -4.75,
+     4.77
+    ],
+    "days_up": 11,
+    "days": 21,
+    "exit_return_pct": -0.31,
+    "exit_range90": [
+     -4.68,
+     4.18
+    ]
+   },
+   "copy_600s": {
+    "signals": 11798,
+    "copied": 3446,
+    "win_rate": 51.8,
+    "leader_price": 0.517,
+    "copy_price": 0.5,
+    "staked": 26447,
+    "profit": 278.32,
+    "return_pct": 1.05,
+    "range90": [
+     -3.92,
+     5.73
+    ],
+    "days_up": 11,
+    "days": 21,
+    "exit_return_pct": 0.57,
+    "exit_range90": [
+     -3.97,
+     4.72
+    ]
+   },
+   "copy_120s_one_bet_per_side": {
+    "signals": 2936,
+    "copied": 2936,
+    "win_rate": 52.2,
+    "leader_price": 0.516,
+    "copy_price": 0.506,
+    "staked": 22438,
+    "profit": -37.72,
+    "return_pct": -0.17,
+    "range90": [
+     -4.44,
+     4.27
+    ],
+    "days_up": 11,
+    "days": 21,
+    "exit_return_pct": -0.2,
+    "exit_range90": [
+     -4.4,
+     4.08
     ]
    }
   },
-  "recent->prior top 20 by win_rate": {
+  "recent->prior by consistency": {
    "chosen": 20,
    "still_trading": 19,
    "still_profitable": 15,
-   "profit_after": 12107,
-   "roi_after_pct": 0.74,
+   "own_roi_after_pct": 1.99,
    "copy_30s": {
-    "signals": 6565,
-    "copied": 1009,
-    "win_rate": 90.2,
-    "leader_price": 0.866,
-    "copy_price": 0.889,
-    "profit": 127.43,
-    "return_pct": 1.26,
+    "signals": 16631,
+    "copied": 2012,
+    "win_rate": 39.3,
+    "leader_price": 0.399,
+    "copy_price": 0.381,
+    "staked": 14726,
+    "profit": -223.59,
+    "return_pct": -1.52,
     "range90": [
-     -4.44,
-     7.66
+     -9.28,
+     6.72
+    ],
+    "days_up": 7,
+    "days": 21,
+    "exit_return_pct": 1.5,
+    "exit_range90": [
+     -4.3,
+     8.01
     ]
    },
    "copy_120s": {
-    "signals": 6565,
-    "copied": 943,
-    "win_rate": 89.7,
-    "leader_price": 0.861,
-    "copy_price": 0.886,
-    "profit": 240.85,
-    "return_pct": 2.55,
+    "signals": 16631,
+    "copied": 1922,
+    "win_rate": 38.6,
+    "leader_price": 0.397,
+    "copy_price": 0.377,
+    "staked": 14080,
+    "profit": -283.97,
+    "return_pct": -2.02,
     "range90": [
-     -4.6,
-     10.8
+     -9.88,
+     8.09
+    ],
+    "days_up": 7,
+    "days": 21,
+    "exit_return_pct": 1.4,
+    "exit_range90": [
+     -5.04,
+     8.43
     ]
    },
    "copy_600s": {
-    "signals": 6565,
-    "copied": 850,
-    "win_rate": 89.8,
-    "leader_price": 0.86,
-    "copy_price": 0.885,
-    "profit": 233.53,
-    "return_pct": 2.75,
+    "signals": 16631,
+    "copied": 1769,
+    "win_rate": 37.1,
+    "leader_price": 0.393,
+    "copy_price": 0.367,
+    "staked": 12898,
+    "profit": -593.92,
+    "return_pct": -4.6,
     "range90": [
-     -4.38,
-     11.52
+     -12.13,
+     3.47
+    ],
+    "days_up": 5,
+    "days": 21,
+    "exit_return_pct": 0.08,
+    "exit_range90": [
+     -6.22,
+     7.32
     ]
    },
-   "copy_120s_before_day": {
-    "signals": 324,
-    "copied": 33,
-    "win_rate": 90.9,
-    "leader_price": 0.86,
-    "copy_price": 0.875,
-    "profit": 6.43,
-    "return_pct": 1.95,
+   "copy_120s_one_bet_per_side": {
+    "signals": 1663,
+    "copied": 1663,
+    "win_rate": 38.9,
+    "leader_price": 0.4,
+    "copy_price": 0.382,
+    "staked": 11958,
+    "profit": -89.75,
+    "return_pct": -0.75,
     "range90": [
-     -4.36,
-     12.8
+     -8.55,
+     7.87
+    ],
+    "days_up": 6,
+    "days": 21,
+    "exit_return_pct": 2.67,
+    "exit_range90": [
+     -4.51,
+     10.9
+    ]
+   }
+  },
+  "recent->prior by profit": {
+   "chosen": 20,
+   "still_trading": 19,
+   "still_profitable": 16,
+   "own_roi_after_pct": 1.55,
+   "copy_30s": {
+    "signals": 30697,
+    "copied": 7672,
+    "win_rate": 46.6,
+    "leader_price": 0.459,
+    "copy_price": 0.451,
+    "staked": 57177,
+    "profit": 193.08,
+    "return_pct": 0.34,
+    "range90": [
+     -2.96,
+     3.35
+    ],
+    "days_up": 10,
+    "days": 21,
+    "exit_return_pct": 0.95,
+    "exit_range90": [
+     -2.25,
+     4.19
+    ]
+   },
+   "copy_120s": {
+    "signals": 30697,
+    "copied": 7291,
+    "win_rate": 46.1,
+    "leader_price": 0.457,
+    "copy_price": 0.448,
+    "staked": 54495,
+    "profit": -181.55,
+    "return_pct": -0.33,
+    "range90": [
+     -3.53,
+     2.85
+    ],
+    "days_up": 11,
+    "days": 21,
+    "exit_return_pct": 0.49,
+    "exit_range90": [
+     -2.77,
+     3.71
+    ]
+   },
+   "copy_600s": {
+    "signals": 30697,
+    "copied": 6712,
+    "win_rate": 45.9,
+    "leader_price": 0.459,
+    "copy_price": 0.446,
+    "staked": 50071,
+    "profit": -343.68,
+    "return_pct": -0.69,
+    "range90": [
+     -3.15,
+     1.87
+    ],
+    "days_up": 12,
+    "days": 21,
+    "exit_return_pct": 0.57,
+    "exit_range90": [
+     -2.26,
+     3.36
+    ]
+   },
+   "copy_120s_one_bet_per_side": {
+    "signals": 4456,
+    "copied": 4456,
+    "win_rate": 47.4,
+    "leader_price": 0.473,
+    "copy_price": 0.466,
+    "staked": 32571,
+    "profit": -412.86,
+    "return_pct": -1.27,
+    "range90": [
+     -4.08,
+     1.69
+    ],
+    "days_up": 11,
+    "days": 21,
+    "exit_return_pct": -0.51,
+    "exit_range90": [
+     -3.21,
+     2.25
+    ]
+   }
+  },
+  "recent->prior by win rate": {
+   "chosen": 20,
+   "still_trading": 18,
+   "still_profitable": 13,
+   "own_roi_after_pct": 4.15,
+   "copy_30s": {
+    "signals": 2894,
+    "copied": 87,
+    "win_rate": 73.6,
+    "leader_price": 0.698,
+    "copy_price": 0.686,
+    "staked": 754,
+    "profit": 184.67,
+    "return_pct": 24.48,
+    "range90": [
+     5.37,
+     54.71
+    ],
+    "days_up": 18,
+    "days": 20,
+    "exit_return_pct": 16.55,
+    "exit_range90": [
+     6.05,
+     29.49
+    ]
+   },
+   "copy_120s": {
+    "signals": 2894,
+    "copied": 80,
+    "win_rate": 71.2,
+    "leader_price": 0.678,
+    "copy_price": 0.664,
+    "staked": 689,
+    "profit": 179.37,
+    "return_pct": 26.04,
+    "range90": [
+     5.13,
+     60.01
+    ],
+    "days_up": 17,
+    "days": 19,
+    "exit_return_pct": 14.29,
+    "exit_range90": [
+     3.1,
+     27.92
+    ]
+   },
+   "copy_600s": {
+    "signals": 2894,
+    "copied": 68,
+    "win_rate": 64.7,
+    "leader_price": 0.642,
+    "copy_price": 0.626,
+    "staked": 588,
+    "profit": 123.05,
+    "return_pct": 20.94,
+    "range90": [
+     -6.49,
+     62.11
+    ],
+    "days_up": 15,
+    "days": 18,
+    "exit_return_pct": 8.44,
+    "exit_range90": [
+     -7.99,
+     27.05
+    ]
+   },
+   "copy_120s_one_bet_per_side": {
+    "signals": 77,
+    "copied": 77,
+    "win_rate": 70.1,
+    "leader_price": 0.677,
+    "copy_price": 0.663,
+    "staked": 664,
+    "profit": 163.77,
+    "return_pct": 24.66,
+    "range90": [
+     3.17,
+     59.71
+    ],
+    "days_up": 17,
+    "days": 19,
+    "exit_return_pct": 13.0,
+    "exit_range90": [
+     1.42,
+     26.56
+    ]
+   }
+  },
+  "recent->prior by copied profit": {
+   "chosen": 20,
+   "still_trading": 17,
+   "still_profitable": 12,
+   "own_roi_after_pct": 2.24,
+   "copy_30s": {
+    "signals": 12056,
+    "copied": 5098,
+    "win_rate": 45.0,
+    "leader_price": 0.437,
+    "copy_price": 0.416,
+    "staked": 38165,
+    "profit": 1618.28,
+    "return_pct": 4.24,
+    "range90": [
+     0.25,
+     8.05
+    ],
+    "days_up": 13,
+    "days": 21,
+    "exit_return_pct": 3.57,
+    "exit_range90": [
+     0.06,
+     7.12
+    ]
+   },
+   "copy_120s": {
+    "signals": 12056,
+    "copied": 4890,
+    "win_rate": 44.4,
+    "leader_price": 0.435,
+    "copy_price": 0.411,
+    "staked": 36830,
+    "profit": 1640.73,
+    "return_pct": 4.45,
+    "range90": [
+     0.8,
+     8.25
+    ],
+    "days_up": 14,
+    "days": 21,
+    "exit_return_pct": 3.89,
+    "exit_range90": [
+     0.45,
+     7.33
+    ]
+   },
+   "copy_600s": {
+    "signals": 12056,
+    "copied": 4569,
+    "win_rate": 43.6,
+    "leader_price": 0.435,
+    "copy_price": 0.405,
+    "staked": 34517,
+    "profit": 1364.6,
+    "return_pct": 3.95,
+    "range90": [
+     0.02,
+     7.82
+    ],
+    "days_up": 12,
+    "days": 21,
+    "exit_return_pct": 3.76,
+    "exit_range90": [
+     0.12,
+     7.57
+    ]
+   },
+   "copy_120s_one_bet_per_side": {
+    "signals": 3294,
+    "copied": 3294,
+    "win_rate": 44.9,
+    "leader_price": 0.439,
+    "copy_price": 0.42,
+    "staked": 24225,
+    "profit": 966.32,
+    "return_pct": 3.99,
+    "range90": [
+     0.63,
+     7.27
+    ],
+    "days_up": 15,
+    "days": 21,
+    "exit_return_pct": 3.71,
+    "exit_range90": [
+     0.64,
+     6.61
+    ]
+   }
+  },
+  "recent->prior by copied return": {
+   "chosen": 20,
+   "still_trading": 18,
+   "still_profitable": 10,
+   "own_roi_after_pct": 0.48,
+   "copy_30s": {
+    "signals": 4306,
+    "copied": 1528,
+    "win_rate": 37.8,
+    "leader_price": 0.376,
+    "copy_price": 0.356,
+    "staked": 11327,
+    "profit": 654.24,
+    "return_pct": 5.78,
+    "range90": [
+     -5.55,
+     17.04
+    ],
+    "days_up": 10,
+    "days": 21,
+    "exit_return_pct": 7.09,
+    "exit_range90": [
+     -3.78,
+     18.5
+    ]
+   },
+   "copy_120s": {
+    "signals": 4306,
+    "copied": 1451,
+    "win_rate": 37.1,
+    "leader_price": 0.374,
+    "copy_price": 0.35,
+    "staked": 10793,
+    "profit": 681.73,
+    "return_pct": 6.32,
+    "range90": [
+     -5.0,
+     18.87
+    ],
+    "days_up": 8,
+    "days": 21,
+    "exit_return_pct": 7.03,
+    "exit_range90": [
+     -3.84,
+     18.7
+    ]
+   },
+   "copy_600s": {
+    "signals": 4306,
+    "copied": 1312,
+    "win_rate": 37.7,
+    "leader_price": 0.376,
+    "copy_price": 0.346,
+    "staked": 9752,
+    "profit": 982.52,
+    "return_pct": 10.08,
+    "range90": [
+     -2.12,
+     23.39
+    ],
+    "days_up": 9,
+    "days": 21,
+    "exit_return_pct": 10.86,
+    "exit_range90": [
+     -1.66,
+     24.37
+    ]
+   },
+   "copy_120s_one_bet_per_side": {
+    "signals": 1273,
+    "copied": 1273,
+    "win_rate": 37.5,
+    "leader_price": 0.381,
+    "copy_price": 0.359,
+    "staked": 9383,
+    "profit": 428.75,
+    "return_pct": 4.57,
+    "range90": [
+     -7.74,
+     17.85
+    ],
+    "days_up": 8,
+    "days": 21,
+    "exit_return_pct": 4.44,
+    "exit_range90": [
+     -7.22,
+     16.85
+    ]
+   }
+  },
+  "recent->prior by consistency and copied well": {
+   "chosen": 20,
+   "still_trading": 17,
+   "still_profitable": 14,
+   "own_roi_after_pct": 2.39,
+   "copy_30s": {
+    "signals": 11335,
+    "copied": 3814,
+    "win_rate": 52.9,
+    "leader_price": 0.53,
+    "copy_price": 0.51,
+    "staked": 30400,
+    "profit": 177.93,
+    "return_pct": 0.59,
+    "range90": [
+     -4.53,
+     5.92
+    ],
+    "days_up": 10,
+    "days": 21,
+    "exit_return_pct": 1.8,
+    "exit_range90": [
+     -2.6,
+     6.33
+    ]
+   },
+   "copy_120s": {
+    "signals": 11335,
+    "copied": 3594,
+    "win_rate": 51.9,
+    "leader_price": 0.526,
+    "copy_price": 0.503,
+    "staked": 28696,
+    "profit": -18.77,
+    "return_pct": -0.07,
+    "range90": [
+     -5.6,
+     5.1
+    ],
+    "days_up": 10,
+    "days": 21,
+    "exit_return_pct": 0.98,
+    "exit_range90": [
+     -3.4,
+     5.09
+    ]
+   },
+   "copy_600s": {
+    "signals": 11335,
+    "copied": 3298,
+    "win_rate": 51.5,
+    "leader_price": 0.527,
+    "copy_price": 0.498,
+    "staked": 26191,
+    "profit": -118.32,
+    "return_pct": -0.45,
+    "range90": [
+     -6.29,
+     5.41
+    ],
+    "days_up": 8,
+    "days": 21,
+    "exit_return_pct": 1.87,
+    "exit_range90": [
+     -2.89,
+     6.83
+    ]
+   },
+   "copy_120s_one_bet_per_side": {
+    "signals": 2809,
+    "copied": 2809,
+    "win_rate": 52.7,
+    "leader_price": 0.532,
+    "copy_price": 0.512,
+    "staked": 22139,
+    "profit": 131.01,
+    "return_pct": 0.59,
+    "range90": [
+     -4.16,
+     5.21
+    ],
+    "days_up": 9,
+    "days": 21,
+    "exit_return_pct": 1.6,
+    "exit_range90": [
+     -2.24,
+     5.96
     ]
    }
   }
+ },
+ "cities": {
+  "pairs_in_both": 5759,
+  "good_prior": 763,
+  "good_recent": 628,
+  "good_both": 207,
+  "expected_if_unrelated": 83.2
  }
 }
