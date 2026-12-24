@@ -7,8 +7,9 @@ Taker fills pay the weather fee; maker rebates are left out.
 Two windows: `recent` (the newest 21 days) and `prior` (the 21 before). Leaders are chosen on one window only and
 judged on the other, so luck in the choosing window cannot help them.
 
-The copier sees a leader's fill, waits `delay` seconds, then pays the price of the next taker buy of the same
-token within an hour (a real ask someone paid), plus fee. $10 per leader, bracket and side, held to settlement.
+The copier sees a leader's first bet on a bracket, waits `delay` seconds, then fills $10 from the taker buys that
+follow within an hour (asks someone really paid, up to their size), plus fee. It skips prices outside 5-95c and never
+pays more than 3c above the leader.
 """
 import json, os, sys
 import numpy as np, pandas as pd
@@ -80,93 +81,148 @@ def picks(t, b):
     return y.merge(won, on=["city", "date", "bracket"], how="left")
 
 KEYS = ["city", "date", "bracket", "outcome"]
+LO, HI, CHASE = 0.05, 0.95, 0.03  # copy only 5-95c fills, and never pay more than 3c above the leader
 
-def ask_book(t):
-    """Taker buys per token in time order: (times, prices, wallets)."""
-    a = t[(t.side == "BUY") & t.taker].sort_values("ts")
-    a = a.assign(w=a.wallet.astype(str))
-    return {k: (g.ts.values, g.price.values, g.w.values) for k, g in a.groupby(KEYS, observed=True)}
+def tape(t, side):
+    """Taker fills of one side per token in time order: real asks someone paid (BUY) or bids someone hit (SELL)."""
+    a = t[(t.side == side) & t.taker].sort_values("ts")
+    return {k: (g.ts.values, g.price.values, g["size"].values, g.wallet.astype(str).values) for k, g in a.groupby(KEYS, observed=True)}
 
-def first_buys(t):
-    """Each wallet's first buy of each token, indexed by window and wallet. Copies are buys only."""
-    f = t[t.side == "BUY"].sort_values("ts").drop_duplicates(["wallet", *KEYS])
-    f = f[["window", "wallet", *KEYS, "ts", "price", "won", "hour"]].astype({"wallet": str})
-    return f.set_index(["window", "wallet"]).sort_index(kind="stable")
+def entries(t, wallets):
+    """Each wallet's first bet per bracket, with the time it gave up half of its position (inf if it never did)."""
+    x = t[t.wallet.isin(wallets)]
+    x = x.assign(g=x.groupby(["wallet", "city", "date", "bracket"], observed=True).ngroup()).sort_values(["g", "ts"], kind="stable")
+    x = x[["g", "window", "wallet", *KEYS, "ts", "price", "won", "hour", "yes"]].reset_index(drop=True)
+    start = np.nonzero(np.r_[True, np.diff(x.g.values) != 0])[0]; end = np.r_[start[1:], len(x)]
+    yes, ts = x.yes.values, x.ts.values
+    side, gone = np.sign(yes[start]), np.full(len(start), np.inf)
+    for n, (a, z) in enumerate(zip(start, end)):
+        if z - a == 1: continue
+        net = np.cumsum(yes[a:z]) * side[n]
+        low = net <= 0.5 * np.maximum.accumulate(net)
+        if low.any(): gone[n] = ts[a + low.argmax()]
+    e = x.iloc[start].drop(columns=["g", "yes"]).reset_index(drop=True)
+    o = np.where(side > 0, "YES", "NO"); same = e.outcome.astype(str).values == o
+    e["price"] = np.where(same, e.price, 1 - e.price); e["won"] = np.where(same, e.won, 1 - e.won)
+    e["outcome"] = o; e["exit_ts"] = gone
+    for c in ("wallet", "city", "date", "bracket"): e[c] = e[c].astype(str)
+    return e
 
-def copy_sim(first, a, leaders, window, delay, max_hour=None):
-    """Each leader's first buy of a token, copied at the next taker buy of that token after the delay."""
-    leaders = set(leaders)
-    have = [(window, w) for w in leaders if (window, w) in first.index]
-    lead = first.loc[have].reset_index() if have else first.iloc[:0].reset_index()
-    if max_hour is not None: lead = lead[lead.hour < max_hour]
-    out = []
-    for r in lead.itertuples():
-        h = a.get((r.city, r.date, r.bracket, r.outcome))
-        if h is None: continue
-        i = np.searchsorted(h[0], r.ts + delay)
-        while i < len(h[0]) and h[2][i] in leaders: i += 1  # the leaders' own buys are not our fills
-        if i >= len(h[0]) or h[0][i] > r.ts + delay + 3600: continue
-        p = h[1][i]
-        if p >= 0.995: continue
-        sh = STAKE / p
-        out.append((r.wallet, str(r.date), str(r.city), r.price, p, r.won, sh * (r.won - p) - sh * FEE * p * (1 - p)))
-    return pd.DataFrame(out, columns=["wallet", "date", "city", "leader_price", "copy_price", "won", "pnl"]), len(lead)
+def walk(book, ts, me, limit, want, spend):
+    """Fill from the trades that follow `ts` within an hour, skipping the leader's own. Returns (shares, dollars)."""
+    if book is None: return 0.0, 0.0
+    T, P, Z, W = book; i = np.searchsorted(T, ts); sh = usd = 0.0
+    while i < len(T) and T[i] <= ts + 3600:
+        if W[i] != me and limit(P[i]):
+            q = min(Z[i], (want - usd) / P[i] if spend else want - sh)
+            sh += q; usd += q * P[i]
+            if (want - usd if spend else want - sh) < 1e-6: break
+        i += 1
+    return sh, usd
 
-def sim_row(c, n):
+def copies(e, asks, bids, delay):
+    """Copy every entry with $10, then hold to settlement (`pnl`) or sell when the leader has sold half (`pnl_exit`)."""
+    rows = []
+    for r in e.itertuples():
+        k = (r.city, r.date, r.bracket, r.outcome)
+        cap = min(HI, r.price + CHASE)
+        sh, usd = walk(asks.get(k), r.ts + delay, r.wallet, lambda p: LO <= p <= cap, STAKE, True) if LO <= r.price <= HI else (0, 0)
+        if usd < 1: rows.append((0.0, np.nan, np.nan, np.nan)); continue
+        p = usd / sh; cost = usd + sh * FEE * p * (1 - p); hold = sh * r.won - cost; ex = hold
+        if np.isfinite(r.exit_ts):
+            q, got = walk(bids.get(k), max(r.exit_ts, r.ts) + delay, r.wallet, lambda p: True, sh, False)
+            if q > 0: ex = got - q * FEE * (got / q) * (1 - got / q) + (sh - q) * r.won - cost
+        rows.append((usd, p, hold, ex))
+    return e.assign(**dict(zip(("usd", "copy_price", "pnl", "pnl_exit"), map(list, zip(*rows)))))
+
+def sim_row(c):
+    n, c = len(c), c[c.usd > 0]
     if not len(c): return {"signals": n, "copied": 0}
-    d = c.groupby("date").pnl.agg(["sum", "size"])
-    return {"signals": n, "copied": len(c), "win_rate": round(100 * c.won.mean(), 1), "leader_price": round(c.leader_price.mean(), 3),
-            "copy_price": round(c.copy_price.mean(), 3), "profit": round(c.pnl.sum(), 2),
-            "return_pct": round(100 * c.pnl.sum() / (STAKE * len(c)), 2), "range90": boot(d["sum"].values, STAKE * d["size"].values)}
+    d = c.groupby("date", observed=True)[["usd", "pnl", "pnl_exit"]].sum()
+    return {"signals": n, "copied": len(c), "win_rate": round(100 * c.won.mean(), 1), "leader_price": round(c.price.mean(), 3),
+            "copy_price": round(c.copy_price.mean(), 3), "staked": round(c.usd.sum()), "profit": round(c.pnl.sum(), 2),
+            "return_pct": round(100 * c.pnl.sum() / c.usd.sum(), 2), "range90": boot(d.pnl.values, d.usd.values),
+            "days_up": int((d.pnl > 0).sum()), "days": len(d), "exit_return_pct": round(100 * c.pnl_exit.sum() / c.usd.sum(), 2),
+            "exit_range90": boot(d.pnl_exit.values, d.usd.values)}
 
 def main():
     t, dates = load()
-    b, book, first = bets(t), ask_book(t), first_buys(t)
+    b = bets(t)
     s = score(t, b)
     p = picks(t, b)
     pk = p.groupby(["window", "wallet"], observed=True).won.agg(pick_rate="mean", pick_days="size").reset_index()
-    s = s.merge(pk, on=["window", "wallet"], how="left")
-    names = t.drop_duplicates("wallet").set_index("wallet").name.astype(str)
+    s = s.merge(pk, on=["window", "wallet"], how="left"); s["wallet"] = s.wallet.astype(str)
+    # win rate the prices paid already implied, for a fair reading of the real one
+    q = t[t.side == "BUY"]; q = q.assign(pw=q.price * q["size"], ww=q.won * q["size"]).groupby(["window", "wallet"], observed=True)[["pw", "ww", "size"]].sum()
+    q = pd.DataFrame({"avg_buy_price": q.pw / q["size"], "shares_won": q.ww / q["size"]}).reset_index(); q["wallet"] = q.wallet.astype(str)
+    s = s.merge(q, on=["window", "wallet"], how="left")
+    names = t.drop_duplicates("wallet").assign(wallet=lambda d: d.wallet.astype(str)).set_index("wallet").name.astype(str)
     s["name"] = s.wallet.map(names)
     os.makedirs("data/traders", exist_ok=True)
     rep = {"dates": [dates[0], dates[-1]], "recent_from": dates[-WINDOW], "fills": len(t), "wallets": int(t.wallet.nunique()),
-           "volume_taker": round(float(t[t.taker].eval("size * price").sum())), "fee_rate": FEE}
+           "volume_taker": round(float((t["size"] * t.price)[t.taker].sum())), "fee_rate": FEE}
+    s["active"] = (s.city_days >= 20) & (s.days >= 10)
+    # "real" traders risk enough to matter and are not just collecting the last cent of decided markets
+    s["real"] = s.active & (s.risk >= 500) & (s.roi.abs() >= 0.005)
     for w, g in s.groupby("window"):
-        act = g[(g.city_days >= 20) & (g.days >= 10)]
-        rep[w] = {"wallets": len(g), "profitable_share": round(float((g.pnl > 0).mean()), 3), "active": len(act),
-                  "active_profitable": round(float((act.pnl > 0).mean()), 3), "active_t_over_3": int((act.t > 3).sum()),
-                  "median_days_won_active": round(float(act.days_won.median()), 3)}
-    # does being good in one window carry over to the other?
-    act = s[(s.city_days >= 20) & (s.days >= 10)]
-    pv = act.pivot(index="wallet", columns="window", values=["t", "roi", "pnl"]).dropna()
-    rep["carry_over"] = {"wallets_active_in_both": len(pv), "rank_corr_t": round(float(pv["t"].corr(method="spearman").iloc[0, 1]), 3),
-                         "rank_corr_roi": round(float(pv["roi"].corr(method="spearman").iloc[0, 1]), 3)}
+        a, z = g[g.active], g[g.real]
+        rep[w] = {"wallets": len(g), "profitable_share": round(float((g.pnl > 0).mean()), 3), "active": len(a),
+                  "active_profitable": round(float((a.pnl > 0).mean()), 3), "active_won_90pct_of_city_days": int((a.city_days_won >= .9).sum()),
+                  "of_those_roi_under_half_pct": int(((a.city_days_won >= .9) & (a.roi < .005)).sum()), "real": len(z), "real_profitable": round(float((z.pnl > 0).mean()), 3)}
+    act = s[s.active].set_index("wallet")
+    both = act[act.window == "prior"].join(act[act.window == "recent"], lsuffix="_a", rsuffix="_b", how="inner")
+    rep["carry_over"] = {"active_in_both": len(both), "rank_corr_t": round(float(both.t_a.rank().corr(both.t_b.rank())), 3),
+                         "rank_corr_roi": round(float(both.roi_a.rank().corr(both.roi_b.rank())), 3),
+                         "profitable_a": round(float((both.pnl_a > 0).mean()), 3), "profitable_b": round(float((both.pnl_b > 0).mean()), 3),
+                         "profitable_in_both": int(((both.pnl_a > 0) & (both.pnl_b > 0)).sum())}
+    # copy every active wallet, then ask whether wallets that copied well in one window do so in the other
+    who = set(s[s.active].wallet)
+    e = entries(t, who); asks, bids = tape(t, "BUY"), tape(t, "SELL")
+    C = {d: copies(e, asks, bids, d) for d in DELAYS}
+    each = pd.DataFrame([{"window": w, "wallet": a, **sim_row(g)} for (w, a), g in C[120].groupby(["window", "wallet"])])
+    each["name"] = each.wallet.map(names)
+    each.to_csv("data/traders/copy_each.csv", index=False)
+    m = s.merge(each[["window", "wallet", "copied", "return_pct", "exit_return_pct", "profit", "days_up", "days"]]
+                .rename(columns={"days": "copy_days", "profit": "copy_profit"}), on=["window", "wallet"], how="left")
+    ok = each[each.copied >= 30].pivot(index="wallet", columns="window", values="return_pct").dropna()
+    rep["copy_carry_over"] = {"wallets": len(ok), "rank_corr": round(float(ok.prior.rank().corr(ok.recent.rank())), 3)}
+    rep["copy_everyone"] = {f"{w}_{d}s": sim_row(C[d][C[d].window == w]) for w in ("prior", "recent") for d in DELAYS}
     sel = {}
     for a, z in (("prior", "recent"), ("recent", "prior")):
-        good = act[(act.window == a) & (act.pnl > 200) & (act.t > 0)]
-        for rule, col in (("t", "t"), ("profit", "pnl"), ("win_rate", "city_days_won")):
-            top = list(good.sort_values(col, ascending=False).wallet[:20])
-            after = s[(s.window == z) & s.wallet.isin(top)]
+        g = m[(m.window == a) & m.real & (m.pnl > 0)]; h = g[(g.copied >= 30) & (g.return_pct > 0)]
+        rules = {"consistency": g.sort_values("t"), "profit": g.sort_values("pnl"), "win rate": g.sort_values("city_days_won"),
+                 "copied profit": h.sort_values("copy_profit"), "copied return": h.sort_values("return_pct"),
+                 "consistency and copied well": h[h.t > 2].sort_values("t")}
+        for rule, o in rules.items():
+            top = set(o.wallet[-20:]); after = s[(s.window == z) & s.wallet.isin(top)]
             r = {"chosen": len(top), "still_trading": len(after), "still_profitable": int((after.pnl > 0).sum()),
-                 "profit_after": round(float(after.pnl.sum())), "roi_after_pct": round(100 * float(after.pnl.sum() / max(after.risk.sum(), 1)), 2)}
-            for d in DELAYS: r[f"copy_{d}s"] = sim_row(*copy_sim(first, book, top, z, d))
-            r["copy_120s_before_day"] = sim_row(*copy_sim(first, book, top, z, 120, 0))
-            sel[f"{a}->{z} top 20 by {rule}"] = r
+                 "own_roi_after_pct": round(100 * float(after.pnl.sum() / max(after.risk.sum(), 1)), 2)}
+            for d in DELAYS:
+                c = C[d][(C[d].window == z) & C[d].wallet.isin(top)]
+                r[f"copy_{d}s"] = sim_row(c)
+            # several leaders on the same side of one bracket count as one bet
+            c = C[120][(C[120].window == z) & C[120].wallet.isin(top)].sort_values("ts")
+            r["copy_120s_one_bet_per_side"] = sim_row(c[c.usd > 0].drop_duplicates(KEYS))
+            sel[f"{a}->{z} by {rule}"] = r
     rep["copy_test"] = sel
-    top = act[act.window == "recent"].sort_values("t", ascending=False)[:150]
-    keep = set(top.wallet) | set(act.sort_values("pnl", ascending=False).wallet[:150])
-    s[s.wallet.isin(keep)].round(4).to_csv("data/traders/wallets.csv", index=False)
-    sc = score(t[t.wallet.isin(keep)], b[b.wallet.isin(keep)], by=("wallet", "city"))
-    pc = p[p.wallet.isin(keep)].groupby(["window", "wallet", "city"], observed=True).won.agg(pick_rate="mean", pick_days="size").reset_index()
-    sc = sc.merge(pc, on=["window", "wallet", "city"], how="left"); sc["name"] = sc.wallet.map(names)
-    sc[sc.city_days >= 8].round(4).to_csv("data/traders/wallet_cities.csv", index=False)
-    # copy each wallet on its own, one row per wallet and window
-    rows = []
-    for w in keep:
-        for win in ("prior", "recent"):
-            c, n = copy_sim(first, book, [w], win, 120)
-            if len(c): rows.append({"wallet": w, "window": win, **sim_row(c, n)})
-    pd.DataFrame(rows).to_csv("data/traders/copy_each.csv", index=False)
+    # cities: wallets good in the same city in both windows, against how many luck alone would leave
+    sc = score(t[t.wallet.isin(who)], b[b.wallet.isin(who)], by=("wallet", "city")); sc["wallet"] = sc.wallet.astype(str)
+    pc = p[p.wallet.isin(who)].groupby(["window", "wallet", "city"], observed=True).won.agg(pick_rate="mean", pick_days="size").reset_index()
+    pc["wallet"] = pc.wallet.astype(str); sc = sc.merge(pc, on=["window", "wallet", "city"], how="left"); sc["name"] = sc.wallet.map(names)
+    k = sc[(sc.city_days >= 10) & (sc.risk >= 50)].copy(); k["good"] = (k.city_days_won >= .7) & (k.roi >= .02)
+    k = k.set_index(["wallet", "city"])
+    kk = k[k.window == "prior"].join(k[k.window == "recent"], lsuffix="_prior", rsuffix="_recent", how="inner")
+    good = kk[kk.good_prior & kk.good_recent]
+    rep["cities"] = {"pairs_in_both": len(kk), "good_prior": int(kk.good_prior.sum()), "good_recent": int(kk.good_recent.sum()),
+                     "good_both": len(good), "expected_if_unrelated": round(len(kk) * kk.good_prior.mean() * kk.good_recent.mean(), 1)}
+    c = C[120][C[120].usd > 0].groupby(["window", "wallet", "city"]).agg(copied=("usd", "size"), usd=("usd", "sum"), pnl=("pnl", "sum")).reset_index()
+    c["return_pct"] = 100 * c.pnl / c.usd
+    cc = c.pivot(index=["wallet", "city"], columns="window", values=["copied", "return_pct"]); cc.columns = [f"copy_{x}_{y}" for x, y in cc.columns]
+    good = good.reset_index(); good["city"] = good.city.astype(str)
+    good.merge(cc.reset_index(), on=["wallet", "city"], how="left").round(4).to_csv("data/traders/city_specialists.csv", index=False)
+    keep = m[m.real | (m.t > 3)].wallet.unique()
+    m[m.wallet.isin(keep)].round(4).to_csv("data/traders/wallets.csv", index=False)
+    if os.path.exists("data/traders/wallet_cities.csv"): os.remove("data/traders/wallet_cities.csv")
     json.dump(rep, open("data/traders/report.json", "w"), indent=1)
     print(json.dumps(rep, indent=1))
 
