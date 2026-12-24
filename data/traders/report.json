@@ -1,0 +1,388 @@
+{
+ "dates": [
+  "2026-11-11",
+  "2026-12-22"
+ ],
+ "recent_from": "2026-12-02",
+ "fills": 5232437,
+ "wallets": 11937,
+ "volume_taker": 32776721,
+ "fee_rate": 0.05,
+ "prior": {
+  "wallets": 8836,
+  "profitable_share": 0.469,
+  "active": 1796,
+  "active_profitable": 0.425,
+  "active_t_over_3": 132,
+  "median_days_won_active": 0.542
+ },
+ "recent": {
+  "wallets": 8056,
+  "profitable_share": 0.467,
+  "active": 1617,
+  "active_profitable": 0.413,
+  "active_t_over_3": 97,
+  "median_days_won_active": 0.533
+ },
+ "carry_over": {
+  "wallets_active_in_both": 1036,
+  "rank_corr_t": 0.344,
+  "rank_corr_roi": 0.217
+ },
+ "copy_test": {
+  "prior->recent top 20 by t": {
+   "chosen": 20,
+   "still_trading": 19,
+   "still_profitable": 16,
+   "profit_after": 6028,
+   "roi_after_pct": 0.52,
+   "copy_30s": {
+    "signals": 6406,
+    "copied": 2555,
+    "win_rate": 43.6,
+    "leader_price": 0.393,
+    "copy_price": 0.422,
+    "profit": 9485.32,
+    "return_pct": 37.12,
+    "range90": [
+     11.99,
+     74.24
+    ]
+   },
+   "copy_120s": {
+    "signals": 6406,
+    "copied": 2481,
+    "win_rate": 43.0,
+    "leader_price": 0.387,
+    "copy_price": 0.415,
+    "profit": 9168.72,
+    "return_pct": 36.96,
+    "range90": [
+     10.73,
+     75.95
+    ]
+   },
+   "copy_600s": {
+    "signals": 6406,
+    "copied": 2309,
+    "win_rate": 42.7,
+    "leader_price": 0.386,
+    "copy_price": 0.414,
+    "profit": 2035.68,
+    "return_pct": 8.82,
+    "range90": [
+     -2.49,
+     20.46
+    ]
+   },
+   "copy_120s_before_day": {
+    "signals": 916,
+    "copied": 488,
+    "win_rate": 33.2,
+    "leader_price": 0.273,
+    "copy_price": 0.293,
+    "profit": 1642.23,
+    "return_pct": 33.65,
+    "range90": [
+     -1.43,
+     75.56
+    ]
+   }
+  },
+  "prior->recent top 20 by profit": {
+   "chosen": 20,
+   "still_trading": 18,
+   "still_profitable": 13,
+   "profit_after": 24529,
+   "roi_after_pct": 1.11,
+   "copy_30s": {
+    "signals": 34713,
+    "copied": 16185,
+    "win_rate": 53.3,
+    "leader_price": 0.499,
+    "copy_price": 0.524,
+    "profit": 5895.29,
+    "return_pct": 3.64,
+    "range90": [
+     0.61,
+     7.09
+    ]
+   },
+   "copy_120s": {
+    "signals": 34713,
+    "copied": 15661,
+    "win_rate": 53.2,
+    "leader_price": 0.498,
+    "copy_price": 0.523,
+    "profit": 12728.59,
+    "return_pct": 8.13,
+    "range90": [
+     0.14,
+     20.08
+    ]
+   },
+   "copy_600s": {
+    "signals": 34713,
+    "copied": 14694,
+    "win_rate": 53.5,
+    "leader_price": 0.5,
+    "copy_price": 0.526,
+    "profit": 8669.45,
+    "return_pct": 5.9,
+    "range90": [
+     0.5,
+     12.5
+    ]
+   },
+   "copy_120s_before_day": {
+    "signals": 26362,
+    "copied": 9706,
+    "win_rate": 53.9,
+    "leader_price": 0.508,
+    "copy_price": 0.53,
+    "profit": -83.06,
+    "return_pct": -0.09,
+    "range90": [
+     -2.33,
+     2.15
+    ]
+   }
+  },
+  "prior->recent top 20 by win_rate": {
+   "chosen": 20,
+   "still_trading": 20,
+   "still_profitable": 16,
+   "profit_after": 8073,
+   "roi_after_pct": 0.76,
+   "copy_30s": {
+    "signals": 4612,
+    "copied": 411,
+    "win_rate": 94.4,
+    "leader_price": 0.921,
+    "copy_price": 0.948,
+    "profit": 2035.12,
+    "return_pct": 49.52,
+    "range90": [
+     -2.54,
+     141.21
+    ]
+   },
+   "copy_120s": {
+    "signals": 4612,
+    "copied": 335,
+    "win_rate": 92.8,
+    "leader_price": 0.913,
+    "copy_price": 0.937,
+    "profit": 2014.04,
+    "return_pct": 60.12,
+    "range90": [
+     -4.73,
+     177.41
+    ]
+   },
+   "copy_600s": {
+    "signals": 4612,
+    "copied": 286,
+    "win_rate": 90.6,
+    "leader_price": 0.91,
+    "copy_price": 0.911,
+    "profit": 684.98,
+    "return_pct": 23.95,
+    "range90": [
+     -7.03,
+     78.79
+    ]
+   },
+   "copy_120s_before_day": {
+    "signals": 593,
+    "copied": 63,
+    "win_rate": 96.8,
+    "leader_price": 0.966,
+    "copy_price": 0.963,
+    "profit": -4.1,
+    "return_pct": -0.65,
+    "range90": [
+     -4.4,
+     3.01
+    ]
+   }
+  },
+  "recent->prior top 20 by t": {
+   "chosen": 20,
+   "still_trading": 19,
+   "still_profitable": 18,
+   "profit_after": 17585,
+   "roi_after_pct": 1.14,
+   "copy_30s": {
+    "signals": 28639,
+    "copied": 12438,
+    "win_rate": 50.1,
+    "leader_price": 0.474,
+    "copy_price": 0.502,
+    "profit": -5072.22,
+    "return_pct": -4.08,
+    "range90": [
+     -9.63,
+     1.48
+    ]
+   },
+   "copy_120s": {
+    "signals": 28639,
+    "copied": 12198,
+    "win_rate": 50.3,
+    "leader_price": 0.475,
+    "copy_price": 0.504,
+    "profit": -4480.99,
+    "return_pct": -3.67,
+    "range90": [
+     -9.2,
+     1.81
+    ]
+   },
+   "copy_600s": {
+    "signals": 28639,
+    "copied": 11690,
+    "win_rate": 50.1,
+    "leader_price": 0.474,
+    "copy_price": 0.505,
+    "profit": -5731.42,
+    "return_pct": -4.9,
+    "range90": [
+     -9.95,
+     0.35
+    ]
+   },
+   "copy_120s_before_day": {
+    "signals": 16697,
+    "copied": 4504,
+    "win_rate": 48.1,
+    "leader_price": 0.459,
+    "copy_price": 0.479,
+    "profit": -3293.14,
+    "return_pct": -7.31,
+    "range90": [
+     -12.4,
+     -1.18
+    ]
+   }
+  },
+  "recent->prior top 20 by profit": {
+   "chosen": 20,
+   "still_trading": 19,
+   "still_profitable": 16,
+   "profit_after": 27533,
+   "roi_after_pct": 1.55,
+   "copy_30s": {
+    "signals": 42331,
+    "copied": 19827,
+    "win_rate": 49.4,
+    "leader_price": 0.472,
+    "copy_price": 0.492,
+    "profit": -3665.22,
+    "return_pct": -1.85,
+    "range90": [
+     -6.18,
+     2.9
+    ]
+   },
+   "copy_120s": {
+    "signals": 42331,
+    "copied": 19295,
+    "win_rate": 49.4,
+    "leader_price": 0.472,
+    "copy_price": 0.493,
+    "profit": -6795.81,
+    "return_pct": -3.52,
+    "range90": [
+     -7.3,
+     0.34
+    ]
+   },
+   "copy_600s": {
+    "signals": 42331,
+    "copied": 18315,
+    "win_rate": 49.8,
+    "leader_price": 0.474,
+    "copy_price": 0.498,
+    "profit": -7249.46,
+    "return_pct": -3.96,
+    "range90": [
+     -7.88,
+     0.16
+    ]
+   },
+   "copy_120s_before_day": {
+    "signals": 29848,
+    "copied": 11104,
+    "win_rate": 51.3,
+    "leader_price": 0.496,
+    "copy_price": 0.513,
+    "profit": -5058.13,
+    "return_pct": -4.56,
+    "range90": [
+     -7.4,
+     -1.64
+    ]
+   }
+  },
+  "recent->prior top 20 by win_rate": {
+   "chosen": 20,
+   "still_trading": 19,
+   "still_profitable": 15,
+   "profit_after": 12107,
+   "roi_after_pct": 0.74,
+   "copy_30s": {
+    "signals": 6565,
+    "copied": 1009,
+    "win_rate": 90.2,
+    "leader_price": 0.866,
+    "copy_price": 0.889,
+    "profit": 127.43,
+    "return_pct": 1.26,
+    "range90": [
+     -4.44,
+     7.66
+    ]
+   },
+   "copy_120s": {
+    "signals": 6565,
+    "copied": 943,
+    "win_rate": 89.7,
+    "leader_price": 0.861,
+    "copy_price": 0.886,
+    "profit": 240.85,
+    "return_pct": 2.55,
+    "range90": [
+     -4.6,
+     10.8
+    ]
+   },
+   "copy_600s": {
+    "signals": 6565,
+    "copied": 850,
+    "win_rate": 89.8,
+    "leader_price": 0.86,
+    "copy_price": 0.885,
+    "profit": 233.53,
+    "return_pct": 2.75,
+    "range90": [
+     -4.38,
+     11.52
+    ]
+   },
+   "copy_120s_before_day": {
+    "signals": 324,
+    "copied": 33,
+    "win_rate": 90.9,
+    "leader_price": 0.86,
+    "copy_price": 0.875,
+    "profit": 6.43,
+    "return_pct": 1.95,
+    "range90": [
+     -4.36,
+     12.8
+    ]
+   }
+  }
+ }
+}
