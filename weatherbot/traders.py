@@ -127,22 +127,24 @@ def copies(e, asks, bids, delay):
         k = (r.city, r.date, r.bracket, r.outcome)
         cap = min(HI, r.price + CHASE)
         sh, usd = walk(asks.get(k), r.ts + delay, r.wallet, lambda p: LO <= p <= cap, STAKE, True) if LO <= r.price <= HI else (0, 0)
-        if usd < 1: rows.append((0.0, np.nan, np.nan, np.nan)); continue
+        if usd < 1: rows.append((0.0, np.nan, np.nan, np.nan, np.nan)); continue
         p = usd / sh; cost = usd + sh * FEE * p * (1 - p); hold = sh * r.won - cost; ex = hold
         if np.isfinite(r.exit_ts):
             q, got = walk(bids.get(k), max(r.exit_ts, r.ts) + delay, r.wallet, lambda p: True, sh, False)
             if q > 0: ex = got - q * FEE * (got / q) * (1 - got / q) + (sh - q) * r.won - cost
-        rows.append((usd, p, hold, ex))
-    return e.assign(**dict(zip(("usd", "copy_price", "pnl", "pnl_exit"), map(list, zip(*rows)))))
+        worse = min(p + 0.01, 0.99); sh2 = usd / worse  # the same dollars at a price 1c worse
+        rows.append((usd, p, hold, ex, sh2 * r.won - usd - sh2 * FEE * worse * (1 - worse)))
+    return e.assign(**dict(zip(("usd", "copy_price", "pnl", "pnl_exit", "pnl_1c"), map(list, zip(*rows)))))
 
 def sim_row(c):
     n, c = len(c), c[c.usd > 0]
     if not len(c): return {"signals": n, "copied": 0}
-    d = c.groupby("date", observed=True)[["usd", "pnl", "pnl_exit"]].sum()
+    d = c.groupby("date", observed=True)[["usd", "pnl", "pnl_exit", "pnl_1c"]].sum()
     return {"signals": n, "copied": len(c), "win_rate": round(100 * c.won.mean(), 1), "leader_price": round(c.price.mean(), 3),
             "copy_price": round(c.copy_price.mean(), 3), "staked": round(c.usd.sum()), "profit": round(c.pnl.sum(), 2),
             "return_pct": round(100 * c.pnl.sum() / c.usd.sum(), 2), "range90": boot(d.pnl.values, d.usd.values),
             "days_up": int((d.pnl > 0).sum()), "days": len(d), "exit_return_pct": round(100 * c.pnl_exit.sum() / c.usd.sum(), 2),
+            "return_pct_1c_worse": round(100 * c.pnl_1c.sum() / c.usd.sum(), 2), "range90_1c_worse": boot(d.pnl_1c.values, d.usd.values),
             "exit_range90": boot(d.pnl_exit.values, d.usd.values)}
 
 def main():
@@ -205,6 +207,17 @@ def main():
             r["copy_120s_one_bet_per_side"] = sim_row(c[c.usd > 0].drop_duplicates(KEYS))
             sel[f"{a}->{z} by {rule}"] = r
     rep["copy_test"] = sel
+    # who the paper copy trader follows: (A) profitable and steady in both windows, and so were copies of them;
+    # (B) the 20 wallets whose copies made the most over all 42 days, the only rule that held in both directions
+    j = m[m.real & (m.copied >= 30)].set_index("wallet")
+    j = j[j.window == "prior"].join(j[j.window == "recent"], lsuffix="_prior", rsuffix="_recent", how="inner")
+    A = j[(j.pnl_prior > 0) & (j.pnl_recent > 0) & (j.t_prior > 1.5) & (j.t_recent > 1.5) & (j.copy_profit_prior > 0) & (j.copy_profit_recent > 0)]
+    tot = m[m.real & (m.copied >= 30)].groupby("wallet").agg(copy_profit=("copy_profit", "sum"), pnl=("pnl", "sum"))
+    B = tot[tot.pnl > 0].sort_values("copy_profit", ascending=False).index[:20]
+    groups = {"steady": list(A.index), "top20": list(B)}
+    json.dump({"chosen_on": [dates[0], dates[-1]], "groups": groups, "names": {w: names[w] for g in groups.values() for w in g}},
+              open("data/traders/leaders.json", "w"), indent=1)
+    rep["groups_in_sample"] = {n: {w: sim_row(C[120][(C[120].window == w) & C[120].wallet.isin(g)]) for w in ("prior", "recent")} for n, g in groups.items()}
     # cities: wallets good in the same city in both windows, against how many luck alone would leave
     sc = score(t[t.wallet.isin(who)], b[b.wallet.isin(who)], by=("wallet", "city")); sc["wallet"] = sc.wallet.astype(str)
     pc = p[p.wallet.isin(who)].groupby(["window", "wallet", "city"], observed=True).won.agg(pick_rate="mean", pick_days="size").reset_index()
