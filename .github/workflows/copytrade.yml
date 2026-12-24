@@ -1,9 +1,6 @@
 name: Paper copy trading
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-ubwtqp]
-    paths: [weatherbot/copytrade.py, .github/workflows/copytrade.yml]
   schedule:
     - cron: "22 */2 * * *"   # late or skipped runs catch up from public trades
 concurrency:
@@ -21,12 +18,6 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt pandas
       - run: python -m weatherbot.copytrade
-      - name: Replay past days (temporary check)
-        run: |
-          python -c "
-          import json, weatherbot.copytrade as c
-          c.START_TS=1797638400; c.STATE='/tmp/s.json'; c.SUMMARY='data/copy/replay.md'; c.main()
-          json.dump(json.load(open('/tmp/s.json'))['copies'], open('data/copy/replay.json','w'))"
       - name: Commit results
         run: |
           git config user.name "weatherbot"

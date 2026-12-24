@@ -1,9 +1,6 @@
 name: Pull weather trades
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-ubwtqp]
-    paths: [weatherbot/trades.py, .github/workflows/trades.yml]
 permissions:
   contents: read
 jobs:

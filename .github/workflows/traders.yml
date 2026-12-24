@@ -1,9 +1,6 @@
 name: Trader analysis
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-ubwtqp]
-    paths: [weatherbot/traders.py, .github/workflows/traders.yml]
 permissions:
   contents: write
   actions: read
