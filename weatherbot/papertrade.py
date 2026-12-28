@@ -5,7 +5,7 @@
              10:00 local on the day. No fee (makers pay none).
   YES-maker  same timing: for each bracket whose YES price is 50-70c, post a paper YES buy 5c below it.
   YES-fav    08:00-10:00 local on the day: buy YES (taker) on brackets priced 90-95c, at price + 1c,
-             plus the weather taker fee 0.05 x p x (1 - p) per share.
+             plus the weather taker fee 0.01 x p x (1 - p) per share (feeSchedule rate 0.01, taker only).
 
 Every order stakes STAKE dollars. Prices are Polymarket's data-api v2 price history (the same source as
 the backtest). Those prices are midpoints, so a mid just past our limit may not be a real fill. The strict
@@ -21,7 +21,7 @@ from .polymarket import fetch_event, parse_bracket
 DATA_API = "https://data-api.polymarket.com/v2/prices-history"
 STATE, SUMMARY = "data/paper/orders.json", "data/paper/summary"
 STAKE = 10.0
-FEE_RATE = 0.05
+FEE_RATE = 0.01  # weather feeSchedule rate (taker only), checked on 8 open markets 28 Dec 2026
 STRATEGIES = {
     "NO-maker":  {"side": "NO",  "lo": 0.80, "hi": 0.90, "offset": 0.05, "day": -1, "open": 18, "close": 20, "maker": True},
     "YES-maker": {"side": "YES", "lo": 0.50, "hi": 0.70, "offset": 0.05, "day": -1, "open": 18, "close": 20, "maker": True},
@@ -99,11 +99,21 @@ def place(orders, evaluated, now):
                     else:
                         cost = min(0.99, px + s["slip"])
                         o.update(limit=round(cost, 4), status="filled", fill_ts=int(entry),
-                                 fee=round(STAKE / cost * FEE_RATE * cost * (1 - cost), 4))
+                                 fee=round(STAKE / cost * FEE_RATE * cost * (1 - cost), 4), fee_rate=FEE_RATE)
                     orders.append(o)
                     print(f"placed {name} {city} {day} {label} @ {o['limit']}", file=sys.stderr)
                 evaluated.add(key)
                 time.sleep(0.2)
+
+def refee(orders):
+    """Charge taker orders at the current FEE_RATE. Orders placed before 28 Dec 2026 used 0.05, which
+    was wrong for weather markets (their feeSchedule rate is 0.01); this rescores them the same way."""
+    for o in orders:
+        if o.get("strategy") != "YES-fav" or o.get("fee_rate") == FEE_RATE or "fee" not in o: continue
+        c = o["limit"]
+        o["fee"] = round(o["stake"] / c * FEE_RATE * c * (1 - c), 4); o["fee_rate"] = FEE_RATE
+        if o["status"] == "settled":
+            o["pnl"] = round((o["stake"] / c if o["won"] else 0) - o["stake"] - o["fee"], 4)
 
 def check_fills(orders, now):
     for o in orders:
@@ -225,6 +235,7 @@ def main():
     json.dump(sorted(evaluated), open(EV, "w"), indent=0)
     check_fills(orders, now)
     settle(orders)
+    refee(orders)
     json.dump(orders, open(STATE, "w"), indent=0)  # keep the main results even if the strict check fails
     check_strict(orders, now)
     json.dump(orders, open(STATE, "w"), indent=0)

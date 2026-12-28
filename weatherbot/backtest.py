@@ -8,7 +8,7 @@ Bias and error size (sigma) come only from days whose result was known before th
 (eve: days <= D-2, morn: days <= D-1), up to 30 of them.
 
 Entry price = last traded/mid price at or before the entry time (at most 6 h old) plus SLIP for the
-spread, and the Polymarket taker fee for weather (0.05 x p x (1-p) per share) is charged on entry.
+spread, and the Polymarket taker fee for weather (0.01 x p x (1-p) per share, taker only) is charged on entry.
 Every trade stakes $1. Profit = payout - stake - fee.
 
 Rules are tuned on the first half of the days (TRAIN) and scored on the second half (TEST), so the
@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 from .signals import bracket_probs, SIGMA_FLOOR
 
 SLIP = 0.01          # assumed half-spread paid on entry
-FEE_RATE = 0.05      # Polymarket weather taker fee rate
+FEE_RATE = 0.01      # Polymarket weather taker fee rate (feeSchedule rate 0.01, taker only; checked 28 Dec 2026)
 MAX_STALE_H = 6
 WINDOW, MIN_PRIOR = 30, 7
 MODELS = ["ecmwf_ifs025", "gfs_seamless", "icon_seamless", "gem_seamless",
