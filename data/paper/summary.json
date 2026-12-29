@@ -1,78 +1,78 @@
 {
- "updated": 1798510760.4269004,
+ "updated": 1798538218.7005239,
  "stake": 10.0,
  "strategies": {
   "NO-maker": {
-   "orders_posted": 461,
-   "filled": 269,
-   "awaiting_result": 26,
-   "open": 18,
-   "trades_settled": 243,
-   "wins": 201,
+   "orders_posted": 464,
+   "filled": 273,
+   "awaiting_result": 24,
+   "open": 11,
+   "trades_settled": 249,
+   "wins": 206,
    "win_rate_pct": 82.7,
-   "staked": 2430.0,
-   "net_profit": 78.51,
-   "return_per_dollar_pct": 3.23,
+   "staked": 2490.0,
+   "net_profit": 80.85,
+   "return_per_dollar_pct": 3.25,
    "return_90pct_range": [
-    -1.17,
-    7.95
+    -1.06,
+    7.68
    ],
    "max_drawdown": 71.94,
    "days": 14,
    "fees": 0.0,
    "strict": {
-    "orders_posted": 209,
-    "filled": 209,
-    "awaiting_result": 20,
+    "orders_posted": 215,
+    "filled": 215,
+    "awaiting_result": 22,
     "open": 0,
-    "trades_settled": 189,
-    "wins": 150,
-    "win_rate_pct": 79.4,
-    "staked": 1890.0,
-    "net_profit": -17.24,
-    "return_per_dollar_pct": -0.91,
+    "trades_settled": 193,
+    "wins": 154,
+    "win_rate_pct": 79.8,
+    "staked": 1930.0,
+    "net_profit": -7.02,
+    "return_per_dollar_pct": -0.36,
     "return_90pct_range": [
-     -5.67,
-     3.92
+     -4.96,
+     4.08
     ],
-    "max_drawdown": 83.62,
+    "max_drawdown": 78.5,
     "days": 14,
     "fees": 0.0,
     "unchecked": 0
    }
   },
   "YES-maker": {
-   "orders_posted": 233,
-   "filled": 162,
-   "awaiting_result": 18,
-   "open": 13,
-   "trades_settled": 144,
-   "wins": 73,
-   "win_rate_pct": 50.7,
-   "staked": 1440.0,
-   "net_profit": -66.78,
-   "return_per_dollar_pct": -4.64,
+   "orders_posted": 236,
+   "filled": 166,
+   "awaiting_result": 14,
+   "open": 8,
+   "trades_settled": 152,
+   "wins": 78,
+   "win_rate_pct": 51.3,
+   "staked": 1520.0,
+   "net_profit": -48.14,
+   "return_per_dollar_pct": -3.17,
    "return_90pct_range": [
-    -16.01,
-    9.66
+    -15.16,
+    10.49
    ],
    "max_drawdown": 207.4,
    "days": 14,
    "fees": 0.0,
    "strict": {
-    "orders_posted": 140,
-    "filled": 140,
-    "awaiting_result": 14,
+    "orders_posted": 144,
+    "filled": 144,
+    "awaiting_result": 10,
     "open": 0,
-    "trades_settled": 126,
-    "wins": 63,
-    "win_rate_pct": 50.0,
-    "staked": 1260.0,
-    "net_profit": -83.89,
-    "return_per_dollar_pct": -6.66,
+    "trades_settled": 134,
+    "wins": 68,
+    "win_rate_pct": 50.7,
+    "staked": 1340.0,
+    "net_profit": -65.25,
+    "return_per_dollar_pct": -4.87,
     "return_90pct_range": [
-     -19.25,
-     7.55
+     -17.64,
+     9.62
     ],
     "max_drawdown": 201.34,
     "days": 14,
@@ -92,8 +92,8 @@
    "net_profit": 8.75,
    "return_per_dollar_pct": 6.25,
    "return_90pct_range": [
-    5.54,
-    6.93
+    5.48,
+    6.89
    ],
    "max_drawdown": 0.0,
    "days": 9,
@@ -110,8 +110,8 @@
     "net_profit": 8.75,
     "return_per_dollar_pct": 6.25,
     "return_90pct_range": [
-     5.54,
-     6.85
+     5.52,
+     6.89
     ],
     "max_drawdown": 0.0,
     "days": 9,
