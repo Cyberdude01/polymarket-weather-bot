@@ -1,50 +1,50 @@
 rank,city,station,station_name,unit,test_days,train_days,accuracy_pct,raw_accuracy_pct,best_model,best_model_accuracy_pct,within_one_bracket_pct,mae_deg,bias_deg,avg_model_spread,accuracy_30d_pct,days_30d,sigma_deg,bias_30d_deg,train_raw_accuracy_pct,obs_matches_polymarket_pct
 1,Qingdao,ZSQD,Qingdao Jiaodong International Airport,C,7,53,86,71,ecmwf_ifs025,86,100,0.37,-0.12,1.84,40,30,0.92,0.05,30,100
-2,Amsterdam,EHAM,Amsterdam Airport Schiphol,C,7,53,71,57,meteofrance_seamless,43,100,0.52,-0.21,1.21,57,30,0.61,-0.25,53,100
-3,Busan,RKPK,Gimhae International Airport,C,7,53,71,43,icon_seamless,57,100,0.52,-0.36,2.24,40,30,1.2,-0.36,26,100
-4,Helsinki,EFHK,Helsinki Vantaa Airport,C,7,53,57,43,icon_seamless,57,100,0.49,-0.29,1.56,60,30,0.59,-0.37,58,100
-5,Panama City,MPMG,Marcos A. Gelabert International Airport,C,7,53,57,43,meteofrance_seamless,29,100,0.41,-0.79,3.61,53,30,0.72,-0.74,28,98
+2,Panama City,MPMG,Marcos A. Gelabert International Airport,C,7,53,71,29,meteofrance_seamless,29,100,0.3,-0.78,3.61,57,30,0.71,-0.73,28,98
+3,Amsterdam,EHAM,Amsterdam Airport Schiphol,C,7,53,71,57,meteofrance_seamless,43,100,0.52,-0.21,1.21,57,30,0.61,-0.25,53,100
+4,Busan,RKPK,Gimhae International Airport,C,7,53,71,43,icon_seamless,57,100,0.52,-0.36,2.24,40,30,1.2,-0.36,26,100
+5,Helsinki,EFHK,Helsinki Vantaa Airport,C,7,53,57,43,icon_seamless,57,100,0.49,-0.29,1.56,60,30,0.59,-0.37,58,100
 6,Karachi,OPKC,Jinnah International Airport,C,7,53,57,29,icon_seamless,29,86,0.55,-0.42,1.77,53,30,0.83,-0.46,42,100
-7,Warsaw,EPWA,Warsaw Chopin Airport,C,7,53,57,43,icon_seamless,57,86,0.51,-0.77,1.99,50,30,0.74,-0.71,26,100
-8,Shenzhen,ZGSZ,Shenzhen Bao'an International Airport,C,7,53,57,57,gfs_seamless,43,100,0.57,-0.04,3.43,50,30,1.04,0.03,51,100
-9,Seattle,KSEA,Seattle–Tacoma International Airport,F,7,53,57,0,meteofrance_seamless,43,86,0.84,-0.96,4.84,50,30,1.55,-0.84,42,92
-10,Toronto,CYYZ,Toronto Pearson International Airport,C,7,53,57,14,gem_seamless,29,100,0.57,-1.34,2.94,47,30,0.95,-1.41,15,97
-11,Jeddah,OEJN,King Abdulaziz International Airport,C,7,53,57,0,gfs_seamless,57,100,0.72,-1.59,4.91,47,30,0.9,-1.73,6,100
-12,London,EGLC,London City Airport,C,7,53,43,43,ecmwf_ifs025,71,100,0.48,-0.29,1.13,57,30,0.6,-0.5,43,100
-13,Mexico City,MMMX,Mexico City Benito Juárez International Airport,C,7,53,43,71,ukmo_seamless,43,100,0.51,-0.15,2.51,47,30,0.86,-0.4,38,100
-14,Tel Aviv,LLBG,Ben Gurion International Airport,C,7,53,43,29,icon_seamless,57,71,0.85,-0.76,2.89,43,30,1.06,-0.92,34,100
-15,Cape Town,FACT,Cape Town International Airport,C,7,53,43,57,icon_seamless,0,71,0.86,-0.26,4.93,40,30,1.12,-0.15,38,100
-16,Chicago,KORD,Chicago O'Hare International Airport,F,7,53,43,0,gfs_seamless,0,71,1.78,-1.94,6.06,40,30,2.3,-2.15,23,88
-17,Buenos Aires,SAEZ,Ezeiza International Airport - Ministro Pistarini,C,7,53,43,43,ukmo_seamless,43,71,1.24,-0.79,5.34,37,30,1.46,-0.78,19,100
-18,Madrid,LEMD,Adolfo Suárez Madrid–Barajas Airport,C,7,53,43,29,icon_seamless,43,86,0.73,-0.68,3.43,33,30,1.45,-0.85,17,100
+7,Mexico City,MMMX,Mexico City Benito Juárez International Airport,C,7,53,57,71,ukmo_seamless,43,100,0.45,-0.12,2.54,50,30,0.84,-0.36,40,100
+8,Warsaw,EPWA,Warsaw Chopin Airport,C,7,53,57,43,icon_seamless,57,86,0.51,-0.77,1.99,50,30,0.74,-0.71,26,100
+9,Shenzhen,ZGSZ,Shenzhen Bao'an International Airport,C,7,53,57,57,gfs_seamless,43,100,0.57,-0.04,3.43,50,30,1.04,0.03,51,100
+10,Jeddah,OEJN,King Abdulaziz International Airport,C,7,53,57,0,gfs_seamless,57,100,0.72,-1.59,4.91,47,30,0.9,-1.73,6,100
+11,London,EGLC,London City Airport,C,7,53,43,43,ecmwf_ifs025,71,100,0.48,-0.29,1.13,57,30,0.6,-0.5,43,100
+12,Seattle,KSEA,Seattle–Tacoma International Airport,F,7,53,43,0,meteofrance_seamless,57,71,1.3,-0.92,5.19,50,30,1.65,-1.0,42,92
+13,Tel Aviv,LLBG,Ben Gurion International Airport,C,7,53,43,29,icon_seamless,57,71,0.85,-0.76,2.89,43,30,1.06,-0.92,34,100
+14,Chicago,KORD,Chicago O'Hare International Airport,F,7,53,43,0,gfs_seamless,0,71,1.77,-1.96,6.34,43,30,2.24,-2.07,21,88
+15,Houston,KHOU,William P. Hobby Airport,F,7,53,43,14,ukmo_seamless,29,100,0.68,-1.52,4.64,40,30,2.01,-1.43,25,93
+16,Cape Town,FACT,Cape Town International Airport,C,7,53,43,57,icon_seamless,0,71,0.86,-0.26,4.93,40,30,1.12,-0.15,38,100
+17,Madrid,LEMD,Adolfo Suárez Madrid–Barajas Airport,C,7,53,43,29,icon_seamless,43,86,0.73,-0.68,3.43,33,30,1.45,-0.85,17,100
+18,Buenos Aires,SAEZ,Ezeiza International Airport - Ministro Pistarini,C,7,53,43,43,ukmo_seamless,43,86,1.16,-0.8,4.59,33,30,1.47,-0.81,19,100
 19,Chongqing,ZUCK,Chongqing Jiangbei International Airport,C,7,53,43,43,icon_seamless,29,57,1.42,-0.43,3.94,30,30,1.11,0.1,30,100
 20,Seoul,RKSI,Incheon International Airport,C,7,53,43,43,ecmwf_ifs025,43,100,0.65,-0.26,3.34,27,30,0.97,-0.24,30,100
 21,Shanghai,ZSPD,Shanghai Pudong International Airport,C,7,53,43,43,gfs_seamless,57,100,0.52,-0.99,1.97,23,30,1.69,-0.91,23,100
-22,Lucknow,VILK,Chaudhary Charan Singh International Airport,C,7,53,29,29,icon_seamless,14,71,0.96,0.06,4.06,47,30,1.08,0.48,53,100
-23,Manila,RPLL,Ninoy Aquino International Airport,C,7,53,29,43,ecmwf_ifs025,14,100,0.85,-0.71,2.76,43,30,1.06,-0.58,26,100
-24,Houston,KHOU,William P. Hobby Airport,F,7,53,29,14,ukmo_seamless,43,100,0.73,-1.5,4.93,40,30,2.02,-1.46,25,95
-25,Tokyo,RJTT,Tokyo Haneda International Airport,C,7,53,29,0,icon_seamless,14,86,0.93,-0.91,3.57,40,30,1.18,-1.09,17,100
-26,NYC,KLGA,LaGuardia Airport,F,7,53,29,0,icon_seamless,14,86,1.17,-2.03,5.47,40,30,1.88,-1.79,17,83
-27,Paris,LFPB,Paris-Le Bourget International Airport,C,7,53,29,29,icon_seamless,29,86,0.93,-0.1,1.67,37,30,1.04,-0.22,32,100
-28,Istanbul,LTFM,İstanbul Airport,C,7,53,29,71,icon_seamless,71,100,0.7,-0.45,2.49,33,30,1.13,-0.41,36,100
-29,Taipei,RCSS,Taipei Songshan International Airport,C,7,53,29,0,ecmwf_ifs025,14,100,0.74,-1.6,2.91,33,30,1.18,-1.59,13,100
-30,Guangzhou,ZGGG,Guangzhou Baiyun International Airport,C,7,53,29,14,gfs_seamless,14,86,1.16,-1.39,2.6,33,30,1.79,-0.9,9,100
-31,Wellington,NZWN,Wellington International Airport,C,7,53,29,0,icon_seamless,14,71,0.93,-1.65,2.34,27,30,1.03,-2.33,11,100
-32,Ankara,LTAC,Esenboğa International Airport,C,7,53,29,14,ukmo_seamless,14,86,1.07,-0.5,2.94,27,30,1.14,-0.76,32,98
-33,Sao Paulo,SBGR,São Paulo/Guarulhos–Governor André Franco Montoro International Airport,C,7,53,29,14,gfs_seamless,29,71,1.04,-0.91,4.14,23,30,1.76,-0.69,13,95
-34,Munich,EDDM,Munich Airport,C,7,53,29,43,icon_seamless,43,86,0.76,0.12,1.96,20,30,1.69,0.11,21,100
-35,Miami,KMIA,Miami International Airport,F,7,53,14,29,ukmo_seamless,0,86,2.5,-1.37,7.0,47,30,2.29,-0.81,23,92
-36,Kuala Lumpur,WMKK,Kuala Lumpur International Airport,C,7,53,14,14,jma_seamless,29,100,0.8,-1.78,3.31,43,30,1.05,-1.97,9,100
-37,Los Angeles,KLAX,Los Angeles International Airport,F,7,53,14,14,icon_seamless,29,100,1.03,-1.31,4.73,43,30,1.22,-1.5,34,90
-38,Wuhan,ZHHH,Wuhan Tianhe International Airport,C,7,53,14,14,icon_seamless,57,57,1.26,-0.22,2.49,43,30,1.2,-0.31,26,100
-39,Chengdu,ZUUU,Chengdu Shuangliu International Airport,C,7,53,14,14,icon_seamless,0,29,1.52,-0.4,2.31,40,30,1.38,-0.26,34,100
-40,Beijing,ZBAA,Beijing Capital International Airport,C,7,53,14,0,icon_seamless,43,71,1.12,-1.18,3.49,37,30,1.06,-1.1,23,100
-41,Hong Kong,,Hong Kong Observatory HQ,C,7,53,14,43,icon_seamless,29,100,0.89,-0.69,2.63,33,30,1.09,-0.69,34,
-42,Moscow,UUWW,Vnukovo International Airport,C,7,53,14,71,icon_seamless,29,100,0.83,-0.67,2.86,23,30,0.83,-0.52,34,100
-43,Milan,LIMC,Milan Malpensa International Airport,C,7,53,14,14,icon_seamless,14,43,1.43,-0.84,4.57,23,30,1.49,-1.22,26,100
-44,Singapore,WSSS,Singapore Changi Airport,C,7,53,14,14,gem_seamless,0,57,1.53,-1.23,3.36,23,30,1.37,-1.15,9,98
-45,San Francisco,KSFO,San Francisco International Airport,F,7,53,14,14,ukmo_seamless,43,86,1.58,-0.26,4.06,23,30,1.91,0.4,42,95
-46,Denver,KDEN,Denver International Airport,F,7,53,14,0,icon_seamless,0,29,3.27,-1.43,10.56,23,30,2.97,-1.86,25,90
-47,Atlanta,KATL,Hartsfield Jackson Atlanta International Airport,F,7,53,14,0,icon_seamless,14,86,1.55,-1.75,4.84,13,30,2.22,-1.56,25,87
-48,Dallas,KDAL,Dallas Love Field,F,7,53,0,14,icon_seamless,0,71,1.66,-2.8,7.87,40,30,2.33,-2.9,6,92
-49,Austin,KAUS,Austin Bergstrom International Airport,F,7,53,0,0,ecmwf_ifs025,14,86,1.89,-1.74,7.61,23,30,2.42,-2.29,26,90
+22,Los Angeles,KLAX,Los Angeles International Airport,F,7,53,29,14,icon_seamless,29,100,0.86,-1.32,5.34,47,30,1.22,-1.49,34,90
+23,Lucknow,VILK,Chaudhary Charan Singh International Airport,C,7,53,29,29,icon_seamless,14,71,0.96,0.06,4.06,47,30,1.08,0.48,53,100
+24,Toronto,CYYZ,Toronto Pearson International Airport,C,7,53,29,29,ecmwf_ifs025,57,100,0.73,-1.32,2.93,43,30,0.97,-1.37,15,97
+25,Manila,RPLL,Ninoy Aquino International Airport,C,7,53,29,43,ecmwf_ifs025,14,100,0.85,-0.71,2.76,43,30,1.06,-0.58,26,100
+26,Tokyo,RJTT,Tokyo Haneda International Airport,C,7,53,29,0,icon_seamless,14,86,0.93,-0.91,3.57,40,30,1.18,-1.09,17,100
+27,NYC,KLGA,LaGuardia Airport,F,7,53,29,14,icon_seamless,29,86,1.34,-2.06,5.69,40,30,1.87,-1.7,17,83
+28,Paris,LFPB,Paris-Le Bourget International Airport,C,7,53,29,29,icon_seamless,29,86,0.93,-0.1,1.67,37,30,1.04,-0.22,32,100
+29,Istanbul,LTFM,İstanbul Airport,C,7,53,29,71,icon_seamless,71,100,0.7,-0.45,2.49,33,30,1.13,-0.41,36,100
+30,Taipei,RCSS,Taipei Songshan International Airport,C,7,53,29,0,ecmwf_ifs025,14,100,0.74,-1.6,2.91,33,30,1.18,-1.59,13,100
+31,Guangzhou,ZGGG,Guangzhou Baiyun International Airport,C,7,53,29,14,gfs_seamless,14,86,1.16,-1.39,2.6,33,30,1.79,-0.9,9,100
+32,Hong Kong,,Hong Kong Observatory HQ,C,7,53,29,57,icon_seamless,43,100,0.77,-0.65,2.36,30,30,1.1,-0.67,34,
+33,Wellington,NZWN,Wellington International Airport,C,7,53,29,0,icon_seamless,14,71,0.93,-1.65,2.34,27,30,1.03,-2.33,11,100
+34,Ankara,LTAC,Esenboğa International Airport,C,7,53,29,14,ukmo_seamless,14,86,1.07,-0.5,2.94,27,30,1.14,-0.76,32,98
+35,Sao Paulo,SBGR,São Paulo/Guarulhos–Governor André Franco Montoro International Airport,C,7,53,29,29,gfs_seamless,29,86,0.83,-0.95,4.2,23,30,1.6,-0.79,13,95
+36,San Francisco,KSFO,San Francisco International Airport,F,7,53,29,14,ukmo_seamless,29,71,2.09,-0.33,4.31,23,30,1.96,0.5,42,93
+37,Munich,EDDM,Munich Airport,C,7,53,29,43,icon_seamless,43,86,0.76,0.12,1.96,20,30,1.69,0.11,21,100
+38,Kuala Lumpur,WMKK,Kuala Lumpur International Airport,C,7,53,14,14,jma_seamless,29,100,0.8,-1.78,3.31,43,30,1.05,-1.97,9,100
+39,Wuhan,ZHHH,Wuhan Tianhe International Airport,C,7,53,14,14,icon_seamless,57,57,1.26,-0.22,2.49,43,30,1.2,-0.31,26,100
+40,Miami,KMIA,Miami International Airport,F,7,53,14,29,ukmo_seamless,0,71,2.86,-1.39,6.76,43,30,2.34,-0.66,23,90
+41,Chengdu,ZUUU,Chengdu Shuangliu International Airport,C,7,53,14,14,icon_seamless,0,29,1.52,-0.4,2.31,40,30,1.38,-0.26,34,100
+42,Beijing,ZBAA,Beijing Capital International Airport,C,7,53,14,0,icon_seamless,43,71,1.12,-1.18,3.49,37,30,1.06,-1.1,23,100
+43,Moscow,UUWW,Vnukovo International Airport,C,7,53,14,71,icon_seamless,29,100,0.83,-0.67,2.86,23,30,0.83,-0.52,34,100
+44,Milan,LIMC,Milan Malpensa International Airport,C,7,53,14,14,icon_seamless,14,43,1.43,-0.84,4.57,23,30,1.49,-1.22,26,100
+45,Singapore,WSSS,Singapore Changi Airport,C,7,53,14,14,gem_seamless,0,57,1.53,-1.23,3.36,23,30,1.37,-1.15,9,98
+46,Denver,KDEN,Denver International Airport,F,7,53,14,0,icon_seamless,0,29,3.38,-1.42,10.97,23,30,2.96,-1.87,23,88
+47,Atlanta,KATL,Hartsfield Jackson Atlanta International Airport,F,7,53,14,0,icon_seamless,14,86,1.35,-1.79,4.73,13,30,2.17,-1.44,25,87
+48,Dallas,KDAL,Dallas Love Field,F,7,53,0,14,ecmwf_ifs025,14,71,1.73,-2.89,7.59,37,30,2.34,-2.87,6,90
+49,Austin,KAUS,Austin Bergstrom International Airport,F,7,53,0,0,ecmwf_ifs025,29,86,1.76,-1.89,7.14,23,30,2.37,-2.27,26,90
